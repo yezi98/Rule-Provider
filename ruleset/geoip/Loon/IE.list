@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: IE
 # 爱尔兰（Ireland）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 1412 条（IPv4: 1097 / IPv6: 315）
+# 规则统计: 共 1415 条（IPv4: 1100 / IPv6: 315）
 # ============================================================
 IP-CIDR,104.206.18.0/24,no-resolve
 IP-CIDR,104.237.160.0/24,no-resolve
@@ -58,7 +58,6 @@ IP-CIDR,139.181.38.0/24,no-resolve
 IP-CIDR,139.181.44.0/22,no-resolve
 IP-CIDR,139.28.173.0/24,no-resolve
 IP-CIDR,139.28.175.0/24,no-resolve
-IP-CIDR,139.45.128.0/18,no-resolve
 IP-CIDR,140.150.153.0/24,no-resolve
 IP-CIDR,140.203.0.0/16,no-resolve
 IP-CIDR,140.233.185.0/24,no-resolve
@@ -70,6 +69,7 @@ IP-CIDR,143.127.146.0/23,no-resolve
 IP-CIDR,143.20.212.0/24,no-resolve
 IP-CIDR,143.239.0.0/16,no-resolve
 IP-CIDR,144.2.240.0/21,no-resolve
+IP-CIDR,145.11.157.0/24,no-resolve
 IP-CIDR,146.0.48.0/21,no-resolve
 IP-CIDR,146.214.64.0/23,no-resolve
 IP-CIDR,146.247.40.0/21,no-resolve
@@ -519,6 +519,7 @@ IP-CIDR,195.35.86.0/24,no-resolve
 IP-CIDR,195.43.155.0/24,no-resolve
 IP-CIDR,195.5.172.0/24,no-resolve
 IP-CIDR,195.60.82.64/26,no-resolve
+IP-CIDR,195.62.60.0/24,no-resolve
 IP-CIDR,195.66.75.0/24,no-resolve
 IP-CIDR,195.7.32.0/19,no-resolve
 IP-CIDR,195.82.109.0/24,no-resolve
@@ -994,9 +995,11 @@ IP-CIDR,88.87.160.0/19,no-resolve
 IP-CIDR,89.100.0.0/15,no-resolve
 IP-CIDR,89.106.136.0/21,no-resolve
 IP-CIDR,89.116.92.0/24,no-resolve
-IP-CIDR,89.124.0.0/21,no-resolve
+IP-CIDR,89.124.0.0/24,no-resolve
+IP-CIDR,89.124.2.0/23,no-resolve
 IP-CIDR,89.124.240.0/22,no-resolve
 IP-CIDR,89.124.244.0/24,no-resolve
+IP-CIDR,89.124.4.0/22,no-resolve
 IP-CIDR,89.127.248.0/22,no-resolve
 IP-CIDR,89.127.254.0/23,no-resolve
 IP-CIDR,89.16.64.0/19,no-resolve

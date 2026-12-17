@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: VN
 # 越南（Vietnam）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 2364 条（IPv4: 1374 / IPv6: 990）
+# 规则统计: 共 2370 条（IPv4: 1377 / IPv6: 993）
 # ============================================================
 IP-CIDR,1.52.0.0/14,no-resolve
 IP-CIDR,101.101.96.0/23,no-resolve
@@ -825,6 +825,9 @@ IP-CIDR,138.252.244.0/23,no-resolve
 IP-CIDR,14.0.16.0/20,no-resolve
 IP-CIDR,14.160.0.0/11,no-resolve
 IP-CIDR,14.224.0.0/11,no-resolve
+IP-CIDR,141.229.100.0/23,no-resolve
+IP-CIDR,141.229.184.0/23,no-resolve
+IP-CIDR,141.229.200.0/23,no-resolve
 IP-CIDR,141.229.46.0/23,no-resolve
 IP-CIDR,141.229.74.0/23,no-resolve
 IP-CIDR,144.48.20.0/22,no-resolve
@@ -1421,11 +1424,13 @@ IP-CIDR6,2001:df0:6480::/48,no-resolve
 IP-CIDR6,2001:df0:66::/48,no-resolve
 IP-CIDR6,2001:df0:6980::/48,no-resolve
 IP-CIDR6,2001:df0:74c0::/48,no-resolve
+IP-CIDR6,2001:df0:7e0::/48,no-resolve
 IP-CIDR6,2001:df0:8280::/48,no-resolve
 IP-CIDR6,2001:df0:8380::/48,no-resolve
 IP-CIDR6,2001:df0:8480::/48,no-resolve
 IP-CIDR6,2001:df0:86c0::/48,no-resolve
 IP-CIDR6,2001:df0:8ac0::/48,no-resolve
+IP-CIDR6,2001:df0:8e0::/48,no-resolve
 IP-CIDR6,2001:df0:9080::/48,no-resolve
 IP-CIDR6,2001:df0:90c0::/48,no-resolve
 IP-CIDR6,2001:df0:9b00::/48,no-resolve
@@ -1913,6 +1918,8 @@ IP-CIDR6,2001:df7:ce00::/48,no-resolve
 IP-CIDR6,2001:df7:d580::/48,no-resolve
 IP-CIDR6,2001:df7:dc0::/48,no-resolve
 IP-CIDR6,2001:df7:e6c0::/48,no-resolve
+IP-CIDR6,2001:df7:edc0::/48,no-resolve
+IP-CIDR6,2001:df7:f240::/48,no-resolve
 IP-CIDR6,2001:df7:fd80::/48,no-resolve
 IP-CIDR6,2001:ee0::/30,no-resolve
 IP-CIDR6,2400:1060::/32,no-resolve
@@ -2157,7 +2164,6 @@ IP-CIDR6,2401:cca0::/32,no-resolve
 IP-CIDR6,2401:d320::/32,no-resolve
 IP-CIDR6,2401:d460::/32,no-resolve
 IP-CIDR6,2401:d800::/32,no-resolve
-IP-CIDR6,2401:d960::/32,no-resolve
 IP-CIDR6,2401:e800::/32,no-resolve
 IP-CIDR6,2401:ea0::/32,no-resolve
 IP-CIDR6,2401:ee0::/32,no-resolve

@@ -1,36 +1,33 @@
 # ============================================================
 # Rule-Provider: CK
 # 库克群岛（Cook Islands）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 424 条（域名: 424）
+# 规则统计: 共 403 条（域名: 403）
 # ============================================================
 payload:
-  - DOMAIN-SUFFIX,073m.com
-  - DOMAIN-SUFFIX,123moviesfree.net
-  - DOMAIN-SUFFIX,13o.net
   - DOMAIN-SUFFIX,1news.co.nz
+  - DOMAIN-SUFFIX,1nto.com
   - DOMAIN-SUFFIX,1osb.com
-  - DOMAIN-SUFFIX,1xlite-29668.pro
+  - DOMAIN-SUFFIX,1xlite-32085.pro
   - DOMAIN-SUFFIX,2osb.com
   - DOMAIN-SUFFIX,33apk.com
-  - DOMAIN-SUFFIX,44ye.com
+  - DOMAIN-SUFFIX,61yes.com
   - DOMAIN-SUFFIX,7hyy.com
+  - DOMAIN-SUFFIX,7news.com.au
   - DOMAIN-SUFFIX,aabdw.com
   - DOMAIN-SUFFIX,abc.net.au
   - DOMAIN-SUFFIX,accor.com
   - DOMAIN-SUFFIX,accuweather.com
-  - DOMAIN-SUFFIX,adsupplyadshost.com
+  - DOMAIN-SUFFIX,addm0netizer.com
   - DOMAIN-SUFFIX,adventurecookislands.com
   - DOMAIN-SUFFIX,agoda.com
   - DOMAIN-SUFFIX,airbnb.co.nz
   - DOMAIN-SUFFIX,airbnb.com
   - DOMAIN-SUFFIX,airnewzealand.co.nz
   - DOMAIN-SUFFIX,airnewzealand.com
-  - DOMAIN-SUFFIX,airnewzealand.com.au
   - DOMAIN-SUFFIX,airnz.com
   - DOMAIN-SUFFIX,airraro.com
-  - DOMAIN-SUFFIX,aitutakicarhire.com
   - DOMAIN-SUFFIX,aitutakilagoonresort.com
   - DOMAIN-SUFFIX,akaeaspa.com
   - DOMAIN-SUFFIX,alibaba.com
@@ -39,54 +36,51 @@ payload:
   - DOMAIN-SUFFIX,allblacks.com
   - DOMAIN-SUFFIX,allrecipes.com
   - DOMAIN-SUFFIX,alltrails.com
+  - DOMAIN-SUFFIX,amazon.ca
   - DOMAIN-SUFFIX,amazon.co.jp
-  - DOMAIN-SUFFIX,amazon.co.uk
   - DOMAIN-SUFFIX,amazon.com
   - DOMAIN-SUFFIX,amazon.com.au
-  - DOMAIN-SUFFIX,anime-draft.com
   - DOMAIN-SUFFIX,antipodesrarotonga.com
   - DOMAIN-SUFFIX,anz.co.nz
   - DOMAIN-SUFFIX,anz.com
   - DOMAIN-SUFFIX,apkpure.com
+  - DOMAIN-SUFFIX,apnews.com
   - DOMAIN-SUFFIX,apple.com
-  - DOMAIN-SUFFIX,arikiadventures.com
+  - DOMAIN-SUFFIX,apps.chrome
   - DOMAIN-SUFFIX,aroabeach.com
   - DOMAIN-SUFFIX,asb.co.nz
   - DOMAIN-SUFFIX,aucklandairport.co.nz
-  - DOMAIN-SUFFIX,aucklanddutyfree.co.nz
+  - DOMAIN-SUFFIX,auspost.com.au
   - DOMAIN-SUFFIX,ay267.com
-  - DOMAIN-SUFFIX,ayhal.com
   - DOMAIN-SUFFIX,bbc.co.uk
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bbcgoodfood.com
   - DOMAIN-SUFFIX,bblaa.com
-  - DOMAIN-SUFFIX,beeg.com
-  - DOMAIN-SUFFIX,beforward.jp
   - DOMAIN-SUFFIX,betsoffer.xyz
+  - DOMAIN-SUFFIX,bible.com
   - DOMAIN-SUFFIX,biblegateway.com
-  - DOMAIN-SUFFIX,bilibili.tv
   - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,blinkist.com
   - DOMAIN-SUFFIX,blooket.com
   - DOMAIN-SUFFIX,bnz.co.nz
-  - DOMAIN-SUFFIX,bom.gov.au
   - DOMAIN-SUFFIX,book-directonline.com
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,brazzerssurvey.com
+  - DOMAIN-SUFFIX,brightside.me
   - DOMAIN-SUFFIX,briscoes.co.nz
-  - DOMAIN-SUFFIX,britannica.com
   - DOMAIN-SUFFIX,bunnings.co.nz
   - DOMAIN-SUFFIX,bunnings.com.au
   - DOMAIN-SUFFIX,businessinsider.com
-  - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,captaintamas.com
   - DOMAIN-SUFFIX,castawayvillas.com
   - DOMAIN-SUFFIX,cbc.ca
   - DOMAIN-SUFFIX,cbr.com
   - DOMAIN-SUFFIX,cbsnews.com
-  - DOMAIN-SUFFIX,cgtn.com
   - DOMAIN-SUFFIX,charliesraro.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatmate.tv
+  - DOMAIN-SUFFIX,chemistwarehouse.co.nz
+  - DOMAIN-SUFFIX,churchofjesuschrist.org
   - DOMAIN-SUFFIX,cinsf.com
   - DOMAIN-SUFFIX,ciphus.com
   - DOMAIN-SUFFIX,cips-electronics.com
@@ -101,6 +95,7 @@ payload:
   - DOMAIN-SUFFIX,cookislands-realestate.com
   - DOMAIN-SUFFIX,cookislands.travel
   - DOMAIN-SUFFIX,cookislandsairports.com
+  - DOMAIN-SUFFIX,cookislandsbuildingsupplies.com
   - DOMAIN-SUFFIX,cookislandsbus.com
   - DOMAIN-SUFFIX,cookislandsdictionary.com
   - DOMAIN-SUFFIX,cookislandsjobs.com
@@ -108,137 +103,137 @@ payload:
   - DOMAIN-SUFFIX,cookislandspocketguide.com
   - DOMAIN-SUFFIX,cookislandstradingcorporation.com
   - DOMAIN-SUFFIX,crazygames.com
-  - DOMAIN-SUFFIX,crimsonglobalacademy.school
+  - DOMAIN-SUFFIX,crn77.com
   - DOMAIN-SUFFIX,crownbeach.com
   - DOMAIN-SUFFIX,dailymotion.com
-  - DOMAIN-SUFFIX,desire2learn.com
+  - DOMAIN-SUFFIX,datemyage.com
   - DOMAIN-SUFFIX,discord.com
   - DOMAIN-SUFFIX,disneyplus.com
-  - DOMAIN-SUFFIX,dot-map.org
+  - DOMAIN-SUFFIX,dramawavead.com
   - DOMAIN-SUFFIX,dropbox.com
   - DOMAIN-SUFFIX,eatcells.com
-  - DOMAIN-SUFFIX,eatingwell.com
   - DOMAIN-SUFFIX,ebay.com
-  - DOMAIN-SUFFIX,ebay.com.au
+  - DOMAIN-SUFFIX,education.govt.nz
+  - DOMAIN-SUFFIX,electionresults.govt.nz
+  - DOMAIN-SUFFIX,elections.nz
   - DOMAIN-SUFFIX,enjoycookislands.com
+  - DOMAIN-SUFFIX,epicgames.com
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,eroarcade.com
   - DOMAIN-SUFFIX,erome.com
-  - DOMAIN-SUFFIX,espn.com.au
   - DOMAIN-SUFFIX,etsy.com
-  - DOMAIN-SUFFIX,expedia.co.nz
   - DOMAIN-SUFFIX,expedia.com
-  - DOMAIN-SUFFIX,expressvpn.com
   - DOMAIN-SUFFIX,ey43.com
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,familysearch.org
+  - DOMAIN-SUFFIX,fanhub.com
   - DOMAIN-SUFFIX,faphouse.com
   - DOMAIN-SUFFIX,farmers.co.nz
-  - DOMAIN-SUFFIX,fbcnews.com.fj
   - DOMAIN-SUFFIX,fergus.com
   - DOMAIN-SUFFIX,fhvfd.com
   - DOMAIN-SUFFIX,fijiairways.com
   - DOMAIN-SUFFIX,fijitimes.com.fj
   - DOMAIN-SUFFIX,fijivillage.com
-  - DOMAIN-SUFFIX,flareton.com
+  - DOMAIN-SUFFIX,financecardify.com
   - DOMAIN-SUFFIX,flightaware.com
-  - DOMAIN-SUFFIX,flightcentre.co.nz
   - DOMAIN-SUFFIX,flightradar24.com
   - DOMAIN-SUFFIX,forbes.com
   - DOMAIN-SUFFIX,forexpeacearmy.com
-  - DOMAIN-SUFFIX,fortune.com
+  - DOMAIN-SUFFIX,foxnews.com
   - DOMAIN-SUFFIX,foxsports.com.au
-  - DOMAIN-SUFFIX,freedot.info
   - DOMAIN-SUFFIX,fresha.com
   - DOMAIN-SUFFIX,frhiys.com
   - DOMAIN-SUFFIX,frs2c.com
+  - DOMAIN-SUFFIX,futura-sciences.com
   - DOMAIN-SUFFIX,genius.com
+  - DOMAIN-SUFFIX,getepic.com
+  - DOMAIN-SUFFIX,getmywhisper.com
   - DOMAIN-SUFFIX,gettimely.com
   - DOMAIN-SUFFIX,getyourguide.com
+  - DOMAIN-SUFFIX,gibboncaliver.cfd
   - DOMAIN-SUFFIX,github.com
-  - DOMAIN-SUFFIX,go-cookislands.com
   - DOMAIN-SUFFIX,golocalcookislands.com
   - DOMAIN-SUFFIX,golzu.com
+  - DOMAIN-SUFFIX,goodreads.com
   - DOMAIN-SUFFIX,google.co.id
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,goojara.to
-  - DOMAIN-SUFFIX,guestreservations.com
+  - DOMAIN-SUFFIX,gpdzx.com
+  - DOMAIN-SUFFIX,grabaseat.co.nz
+  - DOMAIN-SUFFIX,graziamagazine.com
   - DOMAIN-SUFFIX,hai8g.com
   - DOMAIN-SUFFIX,harveynorman.co.nz
+  - DOMAIN-SUFFIX,hawaiianairlines.com
   - DOMAIN-SUFFIX,healthline.com
+  - DOMAIN-SUFFIX,hkadoc.com
   - DOMAIN-SUFFIX,holidayhouses.co.nz
-  - DOMAIN-SUFFIX,homes.co.nz
-  - DOMAIN-SUFFIX,hotbot.com
-  - DOMAIN-SUFFIX,hyperivals.app
   - DOMAIN-SUFFIX,iccku.com
-  - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,ikea.com
   - DOMAIN-SUFFIX,ilovepdf.com
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,immigration.govt.nz
+  - DOMAIN-SUFFIX,imperialhotelrotorua.co.nz
   - DOMAIN-SUFFIX,independent.co.uk
   - DOMAIN-SUFFIX,indiatimes.com
+  - DOMAIN-SUFFIX,inihkd.com
   - DOMAIN-SUFFIX,instagram.com
   - DOMAIN-SUFFIX,ird.govt.nz
   - DOMAIN-SUFFIX,islandcraft.com
   - DOMAIN-SUFFIX,ixl.com
   - DOMAIN-SUFFIX,ixxx.com
-  - DOMAIN-SUFFIX,izy0.com
   - DOMAIN-SUFFIX,jbhifi.co.nz
   - DOMAIN-SUFFIX,jbhifi.com.au
   - DOMAIN-SUFFIX,jefftikitaurealestate.com
   - DOMAIN-SUFFIX,jetstar.com
+  - DOMAIN-SUFFIX,jotform.com
   - DOMAIN-SUFFIX,jup9.com
   - DOMAIN-SUFFIX,justanswer.com
-  - DOMAIN-SUFFIX,kikauhut.com
-  - DOMAIN-SUFFIX,kipsharijan.cfd
-  - DOMAIN-SUFFIX,kitesup.co
-  - DOMAIN-SUFFIX,kiwi.com
+  - DOMAIN-SUFFIX,kahoot.it
+  - DOMAIN-SUFFIX,khanacademy.org
   - DOMAIN-SUFFIX,kiwibank.co.nz
   - DOMAIN-SUFFIX,klickex.com
   - DOMAIN-SUFFIX,kmart.co.nz
   - DOMAIN-SUFFIX,kmart.com.au
+  - DOMAIN-SUFFIX,kogan.com
   - DOMAIN-SUFFIX,kokalagooncruises.com
   - DOMAIN-SUFFIX,linkedin.com
+  - DOMAIN-SUFFIX,linktr.ee
   - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,livejasmin.com
   - DOMAIN-SUFFIX,luckykraaled.cyou
   - DOMAIN-SUFFIX,luugy.com
   - DOMAIN-SUFFIX,made-in-china.com
-  - DOMAIN-SUFFIX,maramadayspa.com
   - DOMAIN-SUFFIX,marine-deals.co.nz
+  - DOMAIN-SUFFIX,mastercard.com
   - DOMAIN-SUFFIX,mayoclinic.org
   - DOMAIN-SUFFIX,meetheage.com
   - DOMAIN-SUFFIX,merriam-webster.com
   - DOMAIN-SUFFIX,messenger.com
   - DOMAIN-SUFFIX,met.gov.fj
-  - DOMAIN-SUFFIX,meteoblue.com
   - DOMAIN-SUFFIX,metservice.com
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,mightyape.co.nz
-  - DOMAIN-SUFFIX,mirimirispa.com
   - DOMAIN-SUFFIX,mitre10.co.nz
   - DOMAIN-SUFFIX,mks98.com
-  - DOMAIN-SUFFIX,movie-box.co
   - DOMAIN-SUFFIX,movieweb.com
   - DOMAIN-SUFFIX,mp3juice.sc
   - DOMAIN-SUFFIX,msd.govt.nz
   - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,muribeachclubhotel.com
   - DOMAIN-SUFFIX,musac.io
+  - DOMAIN-SUFFIX,mydramawave.com
+  - DOMAIN-SUFFIX,myheritage.com
   - DOMAIN-SUFFIX,mylotto.co.nz
   - DOMAIN-SUFFIX,nabooki.com
   - DOMAIN-SUFFIX,nautilusresortrarotonga.com
   - DOMAIN-SUFFIX,nbcnews.com
-  - DOMAIN-SUFFIX,nbpublic.com
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,news.com.au
+  - DOMAIN-SUFFIX,news24.com.au
+  - DOMAIN-SUFFIX,newsroom.co.nz
   - DOMAIN-SUFFIX,newstalkzb.co.nz
-  - DOMAIN-SUFFIX,nih.gov
   - DOMAIN-SUFFIX,nine.com.au
-  - DOMAIN-SUFFIX,nn125.com
   - DOMAIN-SUFFIX,noelleeming.co.nz
-  - DOMAIN-SUFFIX,noodlemagazine.com
   - DOMAIN-SUFFIX,novattipayments.com
   - DOMAIN-SUFFIX,nrl.com
   - DOMAIN-SUFFIX,nytimes.com
@@ -248,7 +243,6 @@ payload:
   - DOMAIN-SUFFIX,oceanescaperesort.com
   - DOMAIN-SUFFIX,odt.co.nz
   - DOMAIN-SUFFIX,office.com
-  - DOMAIN-SUFFIX,office365.com
   - DOMAIN-SUFFIX,omg10.com
   - DOMAIN-SUFFIX,one.nz
   - DOMAIN-SUFFIX,oneroof.co.nz
@@ -256,33 +250,28 @@ payload:
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,otbrarotonga.com
   - DOMAIN-SUFFIX,ourdream.ai
+  - DOMAIN-SUFFIX,ox989.com
+  - DOMAIN-SUFFIX,oxfordabstracts.com
   - DOMAIN-SUFFIX,oxforddigital.com.au
   - DOMAIN-SUFFIX,pacificresort.com
-  - DOMAIN-SUFFIX,paknsave.co.nz
+  - DOMAIN-SUFFIX,paradisesupplies.net
   - DOMAIN-SUFFIX,passports.govt.nz
-  - DOMAIN-SUFFIX,paymarkclick.co.nz
   - DOMAIN-SUFFIX,paypal.com
   - DOMAIN-SUFFIX,pbtech.co.nz
   - DOMAIN-SUFFIX,people.com
   - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,pjhit.com
-  - DOMAIN-SUFFIX,planetf1.com
   - DOMAIN-SUFFIX,planetrugby.com
   - DOMAIN-SUFFIX,plusgrade.com
   - DOMAIN-SUFFIX,pmn.co.nz
   - DOMAIN-SUFFIX,poki.com
+  - DOMAIN-SUFFIX,ponant.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,pskt.io
   - DOMAIN-SUFFIX,qantas.com
-  - DOMAIN-SUFFIX,quillbot.com
   - DOMAIN-SUFFIX,quora.com
-  - DOMAIN-SUFFIX,racingnews365.com
   - DOMAIN-SUFFIX,rarobuggytours.com
-  - DOMAIN-SUFFIX,rarocars.com
-  - DOMAIN-SUFFIX,rarosafaritours.com
-  - DOMAIN-SUFFIX,rarotongabrewery.com
-  - DOMAIN-SUFFIX,rcdn-web.com
   - DOMAIN-SUFFIX,realestate.co.nz
   - DOMAIN-SUFFIX,realestate.com.au
   - DOMAIN-SUFFIX,realme.govt.nz
@@ -290,25 +279,25 @@ payload:
   - DOMAIN-SUFFIX,recipetineats.com
   - DOMAIN-SUFFIX,reddit.com
   - DOMAIN-SUFFIX,redtube.com
-  - DOMAIN-SUFFIX,reflectionsonrarotonga.com
   - DOMAIN-SUFFIX,rentalcarmanager.com
   - DOMAIN-SUFFIX,resort-tavae.com
   - DOMAIN-SUFFIX,reuters.com
   - DOMAIN-SUFFIX,reverselookup.com
   - DOMAIN-SUFFIX,rexby.com
   - DOMAIN-SUFFIX,rezdy.com
-  - DOMAIN-SUFFIX,rlwc2026.com
+  - DOMAIN-SUFFIX,riderarotonga.com
+  - DOMAIN-SUFFIX,rm.com
   - DOMAIN-SUFFIX,rm358.com
   - DOMAIN-SUFFIX,rmscloud.com
   - DOMAIN-SUFFIX,rnz.co.nz
   - DOMAIN-SUFFIX,roblox.com
-  - DOMAIN-SUFFIX,rottentomatoes.com
   - DOMAIN-SUFFIX,ruck.co.uk
   - DOMAIN-SUFFIX,rugby.com.au
   - DOMAIN-SUFFIX,rugbypass.com
   - DOMAIN-SUFFIX,rule34video.com
   - DOMAIN-SUFFIX,rxnvg.com
   - DOMAIN-SUFFIX,sabre.com
+  - DOMAIN-SUFFIX,safetyappstore.space
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,sanctuaryrarotonga.com
   - DOMAIN-SUFFIX,savefrom.net
@@ -317,32 +306,29 @@ payload:
   - DOMAIN-SUFFIX,seek.com
   - DOMAIN-SUFFIX,services.govt.nz
   - DOMAIN-SUFFIX,setmore.com
-  - DOMAIN-SUFFIX,sexable.tv
-  - DOMAIN-SUFFIX,sharepoint.com
+  - DOMAIN-SUFFIX,sexdot.top
   - DOMAIN-SUFFIX,shein.com
   - DOMAIN-SUFFIX,shop.app
   - DOMAIN-SUFFIX,shopify.com
   - DOMAIN-SUFFIX,simple.life
   - DOMAIN-SUFFIX,simpleflying.com
   - DOMAIN-SUFFIX,skyscanner.net
-  - DOMAIN-SUFFIX,skysportnow.co.nz
   - DOMAIN-SUFFIX,skysports.com
   - DOMAIN-SUFFIX,smh.com.au
   - DOMAIN-SUFFIX,snorkelcookislands.com
-  - DOMAIN-SUFFIX,southernliving.com
   - DOMAIN-SUFFIX,spark.co.nz
   - DOMAIN-SUFFIX,speedtest.net
-  - DOMAIN-SUFFIX,spinqe.com
+  - DOMAIN-SUFFIX,sportshard.com
   - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,spotlightstores.com
   - DOMAIN-SUFFIX,starlink.com
   - DOMAIN-SUFFIX,steampowered.com
+  - DOMAIN-SUFFIX,streetartutopia.com
   - DOMAIN-SUFFIX,strikeout.im
   - DOMAIN-SUFFIX,stripchat.com
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,stuff.co.nz
-  - DOMAIN-SUFFIX,superdomen.online
-  - DOMAIN-SUFFIX,surf-forecast.com
+  - DOMAIN-SUFFIX,surveymonkey.com
   - DOMAIN-SUFFIX,szlxskj.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,t0t.online
@@ -353,15 +339,14 @@ payload:
   - DOMAIN-SUFFIX,tekingtours.com
   - DOMAIN-SUFFIX,telegraph.co.uk
   - DOMAIN-SUFFIX,temu.com
-  - DOMAIN-SUFFIX,tetr.com
+  - DOMAIN-SUFFIX,theconversation.com
   - DOMAIN-SUFFIX,theguardian.com
   - DOMAIN-SUFFIX,themaneaspa.com
   - DOMAIN-SUFFIX,thepost.co.nz
   - DOMAIN-SUFFIX,thepress.co.nz
   - DOMAIN-SUFFIX,therarotongan.com
-  - DOMAIN-SUFFIX,thesunsetresort.com
+  - DOMAIN-SUFFIX,thespinoff.co.nz
   - DOMAIN-SUFFIX,thetimes.com
-  - DOMAIN-SUFFIX,thevakacruise.com
   - DOMAIN-SUFFIX,thewarehouse.co.nz
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,tide-forecast.com
@@ -378,27 +363,23 @@ payload:
   - DOMAIN-SUFFIX,trip.com
   - DOMAIN-SUFFIX,tripadvisor.co.nz
   - DOMAIN-SUFFIX,tripadvisor.com
+  - DOMAIN-SUFFIX,tripadvisor.com.au
   - DOMAIN-SUFFIX,tukrd.com
-  - DOMAIN-SUFFIX,tupatransport.com
-  - DOMAIN-SUFFIX,tvnz.co.nz
-  - DOMAIN-SUFFIX,ufcwatchstreaming.space
+  - DOMAIN-SUFFIX,u5s5.com
   - DOMAIN-SUFFIX,ultimate-guitar.com
   - DOMAIN-SUFFIX,upges.com
-  - DOMAIN-SUFFIX,uplcm.com
+  - DOMAIN-SUFFIX,usatoday.com
   - DOMAIN-SUFFIX,usp.ac.fj
-  - DOMAIN-SUFFIX,vaimarestaurant.com
-  - DOMAIN-SUFFIX,variety.com
   - DOMAIN-SUFFIX,viator.com
   - DOMAIN-SUFFIX,vilisburgerjoint.com
   - DOMAIN-SUFFIX,vipbox1.com
   - DOMAIN-SUFFIX,vipboxi.net
-  - DOMAIN-SUFFIX,vipboxtv.sk
   - DOMAIN-SUFFIX,vipboxtv.st
+  - DOMAIN-SUFFIX,vltlk.com
   - DOMAIN-SUFFIX,vote.nz
-  - DOMAIN-SUFFIX,vpnapptoggle.com
-  - DOMAIN-SUFFIX,waikatotimes.co.nz
   - DOMAIN-SUFFIX,weather.com
-  - DOMAIN-SUFFIX,weatherwatch.co.nz
+  - DOMAIN-SUFFIX,webscorer.com
+  - DOMAIN-SUFFIX,westernunion.com
   - DOMAIN-SUFFIX,westpac.co.nz
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,wikipedia.org
@@ -407,9 +388,7 @@ payload:
   - DOMAIN-SUFFIX,windy.com
   - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,woolworths.co.nz
-  - DOMAIN-SUFFIX,workandincome.govt.nz
-  - DOMAIN-SUFFIX,wunderground.com
-  - DOMAIN-SUFFIX,wusum.com
+  - DOMAIN-SUFFIX,world.rugby
   - DOMAIN-SUFFIX,www.govt.nz
   - DOMAIN-SUFFIX,wy903.com
   - DOMAIN-SUFFIX,x.com
@@ -417,7 +396,6 @@ payload:
   - DOMAIN-SUFFIX,xero.com
   - DOMAIN-SUFFIX,xhaccess.com
   - DOMAIN-SUFFIX,xhamster.com
-  - DOMAIN-SUFFIX,xhamster1.desi
   - DOMAIN-SUFFIX,xhamsterlive.com
   - DOMAIN-SUFFIX,xnxx.com
   - DOMAIN-SUFFIX,xvideos.com
@@ -426,6 +404,7 @@ payload:
   - DOMAIN-SUFFIX,youporn.com
   - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,yr.no
+  - DOMAIN-SUFFIX,yxrcr.com
   - DOMAIN-SUFFIX,yzwtz.com
   - DOMAIN-SUFFIX,zerogpt.com
   - DOMAIN-SUFFIX,zerotackle.com

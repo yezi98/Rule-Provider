@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: PE
 # 秘鲁（Peru）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 781 条（IPv4: 508 / IPv6: 273）
+# 规则统计: 共 778 条（IPv4: 506 / IPv6: 272）
 # ============================================================
 IP-CIDR,104.164.148.0/24,no-resolve
 IP-CIDR,131.161.100.0/22,no-resolve
@@ -18,7 +18,6 @@ IP-CIDR,132.251.192.0/19,no-resolve
 IP-CIDR,132.255.0.0/22,no-resolve
 IP-CIDR,132.255.236.0/22,no-resolve
 IP-CIDR,138.117.160.0/22,no-resolve
-IP-CIDR,138.185.116.0/22,no-resolve
 IP-CIDR,138.185.13.0/24,no-resolve
 IP-CIDR,138.185.14.0/23,no-resolve
 IP-CIDR,138.186.76.0/22,no-resolve
@@ -231,7 +230,6 @@ IP-CIDR,201.130.24.0/22,no-resolve
 IP-CIDR,201.131.121.0/24,no-resolve
 IP-CIDR,201.131.220.0/22,no-resolve
 IP-CIDR,201.131.67.0/24,no-resolve
-IP-CIDR,201.150.60.0/22,no-resolve
 IP-CIDR,201.158.52.0/22,no-resolve
 IP-CIDR,201.218.131.0/24,no-resolve
 IP-CIDR,201.218.136.0/24,no-resolve
@@ -568,10 +566,10 @@ IP-CIDR6,2803:2fa0::/32,no-resolve
 IP-CIDR6,2803:3050::/32,no-resolve
 IP-CIDR6,2803:3140::/32,no-resolve
 IP-CIDR6,2803:3230::/32,no-resolve
+IP-CIDR6,2803:34b0::/32,no-resolve
 IP-CIDR6,2803:34e0::/32,no-resolve
 IP-CIDR6,2803:350::/32,no-resolve
 IP-CIDR6,2803:3530::/32,no-resolve
-IP-CIDR6,2803:3580::/32,no-resolve
 IP-CIDR6,2803:3750::/32,no-resolve
 IP-CIDR6,2803:3790::/32,no-resolve
 IP-CIDR6,2803:38d0::/32,no-resolve
@@ -651,7 +649,6 @@ IP-CIDR6,2803:6720::/32,no-resolve
 IP-CIDR6,2803:6790::/32,no-resolve
 IP-CIDR6,2803:6910::/32,no-resolve
 IP-CIDR6,2803:6ae0::/32,no-resolve
-IP-CIDR6,2803:6d50::/32,no-resolve
 IP-CIDR6,2803:7180::/32,no-resolve
 IP-CIDR6,2803:71e0::/32,no-resolve
 IP-CIDR6,2803:7410::/32,no-resolve

@@ -1,17 +1,19 @@
 # ============================================================
 # Rule-Provider: AO
 # 安哥拉（Angola）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 198 条（IPv4: 155 / IPv6: 43）
+# 规则统计: 共 201 条（IPv4: 157 / IPv6: 44）
 # ============================================================
 IP-CIDR,102.129.129.0/24,no-resolve
 IP-CIDR,102.130.192.0/19,no-resolve
 IP-CIDR,102.130.64.0/21,no-resolve
+IP-CIDR,102.200.126.0/24,no-resolve
 IP-CIDR,102.200.200.0/22,no-resolve
 IP-CIDR,102.201.200.0/22,no-resolve
 IP-CIDR,102.201.212.0/22,no-resolve
 IP-CIDR,102.201.216.0/21,no-resolve
+IP-CIDR,102.201.224.0/22,no-resolve
 IP-CIDR,102.201.52.0/22,no-resolve
 IP-CIDR,102.202.0.0/22,no-resolve
 IP-CIDR,102.202.244.0/22,no-resolve
@@ -169,6 +171,7 @@ IP-CIDR6,2001:43f8:7c0::/48,no-resolve
 IP-CIDR6,2001:43f8:9d0::/48,no-resolve
 IP-CIDR6,2001:43f8:a80::/48,no-resolve
 IP-CIDR6,2001:43f8:dc0::/48,no-resolve
+IP-CIDR6,2001:43fe:b800::/48,no-resolve
 IP-CIDR6,2804:3674::/32,no-resolve
 IP-CIDR6,2a07:6040::/29,no-resolve
 IP-CIDR6,2c0f:11c0::/32,no-resolve

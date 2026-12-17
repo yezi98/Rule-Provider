@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: IS
 # 冰岛（Iceland）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 273 条（IPv4: 180 / IPv6: 93）
+# 规则统计: 共 279 条（IPv4: 186 / IPv6: 93）
 # ============================================================
 payload:
   - IP-CIDR,103.146.102.0/24,no-resolve
@@ -35,6 +35,7 @@ payload:
   - IP-CIDR,185.111.36.0/22,no-resolve
   - IP-CIDR,185.112.144.0/22,no-resolve
   - IP-CIDR,185.112.204.0/22,no-resolve
+  - IP-CIDR,185.117.14.0/23,no-resolve
   - IP-CIDR,185.118.32.0/22,no-resolve
   - IP-CIDR,185.119.124.0/22,no-resolve
   - IP-CIDR,185.123.196.0/22,no-resolve
@@ -81,6 +82,7 @@ payload:
   - IP-CIDR,185.44.240.0/22,no-resolve
   - IP-CIDR,185.45.76.0/22,no-resolve
   - IP-CIDR,185.56.12.0/22,no-resolve
+  - IP-CIDR,185.57.92.0/22,no-resolve
   - IP-CIDR,185.62.60.0/22,no-resolve
   - IP-CIDR,185.66.215.0/24,no-resolve
   - IP-CIDR,185.67.180.0/22,no-resolve
@@ -151,6 +153,9 @@ payload:
   - IP-CIDR,82.148.64.0/19,no-resolve
   - IP-CIDR,82.221.0.0/16,no-resolve
   - IP-CIDR,83.173.0.0/18,no-resolve
+  - IP-CIDR,84.243.185.0/24,no-resolve
+  - IP-CIDR,84.243.186.0/24,no-resolve
+  - IP-CIDR,84.243.191.0/24,no-resolve
   - IP-CIDR,85.116.64.0/19,no-resolve
   - IP-CIDR,85.137.128.0/19,no-resolve
   - IP-CIDR,85.155.8.0/24,no-resolve
@@ -169,6 +174,7 @@ payload:
   - IP-CIDR,89.147.108.0/22,no-resolve
   - IP-CIDR,89.160.128.0/17,no-resolve
   - IP-CIDR,89.17.128.0/19,no-resolve
+  - IP-CIDR,89.213.131.0/24,no-resolve
   - IP-CIDR,91.199.134.0/24,no-resolve
   - IP-CIDR,91.208.22.0/24,no-resolve
   - IP-CIDR,91.216.255.0/24,no-resolve

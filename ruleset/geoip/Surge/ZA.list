@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: ZA
 # 南非（South Africa）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 2544 条（IPv4: 1973 / IPv6: 571）
+# 规则统计: 共 2547 条（IPv4: 1977 / IPv6: 570）
 # ============================================================
 IP-CIDR,102.128.136.0/21,no-resolve
 IP-CIDR,102.128.144.0/20,no-resolve
@@ -96,6 +96,8 @@ IP-CIDR,102.177.112.0/20,no-resolve
 IP-CIDR,102.177.128.0/18,no-resolve
 IP-CIDR,102.177.64.0/21,no-resolve
 IP-CIDR,102.182.0.0/16,no-resolve
+IP-CIDR,102.200.104.0/22,no-resolve
+IP-CIDR,102.200.124.0/23,no-resolve
 IP-CIDR,102.200.148.0/22,no-resolve
 IP-CIDR,102.200.164.0/22,no-resolve
 IP-CIDR,102.200.168.0/23,no-resolve
@@ -105,6 +107,8 @@ IP-CIDR,102.200.20.0/22,no-resolve
 IP-CIDR,102.200.220.0/23,no-resolve
 IP-CIDR,102.200.224.0/21,no-resolve
 IP-CIDR,102.200.238.0/24,no-resolve
+IP-CIDR,102.200.24.0/22,no-resolve
+IP-CIDR,102.200.4.0/22,no-resolve
 IP-CIDR,102.201.100.0/22,no-resolve
 IP-CIDR,102.201.108.0/23,no-resolve
 IP-CIDR,102.201.112.0/22,no-resolve
@@ -485,7 +489,7 @@ IP-CIDR,102.220.216.0/22,no-resolve
 IP-CIDR,102.220.232.0/22,no-resolve
 IP-CIDR,102.220.248.0/24,no-resolve
 IP-CIDR,102.220.252.0/22,no-resolve
-IP-CIDR,102.220.48.0/21,no-resolve
+IP-CIDR,102.220.52.0/22,no-resolve
 IP-CIDR,102.220.60.0/22,no-resolve
 IP-CIDR,102.220.64.0/21,no-resolve
 IP-CIDR,102.220.76.0/22,no-resolve
@@ -2217,7 +2221,6 @@ IP-CIDR6,2c0f:5220::/32,no-resolve
 IP-CIDR6,2c0f:5240::/32,no-resolve
 IP-CIDR6,2c0f:5420::/32,no-resolve
 IP-CIDR6,2c0f:5440::/32,no-resolve
-IP-CIDR6,2c0f:5540::/32,no-resolve
 IP-CIDR6,2c0f:55c0::/32,no-resolve
 IP-CIDR6,2c0f:5680::/32,no-resolve
 IP-CIDR6,2c0f:5780::/32,no-resolve
@@ -2228,7 +2231,7 @@ IP-CIDR6,2c0f:5a00::/32,no-resolve
 IP-CIDR6,2c0f:5b00::/32,no-resolve
 IP-CIDR6,2c0f:5ca0::/32,no-resolve
 IP-CIDR6,2c0f:5d00::/32,no-resolve
-IP-CIDR6,2c0f:5e00::/32,no-resolve
+IP-CIDR6,2c0f:5e20::/32,no-resolve
 IP-CIDR6,2c0f:5f00::/32,no-resolve
 IP-CIDR6,2c0f:5f80::/32,no-resolve
 IP-CIDR6,2c0f:6000::/32,no-resolve

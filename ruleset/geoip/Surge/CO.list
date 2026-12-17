@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: CO
 # 哥伦比亚（Colombia）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 1689 条（IPv4: 870 / IPv6: 819）
+# 规则统计: 共 1700 条（IPv4: 872 / IPv6: 828）
 # ============================================================
 IP-CIDR,103.133.208.0/22,no-resolve
 IP-CIDR,103.212.83.0/24,no-resolve
@@ -178,7 +178,7 @@ IP-CIDR,181.224.92.0/23,no-resolve
 IP-CIDR,181.225.188.0/22,no-resolve
 IP-CIDR,181.225.64.0/19,no-resolve
 IP-CIDR,181.225.96.0/20,no-resolve
-IP-CIDR,181.232.0.0/17,no-resolve
+IP-CIDR,181.232.64.0/18,no-resolve
 IP-CIDR,181.233.144.0/23,no-resolve
 IP-CIDR,181.233.146.0/24,no-resolve
 IP-CIDR,181.233.154.0/23,no-resolve
@@ -352,10 +352,12 @@ IP-CIDR,198.49.128.0/22,no-resolve
 IP-CIDR,198.51.71.0/24,no-resolve
 IP-CIDR,198.68.240.0/21,no-resolve
 IP-CIDR,199.229.66.0/23,no-resolve
+IP-CIDR,2.152.209.0/24,no-resolve
 IP-CIDR,2.152.224.0/20,no-resolve
 IP-CIDR,2.152.240.0/22,no-resolve
 IP-CIDR,2.152.244.0/23,no-resolve
 IP-CIDR,2.152.33.0/24,no-resolve
+IP-CIDR,2.152.44.0/24,no-resolve
 IP-CIDR,2.152.8.0/21,no-resolve
 IP-CIDR,2.59.193.0/24,no-resolve
 IP-CIDR,200.0.0.0/21,no-resolve
@@ -1181,6 +1183,7 @@ IP-CIDR6,2801:1a:4400::/48,no-resolve
 IP-CIDR6,2801:1a:5800::/48,no-resolve
 IP-CIDR6,2801:1a:6800::/48,no-resolve
 IP-CIDR6,2801:1a:7800::/48,no-resolve
+IP-CIDR6,2801:1a:9800::/48,no-resolve
 IP-CIDR6,2801:1a::/48,no-resolve
 IP-CIDR6,2801:1a:a800::/48,no-resolve
 IP-CIDR6,2801:1a:b000::/48,no-resolve
@@ -1365,6 +1368,7 @@ IP-CIDR6,2803:2990::/32,no-resolve
 IP-CIDR6,2803:2a0::/32,no-resolve
 IP-CIDR6,2803:2a80::/32,no-resolve
 IP-CIDR6,2803:2b50::/32,no-resolve
+IP-CIDR6,2803:2cb0::/32,no-resolve
 IP-CIDR6,2803:2ce0::/32,no-resolve
 IP-CIDR6,2803:2d0::/32,no-resolve
 IP-CIDR6,2803:2d30::/32,no-resolve
@@ -1388,6 +1392,7 @@ IP-CIDR6,2803:3960::/32,no-resolve
 IP-CIDR6,2803:3a50::/32,no-resolve
 IP-CIDR6,2803:3ad0::/32,no-resolve
 IP-CIDR6,2803:3b90::/32,no-resolve
+IP-CIDR6,2803:3cb0::/32,no-resolve
 IP-CIDR6,2803:3d0::/32,no-resolve
 IP-CIDR6,2803:3d60::/32,no-resolve
 IP-CIDR6,2803:3dc0::/32,no-resolve
@@ -1412,6 +1417,7 @@ IP-CIDR6,2803:4930::/32,no-resolve
 IP-CIDR6,2803:4a50::/32,no-resolve
 IP-CIDR6,2803:4a90:2::/47,no-resolve
 IP-CIDR6,2803:4a90:4::/48,no-resolve
+IP-CIDR6,2803:4cb0::/32,no-resolve
 IP-CIDR6,2803:4d20::/32,no-resolve
 IP-CIDR6,2803:4d90::/32,no-resolve
 IP-CIDR6,2803:4de0::/32,no-resolve
@@ -1487,6 +1493,7 @@ IP-CIDR6,2803:7f50:5200::/39,no-resolve
 IP-CIDR6,2803:7f50:5600::/39,no-resolve
 IP-CIDR6,2803:7f50::/35,no-resolve
 IP-CIDR6,2803:8290::/32,no-resolve
+IP-CIDR6,2803:82b0::/32,no-resolve
 IP-CIDR6,2803:830::/32,no-resolve
 IP-CIDR6,2803:8340::/32,no-resolve
 IP-CIDR6,2803:8400::/32,no-resolve
@@ -1506,6 +1513,7 @@ IP-CIDR6,2803:8b80::/32,no-resolve
 IP-CIDR6,2803:8bd0::/32,no-resolve
 IP-CIDR6,2803:8c30::/32,no-resolve
 IP-CIDR6,2803:8ca0::/32,no-resolve
+IP-CIDR6,2803:8cb0::/32,no-resolve
 IP-CIDR6,2803:8cd0::/32,no-resolve
 IP-CIDR6,2803:8d90::/32,no-resolve
 IP-CIDR6,2803:8e30::/32,no-resolve
@@ -1527,6 +1535,7 @@ IP-CIDR6,2803:99e0::/32,no-resolve
 IP-CIDR6,2803:9a50::/32,no-resolve
 IP-CIDR6,2803:9a80::/32,no-resolve
 IP-CIDR6,2803:9bd0::/32,no-resolve
+IP-CIDR6,2803:9cb0::/32,no-resolve
 IP-CIDR6,2803:9ed0::/32,no-resolve
 IP-CIDR6,2803:9f10::/32,no-resolve
 IP-CIDR6,2803:9f90::/32,no-resolve
@@ -1604,10 +1613,12 @@ IP-CIDR6,2803:ca60::/32,no-resolve
 IP-CIDR6,2803:caa0::/32,no-resolve
 IP-CIDR6,2803:cae0::/32,no-resolve
 IP-CIDR6,2803:cb00::/32,no-resolve
+IP-CIDR6,2803:cb0::/32,no-resolve
 IP-CIDR6,2803:cb10::/32,no-resolve
 IP-CIDR6,2803:cc00::/32,no-resolve
 IP-CIDR6,2803:cc30::/32,no-resolve
 IP-CIDR6,2803:cc50::/32,no-resolve
+IP-CIDR6,2803:ccb0::/32,no-resolve
 IP-CIDR6,2803:cd60:5121::/48,no-resolve
 IP-CIDR6,2803:cd60:5131::/48,no-resolve
 IP-CIDR6,2803:cd90::/32,no-resolve

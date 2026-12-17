@@ -1,18 +1,16 @@
 # ============================================================
 # Rule-Provider: MP
 # 北马里亚纳群岛（Northern Mariana Islands）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 323 条（域名: 323）
+# 规则统计: 共 319 条（域名: 319）
 # ============================================================
 payload:
   - DOMAIN-SUFFIX,123moviesfree.net
   - DOMAIN-SUFFIX,1osb.com
-  - DOMAIN-SUFFIX,1xlite-29668.pro
   - DOMAIN-SUFFIX,2osb.com
+  - DOMAIN-SUFFIX,7hyy.com
   - DOMAIN-SUFFIX,99math.com
-  - DOMAIN-SUFFIX,about.google
-  - DOMAIN-SUFFIX,accuweather.com
   - DOMAIN-SUFFIX,achieve3000.com
   - DOMAIN-SUFFIX,adobe.com
   - DOMAIN-SUFFIX,agoda.com
@@ -22,16 +20,15 @@ payload:
   - DOMAIN-SUFFIX,aliexpress.com
   - DOMAIN-SUFFIX,amazon.com
   - DOMAIN-SUFFIX,americanexpress.com
-  - DOMAIN-SUFFIX,aniwaves.ru
   - DOMAIN-SUFFIX,apnews.com
   - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,apps.chrome
-  - DOMAIN-SUFFIX,archive.org
   - DOMAIN-SUFFIX,archiveofourown.org
   - DOMAIN-SUFFIX,asctrust.com
   - DOMAIN-SUFFIX,asurascans.com
   - DOMAIN-SUFFIX,ay267.com
   - DOMAIN-SUFFIX,bankofguam.com
+  - DOMAIN-SUFFIX,bbc.co.uk
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bblaa.com
   - DOMAIN-SUFFIX,beebom.com
@@ -44,14 +41,17 @@ payload:
   - DOMAIN-SUFFIX,blooket.com
   - DOMAIN-SUFFIX,boh.com
   - DOMAIN-SUFFIX,booking.com
+  - DOMAIN-SUFFIX,boomlearning.com
+  - DOMAIN-SUFFIX,brinkhertzunjustly.com
   - DOMAIN-SUFFIX,britannica.com
   - DOMAIN-SUFFIX,calculator.net
-  - DOMAIN-SUFFIX,canva.com
+  - DOMAIN-SUFFIX,calvos.net
   - DOMAIN-SUFFIX,capitalone.com
   - DOMAIN-SUFFIX,carsguam.com
   - DOMAIN-SUFFIX,carssaipan.com
   - DOMAIN-SUFFIX,cbsnews.com
   - DOMAIN-SUFFIX,cengage.com
+  - DOMAIN-SUFFIX,characterstrong.com
   - DOMAIN-SUFFIX,chase.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chcc.health
@@ -63,37 +63,37 @@ payload:
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,clevelandclinic.org
   - DOMAIN-SUFFIX,clever.com
+  - DOMAIN-SUFFIX,cleverhumanizer.ai
   - DOMAIN-SUFFIX,cloud.microsoft
   - DOMAIN-SUFFIX,cnmi.gov
   - DOMAIN-SUFFIX,cnmilaw.gov
   - DOMAIN-SUFFIX,cnmileg.net
   - DOMAIN-SUFFIX,cnmipss.org
   - DOMAIN-SUFFIX,cnn.com
+  - DOMAIN-SUFFIX,code.org
   - DOMAIN-SUFFIX,collegeboard.org
   - DOMAIN-SUFFIX,comix.to
-  - DOMAIN-SUFFIX,commonapp.org
+  - DOMAIN-SUFFIX,commonlit.org
   - DOMAIN-SUFFIX,coupang.com
   - DOMAIN-SUFFIX,coursiv.io
   - DOMAIN-SUFFIX,crazygames.com
   - DOMAIN-SUFFIX,creditkarma.com
-  - DOMAIN-SUFFIX,crosswordlabs.com
   - DOMAIN-SUFFIX,crunchyroll.com
   - DOMAIN-SUFFIX,cucgov.org
-  - DOMAIN-SUFFIX,cursosmarketing.info
+  - DOMAIN-SUFFIX,curseforge.com
   - DOMAIN-SUFFIX,dailymotion.com
   - DOMAIN-SUFFIX,desmos.com
   - DOMAIN-SUFFIX,developcnmi.com
   - DOMAIN-SUFFIX,disasterassistance.gov
   - DOMAIN-SUFFIX,discord.com
   - DOMAIN-SUFFIX,disneyplus.com
-  - DOMAIN-SUFFIX,dochub.com
   - DOMAIN-SUFFIX,docomopacific.com
   - DOMAIN-SUFFIX,dropbox.com
   - DOMAIN-SUFFIX,ebay.com
   - DOMAIN-SUFFIX,edclub.com
   - DOMAIN-SUFFIX,edpuzzle.com
-  - DOMAIN-SUFFIX,ellensrealtyguam.com
   - DOMAIN-SUFFIX,elluciancloud.com
+  - DOMAIN-SUFFIX,epicgames.com
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,erome.com
   - DOMAIN-SUFFIX,espn.com
@@ -101,7 +101,6 @@ payload:
   - DOMAIN-SUFFIX,expedia.com
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,faphouse.com
-  - DOMAIN-SUFFIX,fema.gov
   - DOMAIN-SUFFIX,fhb.com
   - DOMAIN-SUFFIX,fhvfd.com
   - DOMAIN-SUFFIX,flocabulary.com
@@ -109,7 +108,8 @@ payload:
   - DOMAIN-SUFFIX,foxnews.com
   - DOMAIN-SUFFIX,frhiys.com
   - DOMAIN-SUFFIX,frs2c.com
-  - DOMAIN-SUFFIX,gamerant.com
+  - DOMAIN-SUFFIX,futura-sciences.com
+  - DOMAIN-SUFFIX,gap.com
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getepic.com
   - DOMAIN-SUFFIX,getyourguide.com
@@ -120,15 +120,16 @@ payload:
   - DOMAIN-SUFFIX,golzu.com
   - DOMAIN-SUFFIX,google.co.id
   - DOMAIN-SUFFIX,google.com
+  - DOMAIN-SUFFIX,gptzero.me
   - DOMAIN-SUFFIX,grammarly.com
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,guampdn.com
-  - DOMAIN-SUFFIX,guampedia.com
   - DOMAIN-SUFFIX,hai8g.com
   - DOMAIN-SUFFIX,hankyung.com
   - DOMAIN-SUFFIX,hmhco.com
+  - DOMAIN-SUFFIX,hola.org
   - DOMAIN-SUFFIX,homedepot.com
-  - DOMAIN-SUFFIX,humanizeai.pro
+  - DOMAIN-SUFFIX,iccku.com
   - DOMAIN-SUFFIX,id.me
   - DOMAIN-SUFFIX,ign.com
   - DOMAIN-SUFFIX,ilovepdf.com
@@ -141,10 +142,10 @@ payload:
   - DOMAIN-SUFFIX,istockphoto.com
   - DOMAIN-SUFFIX,ite.net
   - DOMAIN-SUFFIX,ixl.com
+  - DOMAIN-SUFFIX,ixxx.com
   - DOMAIN-SUFFIX,jejuair.net
   - DOMAIN-SUFFIX,joongang.co.kr
   - DOMAIN-SUFFIX,jup9.com
-  - DOMAIN-SUFFIX,kahoot.com
   - DOMAIN-SUFFIX,kahoot.it
   - DOMAIN-SUFFIX,khanacademy.org
   - DOMAIN-SUFFIX,kisskh.do
@@ -152,30 +153,24 @@ payload:
   - DOMAIN-SUFFIX,knowledgematters.com
   - DOMAIN-SUFFIX,kour.io
   - DOMAIN-SUFFIX,krillion.io
-  - DOMAIN-SUFFIX,kuam.com
-  - DOMAIN-SUFFIX,lab-aids.com
   - DOMAIN-SUFFIX,lbcexpress.com
   - DOMAIN-SUFFIX,learnfree.org
-  - DOMAIN-SUFFIX,learningchamoru.com
   - DOMAIN-SUFFIX,linkedin.com
   - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,livejasmin.com
   - DOMAIN-SUFFIX,login.gov
   - DOMAIN-SUFFIX,luckykraaled.cyou
-  - DOMAIN-SUFFIX,luugy.com
   - DOMAIN-SUFFIX,macys.com
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,mapnwea.org
   - DOMAIN-SUFFIX,mariananails.store
   - DOMAIN-SUFFIX,marianas.edu
   - DOMAIN-SUFFIX,marianashighschool.com
-  - DOMAIN-SUFFIX,marianaslabor.net
   - DOMAIN-SUFFIX,marianaspress.com
   - DOMAIN-SUFFIX,mathopenref.com
   - DOMAIN-SUFFIX,mayoclinic.org
   - DOMAIN-SUFFIX,merriam-webster.com
   - DOMAIN-SUFFIX,messenger.com
-  - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,mheducation.com
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,mks98.com
@@ -185,68 +180,67 @@ payload:
   - DOMAIN-SUFFIX,mvariety.com
   - DOMAIN-SUFFIX,mydocomopacific.com
   - DOMAIN-SUFFIX,myinstants.com
-  - DOMAIN-SUFFIX,myon.com
+  - DOMAIN-SUFFIX,mymarianas.com
   - DOMAIN-SUFFIX,mypaygo.com
-  - DOMAIN-SUFFIX,namu.wiki
   - DOMAIN-SUFFIX,naver.com
-  - DOMAIN-SUFFIX,navy.mil
   - DOMAIN-SUFFIX,nbcnews.com
   - DOMAIN-SUFFIX,neal.fun
   - DOMAIN-SUFFIX,nearpod.com
+  - DOMAIN-SUFFIX,nervonics.com
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,nih.gov
-  - DOMAIN-SUFFIX,nitrotype.com
   - DOMAIN-SUFFIX,nmijudiciary.gov
   - DOMAIN-SUFFIX,nminewsservice.com
   - DOMAIN-SUFFIX,nn125.com
-  - DOMAIN-SUFFIX,noaa.gov
   - DOMAIN-SUFFIX,noredink.com
-  - DOMAIN-SUFFIX,nwea.org
   - DOMAIN-SUFFIX,nytimes.com
   - DOMAIN-SUFFIX,office.com
   - DOMAIN-SUFFIX,office365.com
   - DOMAIN-SUFFIX,okta.com
+  - DOMAIN-SUFFIX,ome.tv
+  - DOMAIN-SUFFIX,omg10.com
   - DOMAIN-SUFFIX,onlyfans.com
-  - DOMAIN-SUFFIX,opera.com
   - DOMAIN-SUFFIX,oshaeducationcenter.com
-  - DOMAIN-SUFFIX,padlet.com
-  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,ox989.com
   - DOMAIN-SUFFIX,paypal.com
   - DOMAIN-SUFFIX,pearson.com
   - DOMAIN-SUFFIX,penfed.org
   - DOMAIN-SUFFIX,people.com
-  - DOMAIN-SUFFIX,pfcguam.com
   - DOMAIN-SUFFIX,philippineairlines.com
   - DOMAIN-SUFFIX,pinterest.com
+  - DOMAIN-SUFFIX,playdaily.org
   - DOMAIN-SUFFIX,pltw.org
-  - DOMAIN-SUFFIX,plumbingprosgu.com
   - DOMAIN-SUFFIX,poki.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,postguam.com
   - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,prodigygame.com
+  - DOMAIN-SUFFIX,purelynutrient.com
   - DOMAIN-SUFFIX,q13x.com
-  - DOMAIN-SUFFIX,quill.org
   - DOMAIN-SUFFIX,quillbot.com
+  - DOMAIN-SUFFIX,quizizz.com
   - DOMAIN-SUFFIX,quizlet.com
   - DOMAIN-SUFFIX,quora.com
   - DOMAIN-SUFFIX,reddit.com
+  - DOMAIN-SUFFIX,redtube.com
+  - DOMAIN-SUFFIX,remitly.com
   - DOMAIN-SUFFIX,remove.bg
   - DOMAIN-SUFFIX,renaissance-go.com
   - DOMAIN-SUFFIX,researchgate.net
-  - DOMAIN-SUFFIX,reuters.com
   - DOMAIN-SUFFIX,rm358.com
   - DOMAIN-SUFFIX,rnz.co.nz
   - DOMAIN-SUFFIX,roblox.com
   - DOMAIN-SUFFIX,rockauto.com
+  - DOMAIN-SUFFIX,rule34.xxx
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,sba.gov
+  - DOMAIN-SUFFIX,sciencedirect.com
+  - DOMAIN-SUFFIX,screenrant.com
   - DOMAIN-SUFFIX,scribd.com
-  - DOMAIN-SUFFIX,sertastore.com.br
   - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,shop.app
+  - DOMAIN-SUFFIX,shopee.ph
   - DOMAIN-SUFFIX,shopify.com
-  - DOMAIN-SUFFIX,shutterstock.com
   - DOMAIN-SUFFIX,simple.life
   - DOMAIN-SUFFIX,soraapp.com
   - DOMAIN-SUFFIX,soundcloud.com
@@ -256,14 +250,15 @@ payload:
   - DOMAIN-SUFFIX,ssa.gov
   - DOMAIN-SUFFIX,starlink.com
   - DOMAIN-SUFFIX,starmarianasair.com
+  - DOMAIN-SUFFIX,state.gov
   - DOMAIN-SUFFIX,staywellguam.com
   - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-SUFFIX,steampowered.com
-  - DOMAIN-SUFFIX,storyreel.life
   - DOMAIN-SUFFIX,stripchat.com
   - DOMAIN-SUFFIX,studentaid.gov
   - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,superchatlive.com
+  - DOMAIN-SUFFIX,syf.com
   - DOMAIN-SUFFIX,synchrony.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tanholdings.com
@@ -271,48 +266,46 @@ payload:
   - DOMAIN-SUFFIX,teacherspayteachers.com
   - DOMAIN-SUFFIX,techblog.page
   - DOMAIN-SUFFIX,temu.com
-  - DOMAIN-SUFFIX,tenor.com
   - DOMAIN-SUFFIX,theguardian.com
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,tide-forecast.com
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,timeanddate.com
+  - DOMAIN-SUFFIX,timestables.com
   - DOMAIN-SUFFIX,tinkercad.com
   - DOMAIN-SUFFIX,tnaflix.com
-  - DOMAIN-SUFFIX,treasury.gov
   - DOMAIN-SUFFIX,trip.com
   - DOMAIN-SUFFIX,tripadvisor.com
-  - DOMAIN-SUFFIX,tukrd.com
   - DOMAIN-SUFFIX,turnitin.com
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,twpay.net
+  - DOMAIN-SUFFIX,tylerapp.com
   - DOMAIN-SUFFIX,tylerportico.com
   - DOMAIN-SUFFIX,typing.com
   - DOMAIN-SUFFIX,typingclub.com
+  - DOMAIN-SUFFIX,u5s5.com
   - DOMAIN-SUFFIX,ucsc.edu
   - DOMAIN-SUFFIX,ultimate-guitar.com
   - DOMAIN-SUFFIX,united.com
   - DOMAIN-SUFFIX,upges.com
+  - DOMAIN-SUFFIX,ups.com
   - DOMAIN-SUFFIX,usaa.com
   - DOMAIN-SUFFIX,usajobs.gov
+  - DOMAIN-SUFFIX,usatoday.com
   - DOMAIN-SUFFIX,usccb.org
   - DOMAIN-SUFFIX,uscis.gov
   - DOMAIN-SUFFIX,usps.com
-  - DOMAIN-SUFFIX,vocabulary.com
-  - DOMAIN-SUFFIX,vpnapptoggle.com
+  - DOMAIN-SUFFIX,va.gov
   - DOMAIN-SUFFIX,walmart.com
   - DOMAIN-SUFFIX,wayground.com
   - DOMAIN-SUFFIX,weather.com
-  - DOMAIN-SUFFIX,weather.gov
   - DOMAIN-SUFFIX,webcamtoy.com
   - DOMAIN-SUFFIX,weebly.com
   - DOMAIN-SUFFIX,wgu.edu
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,wheelofnames.com
-  - DOMAIN-SUFFIX,wikimedia.org
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,windy.com
-  - DOMAIN-SUFFIX,wordwall.net
   - DOMAIN-SUFFIX,writable.com
   - DOMAIN-SUFFIX,wy903.com
   - DOMAIN-SUFFIX,x.com
@@ -322,10 +315,13 @@ payload:
   - DOMAIN-SUFFIX,xvideos.com
   - DOMAIN-SUFFIX,yahoo.com
   - DOMAIN-SUFFIX,youjizz.com
+  - DOMAIN-SUFFIX,youporn.com
   - DOMAIN-SUFFIX,yourbenefitaccount.com
   - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,ytmp3.gl
+  - DOMAIN-SUFFIX,yzwtz.com
   - DOMAIN-SUFFIX,zerogpt.com
+  - DOMAIN-SUFFIX,zillow.com
   - DOMAIN-SUFFIX,zohopublic.com
   - DOMAIN-SUFFIX,zoom.earth
   - DOMAIN-SUFFIX,zoom.us

@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: GE
 # 格鲁吉亚（Georgia）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 634 条（IPv4: 537 / IPv6: 97）
+# 规则统计: 共 633 条（IPv4: 537 / IPv6: 96）
 # ============================================================
 payload:
   - IP-CIDR,103.114.43.0/24,no-resolve
@@ -548,7 +548,7 @@ payload:
   - IP-CIDR6,2001:67c:2128::/48,no-resolve
   - IP-CIDR6,2001:7f8:11e::/48,no-resolve
   - IP-CIDR6,2001:7f8:14c::/48,no-resolve
-  - IP-CIDR6,2a00:1e68::/30,no-resolve
+  - IP-CIDR6,2a00:1e68::/29,no-resolve
   - IP-CIDR6,2a00:e8c0::/29,no-resolve
   - IP-CIDR6,2a00:f2e0::/32,no-resolve
   - IP-CIDR6,2a01:47a0::/32,no-resolve
@@ -595,7 +595,6 @@ payload:
   - IP-CIDR6,2a0b:6600::/32,no-resolve
   - IP-CIDR6,2a0b:8900::/32,no-resolve
   - IP-CIDR6,2a0b:c4c0::/29,no-resolve
-  - IP-CIDR6,2a0b:ce80::/29,no-resolve
   - IP-CIDR6,2a0b:db80::/29,no-resolve
   - IP-CIDR6,2a0b:f580::/29,no-resolve
   - IP-CIDR6,2a0c:6340::/29,no-resolve

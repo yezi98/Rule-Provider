@@ -1,21 +1,19 @@
 # ============================================================
 # Rule-Provider: IO
 # 英属印度洋领地（British Indian Ocean Territory）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 43 条（域名: 43）
+# 规则统计: 共 40 条（域名: 40）
 # ============================================================
 host-suffix, 1osb.com
 host-suffix, 2osb.com
-host-suffix, aabdw.com
+host-suffix, 7hyy.com
 host-suffix, amazon.co.uk
 host-suffix, amazon.com
 host-suffix, amentumcareers.com
-host-suffix, ay267.com
 host-suffix, bbc.co.uk
 host-suffix, bbc.com
 host-suffix, chatgpt.com
-host-suffix, customergauge.com
 host-suffix, dailymotion.com
 host-suffix, dodcommunitybank.com
 host-suffix, eporner.com
@@ -23,28 +21,27 @@ host-suffix, facebook.com
 host-suffix, faphouse.com
 host-suffix, golzu.com
 host-suffix, google.com
-host-suffix, imdb.com
+host-suffix, hai8g.com
 host-suffix, instagram.com
 host-suffix, io
 host-suffix, jup9.com
 host-suffix, linkedin.com
-host-suffix, myworkdayjobs.com
 host-suffix, navymwrdiegogarcia.com
 host-suffix, netflix.com
+host-suffix, ox989.com
 host-suffix, pornhub.com
 host-suffix, reddit.com
-host-suffix, rxnvg.com
 host-suffix, stripchat.com
 host-suffix, t.me
 host-suffix, theguardian.com
 host-suffix, tiktok.com
-host-suffix, trinzic.com
 host-suffix, upges.com
-host-suffix, volcanodiscovery.com
 host-suffix, weather.com
 host-suffix, wikipedia.org
+host-suffix, wy903.com
 host-suffix, x.com
 host-suffix, xhamster.com
 host-suffix, xnxx.com
 host-suffix, xvideos.com
 host-suffix, youtube.com
+host-suffix, yzwtz.com

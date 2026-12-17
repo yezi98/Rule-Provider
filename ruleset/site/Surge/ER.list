@@ -1,15 +1,19 @@
 # ============================================================
 # Rule-Provider: ER
 # 厄立特里亚（Eritrea）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 60 条（域名: 60）
+# 规则统计: 共 65 条（域名: 65）
 # ============================================================
+DOMAIN-SUFFIX,1nto.com
 DOMAIN-SUFFIX,2osb.com
+DOMAIN-SUFFIX,7hyy.com
 DOMAIN-SUFFIX,academia.edu
 DOMAIN-SUFFIX,aljazeera.com
 DOMAIN-SUFFIX,amazon.ae
 DOMAIN-SUFFIX,amazon.com
+DOMAIN-SUFFIX,apkpure.com
+DOMAIN-SUFFIX,archive.org
 DOMAIN-SUFFIX,ay267.com
 DOMAIN-SUFFIX,bbc.co.uk
 DOMAIN-SUFFIX,bbc.com
@@ -17,24 +21,25 @@ DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,businessinsider.com
 DOMAIN-SUFFIX,careermine.com
 DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,dw.com
+DOMAIN-SUFFIX,ebay.com
 DOMAIN-SUFFIX,er
 DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,faphouse.com
+DOMAIN-SUFFIX,flydubai.com
 DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,goal.com
 DOMAIN-SUFFIX,golzu.com
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,hai8g.com
 DOMAIN-SUFFIX,hot.spot
 DOMAIN-SUFFIX,hotspot.info
+DOMAIN-SUFFIX,hotspot.net
+DOMAIN-SUFFIX,iccku.com
 DOMAIN-SUFFIX,indiatimes.com
 DOMAIN-SUFFIX,infinityfleet.net
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,jup9.com
 DOMAIN-SUFFIX,linkedin.com
-DOMAIN-SUFFIX,msc.com
-DOMAIN-SUFFIX,muow.store
 DOMAIN-SUFFIX,nogomi.uk.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,pinterest.com
@@ -46,22 +51,22 @@ DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,researchgate.net
 DOMAIN-SUFFIX,reuters.com
 DOMAIN-SUFFIX,savefrom.net
-DOMAIN-SUFFIX,sbs.com.au
 DOMAIN-SUFFIX,scribd.com
 DOMAIN-SUFFIX,shabait.com
 DOMAIN-SUFFIX,skysports.com
 DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,theeastafrican.co.ke
 DOMAIN-SUFFIX,theguardian.com
 DOMAIN-SUFFIX,tiekoetter.com
 DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,turkishairlines.com
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,www-y2mate.com
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,xchange-box.com
-DOMAIN-SUFFIX,xhaccess.com
 DOMAIN-SUFFIX,xhamster.com
 DOMAIN-SUFFIX,xnxx.com
 DOMAIN-SUFFIX,xvideos.com
 DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,yzwtz.com

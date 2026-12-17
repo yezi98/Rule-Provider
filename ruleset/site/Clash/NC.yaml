@@ -1,23 +1,23 @@
 # ============================================================
 # Rule-Provider: NC
 # 新喀里多尼亚（New Caledonia）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 644 条（域名: 644）
+# 规则统计: 共 622 条（域名: 622）
 # ============================================================
 payload:
   - DOMAIN-SUFFIX,01net.com
-  - DOMAIN-SUFFIX,1001jeux.fr
   - DOMAIN-SUFFIX,1nto.com
+  - DOMAIN-SUFFIX,1wtz.com
   - DOMAIN-SUFFIX,20minutes.fr
-  - DOMAIN-SUFFIX,22s5.com
-  - DOMAIN-SUFFIX,2folie.com
   - DOMAIN-SUFFIX,2osb.com
   - DOMAIN-SUFFIX,3hentai.net
   - DOMAIN-SUFFIX,750g.com
   - DOMAIN-SUFFIX,7hyy.com
   - DOMAIN-SUFFIX,aabdw.com
   - DOMAIN-SUFFIX,absoluporn.com
+  - DOMAIN-SUFFIX,accuweather.com
+  - DOMAIN-SUFFIX,action.com
   - DOMAIN-SUFFIX,actu.fr
   - DOMAIN-SUFFIX,aelf.org
   - DOMAIN-SUFFIX,agoda.com
@@ -28,6 +28,7 @@ payload:
   - DOMAIN-SUFFIX,airfrance.fr
   - DOMAIN-SUFFIX,alibaba.com
   - DOMAIN-SUFFIX,aliexpress.com
+  - DOMAIN-SUFFIX,alloallo.com
   - DOMAIN-SUFFIX,allocine.fr
   - DOMAIN-SUFFIX,alltricks.fr
   - DOMAIN-SUFFIX,amateurdoporn.com
@@ -41,10 +42,11 @@ payload:
   - DOMAIN-SUFFIX,amedee-taxiboat.com
   - DOMAIN-SUFFIX,ameli.fr
   - DOMAIN-SUFFIX,americanexpress.com
-  - DOMAIN-SUFFIX,anal.media
   - DOMAIN-SUFFIX,anime-sama.to
+  - DOMAIN-SUFFIX,aniverse.fr
   - DOMAIN-SUFFIX,anysex.com
   - DOMAIN-SUFFIX,apkvision.org
+  - DOMAIN-SUFFIX,apmep.fr
   - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,arcgis.com
   - DOMAIN-SUFFIX,archive.org
@@ -53,9 +55,11 @@ payload:
   - DOMAIN-SUFFIX,asurascans.com
   - DOMAIN-SUFFIX,atirnc.com
   - DOMAIN-SUFFIX,auto-doc.fr
+  - DOMAIN-SUFFIX,automobile-magazine.fr
   - DOMAIN-SUFFIX,axonaut.com
   - DOMAIN-SUFFIX,ay267.com
   - DOMAIN-SUFFIX,ayhal.com
+  - DOMAIN-SUFFIX,azmen.com
   - DOMAIN-SUFFIX,aznude.com
   - DOMAIN-SUFFIX,babelio.com
   - DOMAIN-SUFFIX,badoo.com
@@ -63,40 +67,38 @@ payload:
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bblaa.com
   - DOMAIN-SUFFIX,beeg.com
-  - DOMAIN-SUFFIX,bewarespray.com
   - DOMAIN-SUFFIX,bfmtv.com
   - DOMAIN-SUFFIX,biblegateway.com
   - DOMAIN-SUFFIX,bigbrov.com
   - DOMAIN-SUFFIX,bigw.com.au
-  - DOMAIN-SUFFIX,bilibili.tv
+  - DOMAIN-SUFFIX,bimdav.com
   - DOMAIN-SUFFIX,bing.com
+  - DOMAIN-SUFFIX,bintov.com
   - DOMAIN-SUFFIX,blackporn24.com
   - DOMAIN-SUFFIX,blackview.hk
-  - DOMAIN-SUFFIX,bladi.net
   - DOMAIN-SUFFIX,blowjobs.pro
   - DOMAIN-SUFFIX,bnpparibas.com
-  - DOMAIN-SUFFIX,bonporn.com
   - DOMAIN-SUFFIX,book-sudtourisme.com
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,bookmark.xxx
   - DOMAIN-SUFFIX,booknode.com
   - DOMAIN-SUFFIX,borntobefuck.com
+  - DOMAIN-SUFFIX,boulanger.com
   - DOMAIN-SUFFIX,boursedirect.fr
+  - DOMAIN-SUFFIX,boursier.com
   - DOMAIN-SUFFIX,boursobank.com
   - DOMAIN-SUFFIX,boursorama.com
   - DOMAIN-SUFFIX,boyfriendtv.com
   - DOMAIN-SUFFIX,brave.com
-  - DOMAIN-SUFFIX,bred.fr
-  - DOMAIN-SUFFIX,bvoltaire.fr
   - DOMAIN-SUFFIX,cabaigne.net
   - DOMAIN-SUFFIX,calameo.com
   - DOMAIN-SUFFIX,cam4.com
+  - DOMAIN-SUFFIX,camsoda.com
   - DOMAIN-SUFFIX,canalplus-caledonie.com
   - DOMAIN-SUFFIX,canalplus.com
   - DOMAIN-SUFFIX,canalturf.com
-  - DOMAIN-SUFFIX,canva.com
+  - DOMAIN-SUFFIX,capcut.com
   - DOMAIN-SUFFIX,capital.fr
-  - DOMAIN-SUFFIX,car2europe.com
   - DOMAIN-SUFFIX,caradisiac.com
   - DOMAIN-SUFFIX,cardmarket.com
   - DOMAIN-SUFFIX,carrelibertin.com
@@ -104,52 +106,56 @@ payload:
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chaturbate.com
+  - DOMAIN-SUFFIX,checkout.com
   - DOMAIN-SUFFIX,chess.com
   - DOMAIN-SUFFIX,chezcathy.com
   - DOMAIN-SUFFIX,chinapornmovie.com
-  - DOMAIN-SUFFIX,chogangroupspa.com
+  - DOMAIN-SUFFIX,chronopost.fr
+  - DOMAIN-SUFFIX,churchofjesuschrist.org
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,clear-guide.org
-  - DOMAIN-SUFFIX,closermag.fr
   - DOMAIN-SUFFIX,cloud.microsoft
   - DOMAIN-SUFFIX,clubic.com
   - DOMAIN-SUFFIX,cnews.fr
   - DOMAIN-SUFFIX,codesrousseau.fr
-  - DOMAIN-SUFFIX,coinmaster.com
+  - DOMAIN-SUFFIX,coinmarketcap.com
   - DOMAIN-SUFFIX,colliderporn.com
+  - DOMAIN-SUFFIX,comfortweather.com
   - DOMAIN-SUFFIX,comix.to
   - DOMAIN-SUFFIX,concours-sesame.net
+  - DOMAIN-SUFFIX,convertaudiototext.com
+  - DOMAIN-SUFFIX,coqnu.com
   - DOMAIN-SUFFIX,cottonon.com
   - DOMAIN-SUFFIX,courrierinternational.com
   - DOMAIN-SUFFIX,coursdecode.com
   - DOMAIN-SUFFIX,crazygames.com
+  - DOMAIN-SUFFIX,credit-agricole.fr
   - DOMAIN-SUFFIX,creditmutuel.fr
-  - DOMAIN-SUFFIX,crunchyroll.com
   - DOMAIN-SUFFIX,cuisineactuelle.fr
   - DOMAIN-SUFFIX,cuisineaz.com
   - DOMAIN-SUFFIX,culturequizz.com
   - DOMAIN-SUFFIX,dafont.com
   - DOMAIN-SUFFIX,dailymotion.com
-  - DOMAIN-SUFFIX,dap98.com
+  - DOMAIN-SUFFIX,dailyuploads.io
   - DOMAIN-SUFFIX,darknessporn.com
   - DOMAIN-SUFFIX,darty.com
-  - DOMAIN-SUFFIX,datliv.com
+  - DOMAIN-SUFFIX,deblock.com
   - DOMAIN-SUFFIX,decathlon.fr
   - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,defense.gouv.fr
   - DOMAIN-SUFFIX,demotivateur.fr
   - DOMAIN-SUFFIX,deviantart.com
-  - DOMAIN-SUFFIX,dhnet.be
-  - DOMAIN-SUFFIX,discogs.com
+  - DOMAIN-SUFFIX,dhl.com
   - DOMAIN-SUFFIX,discord.com
   - DOMAIN-SUFFIX,disneyplus.com
+  - DOMAIN-SUFFIX,ditrov.com
+  - DOMAIN-SUFFIX,djav.org
   - DOMAIN-SUFFIX,dl-protect.link
-  - DOMAIN-SUFFIX,dokimov.com
-  - DOMAIN-SUFFIX,douane.gouv.fr
+  - DOMAIN-SUFFIX,dobbyporn.com
+  - DOMAIN-SUFFIX,dotivoz.com
   - DOMAIN-SUFFIX,dropbox.com
   - DOMAIN-SUFFIX,duckduckgo.com
   - DOMAIN-SUFFIX,e-hentai.org
-  - DOMAIN-SUFFIX,easy-delivery.com
   - DOMAIN-SUFFIX,ebay.com
   - DOMAIN-SUFFIX,ebay.fr
   - DOMAIN-SUFFIX,ecosia.org
@@ -165,35 +171,31 @@ payload:
   - DOMAIN-SUFFIX,eroarcade.com
   - DOMAIN-SUFFIX,erome.com
   - DOMAIN-SUFFIX,escapenewcaledonia.com
-  - DOMAIN-SUFFIX,essai-groupejeandot.vercel.app
   - DOMAIN-SUFFIX,etsy.com
   - DOMAIN-SUFFIX,etudiant.gouv.fr
   - DOMAIN-SUFFIX,euro4x4parts.com
-  - DOMAIN-SUFFIX,europe1.fr
   - DOMAIN-SUFFIX,eurosport.fr
-  - DOMAIN-SUFFIX,eurotel.fr
   - DOMAIN-SUFFIX,evozen.fr
   - DOMAIN-SUFFIX,examens-concours.gouv.fr
-  - DOMAIN-SUFFIX,extreme-zoophilie.com
+  - DOMAIN-SUFFIX,extranat.fr
   - DOMAIN-SUFFIX,facebook.com
-  - DOMAIN-SUFFIX,fakrov.com
+  - DOMAIN-SUFFIX,familyporner.com
   - DOMAIN-SUFFIX,faphouse.com
+  - DOMAIN-SUFFIX,farsov.com
   - DOMAIN-SUFFIX,favmav.com
   - DOMAIN-SUFFIX,fdj.fr
-  - DOMAIN-SUFFIX,femmeactuelle.fr
+  - DOMAIN-SUFFIX,ffhandball.fr
   - DOMAIN-SUFFIX,fikfap.com
   - DOMAIN-SUFFIX,filmpornofrancais.fr
-  - DOMAIN-SUFFIX,finances.gouv.fr
   - DOMAIN-SUFFIX,flashscore.fr
   - DOMAIN-SUFFIX,flightaware.com
   - DOMAIN-SUFFIX,flightradar24.com
-  - DOMAIN-SUFFIX,flvto.lol
+  - DOMAIN-SUFFIX,flyingblue.com
   - DOMAIN-SUFFIX,fnac.com
   - DOMAIN-SUFFIX,folieporno.fr
   - DOMAIN-SUFFIX,foot01.com
-  - DOMAIN-SUFFIX,football.fr
   - DOMAIN-SUFFIX,footmercato.net
-  - DOMAIN-SUFFIX,footnc.fr
+  - DOMAIN-SUFFIX,fortnite.gg
   - DOMAIN-SUFFIX,forum-militaire.fr
   - DOMAIN-SUFFIX,fpo.xxx
   - DOMAIN-SUFFIX,france.tv
@@ -203,60 +205,56 @@ payload:
   - DOMAIN-SUFFIX,frandroid.com
   - DOMAIN-SUFFIX,franime.fr
   - DOMAIN-SUFFIX,free.fr
-  - DOMAIN-SUFFIX,freedot.info
   - DOMAIN-SUFFIX,freeporno.xxx
+  - DOMAIN-SUFFIX,freeridenc.com
   - DOMAIN-SUFFIX,french-stream.net
-  - DOMAIN-SUFFIX,frhiys.com
-  - DOMAIN-SUFFIX,fs26.lol
+  - DOMAIN-SUFFIX,fs05.lol
   - DOMAIN-SUFFIX,fsolver.fr
   - DOMAIN-SUFFIX,funpom.com
   - DOMAIN-SUFFIX,fuq.com
   - DOMAIN-SUFFIX,futura-sciences.com
   - DOMAIN-SUFFIX,g2nft.com
   - DOMAIN-SUFFIX,gala.fr
+  - DOMAIN-SUFFIX,gardak.com
   - DOMAIN-SUFFIX,gardap.com
   - DOMAIN-SUFFIX,gasspring.com.au
   - DOMAIN-SUFFIX,gaymaletube.com
+  - DOMAIN-SUFFIX,gemo.fr
   - DOMAIN-SUFFIX,geneanet.org
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,geo.fr
   - DOMAIN-SUFFIX,getyourguide.com
   - DOMAIN-SUFFIX,github.com
-  - DOMAIN-SUFFIX,glamuse.com
   - DOMAIN-SUFFIX,golzu.com
+  - DOMAIN-SUFFIX,gong-galaxy.com
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,google.fr
-  - DOMAIN-SUFFIX,gozlov.com
   - DOMAIN-SUFFIX,grainporn.com
-  - DOMAIN-SUFFIX,grannytube.net
   - DOMAIN-SUFFIX,gratuit.xxx
   - DOMAIN-SUFFIX,grazia.fr
-  - DOMAIN-SUFFIX,grifaz.com
   - DOMAIN-SUFFIX,grodiv.com
-  - DOMAIN-SUFFIX,groupe-voltaire.fr
   - DOMAIN-SUFFIX,gupy.fr
   - DOMAIN-SUFFIX,hai8g.com
-  - DOMAIN-SUFFIX,hairywomen.tv
   - DOMAIN-SUFFIX,happy-porn.com
   - DOMAIN-SUFFIX,hdporncomics.com
   - DOMAIN-SUFFIX,hentai-fap.fr
+  - DOMAIN-SUFFIX,hentai-paradise.fr
   - DOMAIN-SUFFIX,hentaiera.com
   - DOMAIN-SUFFIX,heureporno.com
   - DOMAIN-SUFFIX,hilton.com
-  - DOMAIN-SUFFIX,histoires-de-sexe.net
-  - DOMAIN-SUFFIX,holafly.com
   - DOMAIN-SUFFIX,holdgently.com
   - DOMAIN-SUFFIX,homeaffairs.gov.au
   - DOMAIN-SUFFIX,honey-webtoon.org
   - DOMAIN-SUFFIX,honeytoon.com
+  - DOMAIN-SUFFIX,hornybank.com
   - DOMAIN-SUFFIX,hotebonytube.com
   - DOMAIN-SUFFIX,hotels.com
   - DOMAIN-SUFFIX,house-store.com
   - DOMAIN-SUFFIX,hozana.org
   - DOMAIN-SUFFIX,hq-sex-tube.com
   - DOMAIN-SUFFIX,huffingtonpost.fr
+  - DOMAIN-SUFFIX,humanite.fr
   - DOMAIN-SUFFIX,i-run.fr
-  - DOMAIN-SUFFIX,i24news.tv
   - DOMAIN-SUFFIX,ici.fr
   - DOMAIN-SUFFIX,ijavhd.com
   - DOMAIN-SUFFIX,ikea.com
@@ -268,48 +266,40 @@ payload:
   - DOMAIN-SUFFIX,index-education.net
   - DOMAIN-SUFFIX,ineed.porn
   - DOMAIN-SUFFIX,instagram.com
-  - DOMAIN-SUFFIX,instamaz.com
   - DOMAIN-SUFFIX,instant-gaming.com
   - DOMAIN-SUFFIX,interieur.gouv.fr
   - DOMAIN-SUFFIX,intersport.fr
+  - DOMAIN-SUFFIX,iproperty.vu
   - DOMAIN-SUFFIX,ixxx.com
-  - DOMAIN-SUFFIX,izy0.com
   - DOMAIN-SUFFIX,jacquieetmichel.net
   - DOMAIN-SUFFIX,jbhifi.com.au
-  - DOMAIN-SUFFIX,jerk24.com
-  - DOMAIN-SUFFIX,jetpunk.com
   - DOMAIN-SUFFIX,jeune-gay.fr
   - DOMAIN-SUFFIX,jeuxvideo.com
   - DOMAIN-SUFFIX,journaldesfemmes.fr
-  - DOMAIN-SUFFIX,journaldugeek.com
-  - DOMAIN-SUFFIX,justice.gouv.fr
   - DOMAIN-SUFFIX,jw.org
-  - DOMAIN-SUFFIX,kamalav.com
-  - DOMAIN-SUFFIX,karadov.com
+  - DOMAIN-SUFFIX,kahoot.it
+  - DOMAIN-SUFFIX,kamlov.com
   - DOMAIN-SUFFIX,kiabi.com
   - DOMAIN-SUFFIX,kif.tube
   - DOMAIN-SUFFIX,kmart.com.au
   - DOMAIN-SUFFIX,knockporn.com
   - DOMAIN-SUFFIX,kookporn.com
-  - DOMAIN-SUFFIX,kovliv.com
-  - DOMAIN-SUFFIX,ktrmr.com
+  - DOMAIN-SUFFIX,kudosporn.com
   - DOMAIN-SUFFIX,kyara.games
+  - DOMAIN-SUFFIX,labolycee.org
   - DOMAIN-SUFFIX,lachainemeteo.com
   - DOMAIN-SUFFIX,lacoccinelle.net
-  - DOMAIN-SUFFIX,lacremedugaming.fr
   - DOMAIN-SUFFIX,ladepeche.fr
   - DOMAIN-SUFFIX,ladybanana.co.uk
-  - DOMAIN-SUFFIX,lagged.com
-  - DOMAIN-SUFFIX,lajusticerecrute.fr
   - DOMAIN-SUFFIX,lalibre.be
-  - DOMAIN-SUFFIX,lamontagne.fr
   - DOMAIN-SUFFIX,lanouvellerepublique.fr
   - DOMAIN-SUFFIX,laposte.fr
+  - DOMAIN-SUFFIX,laprovence.com
   - DOMAIN-SUFFIX,laredoute.fr
   - DOMAIN-SUFFIX,larepubliquedespyrenees.fr
   - DOMAIN-SUFFIX,larousse.fr
   - DOMAIN-SUFFIX,lassuranceretraite.fr
-  - DOMAIN-SUFFIX,lauradate.com
+  - DOMAIN-SUFFIX,lavoixdunord.fr
   - DOMAIN-SUFFIX,ldlc.com
   - DOMAIN-SUFFIX,leakgallery.com
   - DOMAIN-SUFFIX,leakimedia.com
@@ -320,7 +310,8 @@ payload:
   - DOMAIN-SUFFIX,lefigaro.fr
   - DOMAIN-SUFFIX,leflaner.com
   - DOMAIN-SUFFIX,legifrance.gouv.fr
-  - DOMAIN-SUFFIX,lelscans.net
+  - DOMAIN-SUFFIX,lego.com
+  - DOMAIN-SUFFIX,lejdd.fr
   - DOMAIN-SUFFIX,lemonde.fr
   - DOMAIN-SUFFIX,leparisien.fr
   - DOMAIN-SUFFIX,lepoint.fr
@@ -331,10 +322,13 @@ payload:
   - DOMAIN-SUFFIX,lesechos.fr
   - DOMAIN-SUFFIX,lesnumeriques.com
   - DOMAIN-SUFFIX,letelegramme.fr
-  - DOMAIN-SUFFIX,letribunaldunet.fr
-  - DOMAIN-SUFFIX,letsporn.com
+  - DOMAIN-SUFFIX,letudiant.fr
   - DOMAIN-SUFFIX,lexpress.fr
+  - DOMAIN-SUFFIX,lfda-nc.com
   - DOMAIN-SUFFIX,liberation.fr
+  - DOMAIN-SUFFIX,libramemoria.com
+  - DOMAIN-SUFFIX,lichess.org
+  - DOMAIN-SUFFIX,limdav.com
   - DOMAIN-SUFFIX,lindependant.fr
   - DOMAIN-SUFFIX,linkedin.com
   - DOMAIN-SUFFIX,linternaute.com
@@ -342,8 +336,9 @@ payload:
   - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,liveffn.com
   - DOMAIN-SUFFIX,logicieleducatif.fr
+  - DOMAIN-SUFFIX,lumni.fr
   - DOMAIN-SUFFIX,luxuretv.com
-  - DOMAIN-SUFFIX,m6.fr
+  - DOMAIN-SUFFIX,m1vm.com
   - DOMAIN-SUFFIX,mabanque.bnpparibas
   - DOMAIN-SUFFIX,mabanquenouvellecaledonie.bnpparibas
   - DOMAIN-SUFFIX,machotube.tv
@@ -352,26 +347,20 @@ payload:
   - DOMAIN-SUFFIX,mareespeche.com
   - DOMAIN-SUFFIX,marianne.net
   - DOMAIN-SUFFIX,marieclaire.fr
-  - DOMAIN-SUFFIX,mariefrance.fr
   - DOMAIN-SUFFIX,marinetraffic.com
   - DOMAIN-SUFFIX,marmiton.org
   - DOMAIN-SUFFIX,marriott.com
-  - DOMAIN-SUFFIX,marvov.com
   - DOMAIN-SUFFIX,mat6tube.com
   - DOMAIN-SUFFIX,maxifoot.fr
-  - DOMAIN-SUFFIX,media24.fr
   - DOMAIN-SUFFIX,mediafire.com
   - DOMAIN-SUFFIX,mediapart.fr
-  - DOMAIN-SUFFIX,meetheage.com
-  - DOMAIN-SUFFIX,melty.fr
+  - DOMAIN-SUFFIX,mesenvies.fr
   - DOMAIN-SUFFIX,messenger.com
   - DOMAIN-SUFFIX,meteoconsult.fr
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,midilibre.fr
   - DOMAIN-SUFFIX,milfporn.tv
-  - DOMAIN-SUFFIX,mivdip.com
   - DOMAIN-SUFFIX,mks98.com
-  - DOMAIN-SUFFIX,modesettravaux.fr
   - DOMAIN-SUFFIX,mon-horoscope-du-jour.com
   - DOMAIN-SUFFIX,monabanq.com
   - DOMAIN-SUFFIX,monext.fr
@@ -379,18 +368,18 @@ payload:
   - DOMAIN-SUFFIX,mooringsyachtownership.com
   - DOMAIN-SUFFIX,motorsport.com
   - DOMAIN-SUFFIX,moveyourhand.com
-  - DOMAIN-SUFFIX,movix.zip
   - DOMAIN-SUFFIX,msn.com
-  - DOMAIN-SUFFIX,myheritage.fr
+  - DOMAIN-SUFFIX,mydramawave.com
   - DOMAIN-SUFFIX,myinstants.com
   - DOMAIN-SUFFIX,mym.fans
   - DOMAIN-SUFFIX,mypeopledoc.com
   - DOMAIN-SUFFIX,nakanime.tv
+  - DOMAIN-SUFFIX,nandov.com
   - DOMAIN-SUFFIX,narto-drama.com
+  - DOMAIN-SUFFIX,nationalgeographic.fr
   - DOMAIN-SUFFIX,naturabuy.fr
-  - DOMAIN-SUFFIX,nbpublic.com
+  - DOMAIN-SUFFIX,nba.com
   - DOMAIN-SUFFIX,nc
-  - DOMAIN-SUFFIX,neocine.xyz
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,nexusmods.com
   - DOMAIN-SUFFIX,nicematin.com
@@ -398,14 +387,15 @@ payload:
   - DOMAIN-SUFFIX,nike.com
   - DOMAIN-SUFFIX,nintendo.com
   - DOMAIN-SUFFIX,noodlemagazine.com
-  - DOMAIN-SUFFIX,notretemps.com
   - DOMAIN-SUFFIX,notube.lol
   - DOMAIN-SUFFIX,notube.net
   - DOMAIN-SUFFIX,nouvelle-caledonie.gouv.fr
   - DOMAIN-SUFFIX,nouvellecaledonie.travel
+  - DOMAIN-SUFFIX,nouvelobs.com
   - DOMAIN-SUFFIX,nu-bay.com
+  - DOMAIN-SUFFIX,nudevista.be
   - DOMAIN-SUFFIX,nudogram.com
-  - DOMAIN-SUFFIX,nytimes.com
+  - DOMAIN-SUFFIX,numerama.com
   - DOMAIN-SUFFIX,office.com
   - DOMAIN-SUFFIX,office365.com
   - DOMAIN-SUFFIX,ok.ru
@@ -413,47 +403,48 @@ payload:
   - DOMAIN-SUFFIX,onboardicafe.com
   - DOMAIN-SUFFIX,online-reservations.com
   - DOMAIN-SUFFIX,onlyfans.com
-  - DOMAIN-SUFFIX,onwaz.com
   - DOMAIN-SUFFIX,opex360.com
   - DOMAIN-SUFFIX,opodo.fr
-  - DOMAIN-SUFFIX,orange.fr
   - DOMAIN-SUFFIX,oscaro.com
   - DOMAIN-SUFFIX,ouest-france.fr
   - DOMAIN-SUFFIX,ovkaz.com
-  - DOMAIN-SUFFIX,ozap.com
+  - DOMAIN-SUFFIX,p.energy
   - DOMAIN-SUFFIX,padelmatchs.fr
+  - DOMAIN-SUFFIX,padmov.com
   - DOMAIN-SUFFIX,pagesjaunes.fr
   - DOMAIN-SUFFIX,papillesetpupilles.fr
+  - DOMAIN-SUFFIX,parcelsapp.com
   - DOMAIN-SUFFIX,parcoursup-nouvelle-caledonie.fr
+  - DOMAIN-SUFFIX,parismatch.be
   - DOMAIN-SUFFIX,parismatch.com
   - DOMAIN-SUFFIX,paroles.net
   - DOMAIN-SUFFIX,partsouq.com
-  - DOMAIN-SUFFIX,patreon.com
+  - DOMAIN-SUFFIX,payhip.com
   - DOMAIN-SUFFIX,paypal.com
   - DOMAIN-SUFFIX,perfectgirls.xxx
+  - DOMAIN-SUFFIX,perlesandco.com
   - DOMAIN-SUFFIX,pictoa.com
   - DOMAIN-SUFFIX,pimpbunny.com
   - DOMAIN-SUFFIX,pinterest.com
-  - DOMAIN-SUFFIX,pirvab.com
-  - DOMAIN-SUFFIX,pisshamster.com
+  - DOMAIN-SUFFIX,pixabay.com
   - DOMAIN-SUFFIX,platorelay.com
   - DOMAIN-SUFFIX,playstation.com
-  - DOMAIN-SUFFIX,pleinevie.fr
   - DOMAIN-SUFFIX,pmu.fr
+  - DOMAIN-SUFFIX,pobram.com
   - DOMAIN-SUFFIX,pointrouge.com
+  - DOMAIN-SUFFIX,pokepedia.fr
   - DOMAIN-SUFFIX,poki.com
   - DOMAIN-SUFFIX,porn-comic.com
+  - DOMAIN-SUFFIX,porn.com
   - DOMAIN-SUFFIX,porn300.com
   - DOMAIN-SUFFIX,pornbaker.com
   - DOMAIN-SUFFIX,porndroids.com
   - DOMAIN-SUFFIX,pornhat.one
-  - DOMAIN-SUFFIX,pornhat.video
   - DOMAIN-SUFFIX,pornheed.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,pornmike.com
   - DOMAIN-SUFFIX,pornone.com
   - DOMAIN-SUFFIX,pornovore.fr
-  - DOMAIN-SUFFIX,pornoxo.com
   - DOMAIN-SUFFIX,pornpics.com
   - DOMAIN-SUFFIX,porntrex.com
   - DOMAIN-SUFFIX,prepacode-enpc.fr
@@ -461,15 +452,12 @@ payload:
   - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,programme-tv.net
   - DOMAIN-SUFFIX,psychologies.com
-  - DOMAIN-SUFFIX,punishworld.com
   - DOMAIN-SUFFIX,purebreak.com
   - DOMAIN-SUFFIX,purepeople.com
   - DOMAIN-SUFFIX,pussyspace.com
   - DOMAIN-SUFFIX,qantas.com
-  - DOMAIN-SUFFIX,queenmixa.com
-  - DOMAIN-SUFFIX,quizwinz.com
+  - DOMAIN-SUFFIX,qria.me
   - DOMAIN-SUFFIX,qwant.com
-  - DOMAIN-SUFFIX,racingzone.fr
   - DOMAIN-SUFFIX,radioenlignefrance.com
   - DOMAIN-SUFFIX,radiofrance.fr
   - DOMAIN-SUFFIX,reddit.com
@@ -477,32 +465,27 @@ payload:
   - DOMAIN-SUFFIX,reverso.net
   - DOMAIN-SUFFIX,rfi.fr
   - DOMAIN-SUFFIX,roblox.com
+  - DOMAIN-SUFFIX,romsfun.com
+  - DOMAIN-SUFFIX,routedurhum.com
   - DOMAIN-SUFFIX,rtl.fr
   - DOMAIN-SUFFIX,rugbyrama.fr
   - DOMAIN-SUFFIX,rule34.xxx
-  - DOMAIN-SUFFIX,rule34.xyz
   - DOMAIN-SUFFIX,rule34vault.com
   - DOMAIN-SUFFIX,rule34video.com
   - DOMAIN-SUFFIX,rxnvg.com
-  - DOMAIN-SUFFIX,sadrom.com
-  - DOMAIN-SUFFIX,saintebible.com
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,savefrom.net
   - DOMAIN-SUFFIX,savemp3.net
   - DOMAIN-SUFFIX,scan-manga.com
   - DOMAIN-SUFFIX,science-et-vie.com
-  - DOMAIN-SUFFIX,sciencepost.fr
   - DOMAIN-SUFFIX,scribd.com
-  - DOMAIN-SUFFIX,sdcoursenligne.fr
   - DOMAIN-SUFFIX,seloger.com
-  - DOMAIN-SUFFIX,senpai-stream.living
-  - DOMAIN-SUFFIX,senpai-stream.study
   - DOMAIN-SUFFIX,senscritique.com
   - DOMAIN-SUFFIX,service-public.gouv.fr
-  - DOMAIN-SUFFIX,sex.com
+  - DOMAIN-SUFFIX,sexdot.top
   - DOMAIN-SUFFIX,sexefelin.com
   - DOMAIN-SUFFIX,sexetag.com
-  - DOMAIN-SUFFIX,sexkomix2.com
+  - DOMAIN-SUFFIX,sexient.com
   - DOMAIN-SUFFIX,sg.fr
   - DOMAIN-SUFFIX,shein.com
   - DOMAIN-SUFFIX,shopify.com
@@ -515,54 +498,54 @@ payload:
   - DOMAIN-SUFFIX,snapchat.com
   - DOMAIN-SUFFIX,snaptik.app
   - DOMAIN-SUFFIX,snaptube.com
-  - DOMAIN-SUFFIX,socalfi.com
   - DOMAIN-SUFFIX,sofoot.com
   - DOMAIN-SUFFIX,spankbang.com
   - DOMAIN-SUFFIX,sports.fr
   - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,ssstik.io
-  - DOMAIN-SUFFIX,starlink.com
+  - DOMAIN-SUFFIX,stake.com
   - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-SUFFIX,steampowered.com
-  - DOMAIN-SUFFIX,strava.com
   - DOMAIN-SUFFIX,streamzo.fr
   - DOMAIN-SUFFIX,stripchat.com
   - DOMAIN-SUFFIX,sudouest.fr
+  - DOMAIN-SUFFIX,sujetdebac.fr
   - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,supercell.com
   - DOMAIN-SUFFIX,superporn.com
   - DOMAIN-SUFFIX,supersoluce.com
   - DOMAIN-SUFFIX,sushiscan.net
   - DOMAIN-SUFFIX,sxyprn.com
   - DOMAIN-SUFFIX,szlxskj.com
   - DOMAIN-SUFFIX,t.me
-  - DOMAIN-SUFFIX,talkliv.com
   - DOMAIN-SUFFIX,tameteo.com
-  - DOMAIN-SUFFIX,telerama.fr
-  - DOMAIN-SUFFIX,telestar.fr
+  - DOMAIN-SUFFIX,target.com.au
+  - DOMAIN-SUFFIX,techblog.page
   - DOMAIN-SUFFIX,temu.com
   - DOMAIN-SUFFIX,tf1.fr
   - DOMAIN-SUFFIX,tf1info.fr
   - DOMAIN-SUFFIX,theblowers.com
-  - DOMAIN-SUFFIX,theguardian.com
   - DOMAIN-SUFFIX,theporndude.com
   - DOMAIN-SUFFIX,thisvid.com
   - DOMAIN-SUFFIX,thomann.fr
   - DOMAIN-SUFFIX,threads.com
+  - DOMAIN-SUFFIX,thumbzilla.com
   - DOMAIN-SUFFIX,tiava.com
   - DOMAIN-SUFFIX,tik.porn
   - DOMAIN-SUFFIX,tiktok.com
+  - DOMAIN-SUFFIX,timbov.com
   - DOMAIN-SUFFIX,tinder.com
+  - DOMAIN-SUFFIX,tiprov.com
+  - DOMAIN-SUFFIX,tirage.net
   - DOMAIN-SUFFIX,tnaflix.com
   - DOMAIN-SUFFIX,tokyvideo.com
-  - DOMAIN-SUFFIX,toomics.com
   - DOMAIN-SUFFIX,toomics.fr
   - DOMAIN-SUFFIX,topsante.com
   - DOMAIN-SUFFIX,torrent9.to
-  - DOMAIN-SUFFIX,toutlehautparleur.com
   - DOMAIN-SUFFIX,toutlevin.com
-  - DOMAIN-SUFFIX,transfermarkt.fr
+  - DOMAIN-SUFFIX,tradingarenahq.com
+  - DOMAIN-SUFFIX,trimav.com
   - DOMAIN-SUFFIX,tripadvisor.fr
-  - DOMAIN-SUFFIX,trixhentai.com
   - DOMAIN-SUFFIX,trucs-et-astuces.co
   - DOMAIN-SUFFIX,ttinteractive.com
   - DOMAIN-SUFFIX,tube8.com
@@ -570,32 +553,32 @@ payload:
   - DOMAIN-SUFFIX,tubegalore.com
   - DOMAIN-SUFFIX,tubev.sex
   - DOMAIN-SUFFIX,tukif.porn
-  - DOMAIN-SUFFIX,tukifporno.com
-  - DOMAIN-SUFFIX,tukrd.com
   - DOMAIN-SUFFIX,turfomania.fr
   - DOMAIN-SUFFIX,turfoo.fr
   - DOMAIN-SUFFIX,twister.porn
   - DOMAIN-SUFFIX,twitch.tv
-  - DOMAIN-SUFFIX,twizz.com
   - DOMAIN-SUFFIX,twpornstars.com
-  - DOMAIN-SUFFIX,ups.com
+  - DOMAIN-SUFFIX,txxx.com
+  - DOMAIN-SUFFIX,ultimate-guitar.com
+  - DOMAIN-SUFFIX,uplcm.com
+  - DOMAIN-SUFFIX,uptevia.com
+  - DOMAIN-SUFFIX,usinenouvelle.com
   - DOMAIN-SUFFIX,vanityfair.fr
-  - DOMAIN-SUFFIX,varmiv.com
+  - DOMAIN-SUFFIX,varloz.com
   - DOMAIN-SUFFIX,vaticannews.va
-  - DOMAIN-SUFFIX,vaznob.com
+  - DOMAIN-SUFFIX,vertbaudet.fr
   - DOMAIN-SUFFIX,vesselfinder.com
   - DOMAIN-SUFFIX,vidal.fr
+  - DOMAIN-SUFFIX,videopornoinceste.xxx
   - DOMAIN-SUFFIX,videosxgays.com
   - DOMAIN-SUFFIX,vidikids.com
   - DOMAIN-SUFFIX,vinted.fr
   - DOMAIN-SUFFIX,viralxxxporn.com
+  - DOMAIN-SUFFIX,vogue.fr
   - DOMAIN-SUFFIX,voici.fr
   - DOMAIN-SUFFIX,voir-anime.to
   - DOMAIN-SUFFIX,voiranime.rip
-  - DOMAIN-SUFFIX,voirdrama.to
-  - DOMAIN-SUFFIX,vozgov.com
   - DOMAIN-SUFFIX,vporno.tv
-  - DOMAIN-SUFFIX,vrobak.com
   - DOMAIN-SUFFIX,wadrox.com
   - DOMAIN-SUFFIX,wattpad.com
   - DOMAIN-SUFFIX,weather.com
@@ -603,7 +586,6 @@ payload:
   - DOMAIN-SUFFIX,welovetennis.fr
   - DOMAIN-SUFFIX,wetransfer.com
   - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,wiki-masters.com
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,winamax.fr
   - DOMAIN-SUFFIX,windguru.cz
@@ -613,17 +595,15 @@ payload:
   - DOMAIN-SUFFIX,wowhead.com
   - DOMAIN-SUFFIX,wyylde.com
   - DOMAIN-SUFFIX,x.com
-  - DOMAIN-SUFFIX,xalaflix-vf.fr
   - DOMAIN-SUFFIX,xanimu.com
-  - DOMAIN-SUFFIX,xcafe.com
   - DOMAIN-SUFFIX,xe.com
+  - DOMAIN-SUFFIX,xfemaledom.com
   - DOMAIN-SUFFIX,xfree.com
   - DOMAIN-SUFFIX,xfrenchies.com
   - DOMAIN-SUFFIX,xgroovy.com
   - DOMAIN-SUFFIX,xhaccess.com
   - DOMAIN-SUFFIX,xhamster.com
   - DOMAIN-SUFFIX,xhamster.desi
-  - DOMAIN-SUFFIX,xhamster1.desi
   - DOMAIN-SUFFIX,xhamster19.com
   - DOMAIN-SUFFIX,xhamster2.com
   - DOMAIN-SUFFIX,xhamsterlive.com
@@ -635,18 +615,16 @@ payload:
   - DOMAIN-SUFFIX,xxxbule.com
   - DOMAIN-SUFFIX,xxxi.porn
   - DOMAIN-SUFFIX,y2mate.gs
-  - DOMAIN-SUFFIX,yablom.com
+  - DOMAIN-SUFFIX,yadlov.com
   - DOMAIN-SUFFIX,yahoo.com
-  - DOMAIN-SUFFIX,yakmov.com
   - DOMAIN-SUFFIX,youjizz.com
   - DOMAIN-SUFFIX,youporn.com
-  - DOMAIN-SUFFIX,youpornpro.com
   - DOMAIN-SUFFIX,youtube.com
-  - DOMAIN-SUFFIX,ytmp3-fr.com
+  - DOMAIN-SUFFIX,ytmp3.gl
   - DOMAIN-SUFFIX,zadlov.com
   - DOMAIN-SUFFIX,zalando.fr
-  - DOMAIN-SUFFIX,zbporn.com
-  - DOMAIN-SUFFIX,zeendoc.com
-  - DOMAIN-SUFFIX,zendesk.com
   - DOMAIN-SUFFIX,zeturf.fr
+  - DOMAIN-SUFFIX,zone-telechargement.rentals
   - DOMAIN-SUFFIX,zone-turf.fr
+  - DOMAIN-SUFFIX,zonebourse.com
+  - DOMAIN-SUFFIX,zotrof.com

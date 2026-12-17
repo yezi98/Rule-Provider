@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: HU
 # 匈牙利（Hungary）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 921 条（IPv4: 727 / IPv6: 194）
+# 规则统计: 共 922 条（IPv4: 727 / IPv6: 195）
 # ============================================================
 payload:
   - IP-CIDR,109.105.0.0/19,no-resolve
@@ -920,6 +920,7 @@ payload:
   - IP-CIDR6,2a13:b00::/29,no-resolve
   - IP-CIDR6,2a13:dc0::/29,no-resolve
   - IP-CIDR6,2a14:1440::/29,no-resolve
+  - IP-CIDR6,2a14:2280::/29,no-resolve
   - IP-CIDR6,2a14:2f40::/29,no-resolve
   - IP-CIDR6,2a14:4d80::/29,no-resolve
   - IP-CIDR6,2a14:6940::/32,no-resolve

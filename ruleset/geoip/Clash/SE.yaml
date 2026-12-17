@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: SE
 # 瑞典（Sweden）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 3338 条（IPv4: 2388 / IPv6: 950）
+# 规则统计: 共 3345 条（IPv4: 2391 / IPv6: 954）
 # ============================================================
 payload:
   - IP-CIDR,103.103.84.0/22,no-resolve
@@ -54,6 +54,7 @@ payload:
   - IP-CIDR,109.56.0.0/14,no-resolve
   - IP-CIDR,109.74.0.0/20,no-resolve
   - IP-CIDR,109.74.24.0/22,no-resolve
+  - IP-CIDR,116.193.159.0/24,no-resolve
   - IP-CIDR,116.206.168.0/22,no-resolve
   - IP-CIDR,116.51.16.112/28,no-resolve
   - IP-CIDR,117.18.104.0/24,no-resolve
@@ -95,6 +96,7 @@ payload:
   - IP-CIDR,136.0.227.0/24,no-resolve
   - IP-CIDR,136.0.80.0/24,no-resolve
   - IP-CIDR,136.0.91.0/24,no-resolve
+  - IP-CIDR,136.148.172.0/22,no-resolve
   - IP-CIDR,136.148.208.0/20,no-resolve
   - IP-CIDR,136.155.0.0/16,no-resolve
   - IP-CIDR,136.163.0.0/16,no-resolve
@@ -146,6 +148,7 @@ payload:
   - IP-CIDR,144.27.0.0/16,no-resolve
   - IP-CIDR,144.57.0.0/16,no-resolve
   - IP-CIDR,144.63.0.0/16,no-resolve
+  - IP-CIDR,145.11.140.0/23,no-resolve
   - IP-CIDR,145.14.96.0/19,no-resolve
   - IP-CIDR,145.235.0.0/16,no-resolve
   - IP-CIDR,145.241.0.0/16,no-resolve
@@ -1242,6 +1245,7 @@ payload:
   - IP-CIDR,194.76.200.0/22,no-resolve
   - IP-CIDR,194.76.208.0/24,no-resolve
   - IP-CIDR,194.76.224.0/24,no-resolve
+  - IP-CIDR,194.79.16.0/22,no-resolve
   - IP-CIDR,194.8.29.0/24,no-resolve
   - IP-CIDR,194.8.31.0/24,no-resolve
   - IP-CIDR,194.8.81.0/24,no-resolve
@@ -1632,7 +1636,6 @@ payload:
   - IP-CIDR,37.122.144.0/22,no-resolve
   - IP-CIDR,37.123.128.0/18,no-resolve
   - IP-CIDR,37.123.224.0/21,no-resolve
-  - IP-CIDR,37.139.152.0/21,no-resolve
   - IP-CIDR,37.152.56.0/21,no-resolve
   - IP-CIDR,37.153.138.0/23,no-resolve
   - IP-CIDR,37.153.172.0/23,no-resolve
@@ -2063,7 +2066,6 @@ payload:
   - IP-CIDR,85.203.44.0/24,no-resolve
   - IP-CIDR,85.203.47.0/24,no-resolve
   - IP-CIDR,85.203.53.0/24,no-resolve
-  - IP-CIDR,85.208.164.0/22,no-resolve
   - IP-CIDR,85.208.44.0/22,no-resolve
   - IP-CIDR,85.208.80.0/22,no-resolve
   - IP-CIDR,85.224.0.0/13,no-resolve
@@ -2380,6 +2382,7 @@ payload:
   - IP-CIDR,95.109.0.0/17,no-resolve
   - IP-CIDR,95.128.112.0/21,no-resolve
   - IP-CIDR,95.128.98.0/23,no-resolve
+  - IP-CIDR,95.130.115.0/24,no-resolve
   - IP-CIDR,95.130.64.0/21,no-resolve
   - IP-CIDR,95.140.176.0/20,no-resolve
   - IP-CIDR,95.140.64.0/20,no-resolve
@@ -2420,12 +2423,16 @@ payload:
   - IP-CIDR6,2001:678:130::/48,no-resolve
   - IP-CIDR6,2001:678:1324::/48,no-resolve
   - IP-CIDR6,2001:678:1400::/48,no-resolve
+  - IP-CIDR6,2001:678:1428::/48,no-resolve
+  - IP-CIDR6,2001:678:142c::/48,no-resolve
+  - IP-CIDR6,2001:678:1430::/48,no-resolve
   - IP-CIDR6,2001:678:15c::/48,no-resolve
   - IP-CIDR6,2001:678:1a0::/48,no-resolve
   - IP-CIDR6,2001:678:1d4::/48,no-resolve
   - IP-CIDR6,2001:678:1fc::/48,no-resolve
   - IP-CIDR6,2001:678:228::/48,no-resolve
   - IP-CIDR6,2001:678:240::/48,no-resolve
+  - IP-CIDR6,2001:678:28c::/48,no-resolve
   - IP-CIDR6,2001:678:330::/48,no-resolve
   - IP-CIDR6,2001:678:394::/48,no-resolve
   - IP-CIDR6,2001:678:3ec::/48,no-resolve

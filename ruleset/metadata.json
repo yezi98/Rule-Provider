@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-12-17",
   "source": "APNIC + IPtoASN",
   "country_count": 242,
   "global_provider": {
-    "total_cidrs": 177366,
-    "ipv4_cidrs": 107800,
-    "ipv6_cidrs": 69566
+    "total_cidrs": 178051,
+    "ipv4_cidrs": 108313,
+    "ipv6_cidrs": 69738
   },
   "countries": {
     "AD": {
@@ -18,9 +18,9 @@
     "AE": {
       "name_en": "United Arab Emirates",
       "name_zh": "阿联酋",
-      "ipv4_cidrs": 1865,
-      "ipv6_cidrs": 669,
-      "total_cidrs": 2534
+      "ipv4_cidrs": 1870,
+      "ipv6_cidrs": 671,
+      "total_cidrs": 2541
     },
     "AF": {
       "name_en": "Afghanistan",
@@ -46,23 +46,23 @@
     "AL": {
       "name_en": "Albania",
       "name_zh": "阿尔巴尼亚",
-      "ipv4_cidrs": 277,
-      "ipv6_cidrs": 125,
-      "total_cidrs": 402
+      "ipv4_cidrs": 278,
+      "ipv6_cidrs": 126,
+      "total_cidrs": 404
     },
     "AM": {
       "name_en": "Armenia",
       "name_zh": "亚美尼亚",
-      "ipv4_cidrs": 286,
+      "ipv4_cidrs": 290,
       "ipv6_cidrs": 71,
-      "total_cidrs": 357
+      "total_cidrs": 361
     },
     "AO": {
       "name_en": "Angola",
       "name_zh": "安哥拉",
-      "ipv4_cidrs": 155,
-      "ipv6_cidrs": 43,
-      "total_cidrs": 198
+      "ipv4_cidrs": 157,
+      "ipv6_cidrs": 44,
+      "total_cidrs": 201
     },
     "AP": {
       "name_en": "Asia Pacific",
@@ -82,8 +82,8 @@
       "name_en": "Argentina",
       "name_zh": "阿根廷",
       "ipv4_cidrs": 1861,
-      "ipv6_cidrs": 1206,
-      "total_cidrs": 3067
+      "ipv6_cidrs": 1211,
+      "total_cidrs": 3072
     },
     "AS": {
       "name_en": "American Samoa",
@@ -95,16 +95,16 @@
     "AT": {
       "name_en": "Austria",
       "name_zh": "奥地利",
-      "ipv4_cidrs": 2115,
-      "ipv6_cidrs": 700,
-      "total_cidrs": 2815
+      "ipv4_cidrs": 2118,
+      "ipv6_cidrs": 701,
+      "total_cidrs": 2819
     },
     "AU": {
       "name_en": "Australia",
       "name_zh": "澳大利亚",
-      "ipv4_cidrs": 7104,
-      "ipv6_cidrs": 2326,
-      "total_cidrs": 9430
+      "ipv4_cidrs": 7108,
+      "ipv6_cidrs": 2328,
+      "total_cidrs": 9436
     },
     "AW": {
       "name_en": "Aruba",
@@ -124,8 +124,8 @@
       "name_en": "Azerbaijan",
       "name_zh": "阿塞拜疆",
       "ipv4_cidrs": 206,
-      "ipv6_cidrs": 96,
-      "total_cidrs": 302
+      "ipv6_cidrs": 97,
+      "total_cidrs": 303
     },
     "BA": {
       "name_en": "Bosnia and Herzegovina",
@@ -144,16 +144,16 @@
     "BD": {
       "name_en": "Bangladesh",
       "name_zh": "孟加拉国",
-      "ipv4_cidrs": 2641,
-      "ipv6_cidrs": 1698,
-      "total_cidrs": 4339
+      "ipv4_cidrs": 2651,
+      "ipv6_cidrs": 1704,
+      "total_cidrs": 4355
     },
     "BE": {
       "name_en": "Belgium",
       "name_zh": "比利时",
-      "ipv4_cidrs": 1297,
+      "ipv4_cidrs": 1301,
       "ipv6_cidrs": 392,
-      "total_cidrs": 1689
+      "total_cidrs": 1693
     },
     "BF": {
       "name_en": "Burkina Faso",
@@ -228,16 +228,16 @@
     "BR": {
       "name_en": "Brazil",
       "name_zh": "巴西",
-      "ipv4_cidrs": 6569,
-      "ipv6_cidrs": 9109,
-      "total_cidrs": 15678
+      "ipv4_cidrs": 6874,
+      "ipv6_cidrs": 9130,
+      "total_cidrs": 16004
     },
     "BS": {
       "name_en": "Bahamas",
       "name_zh": "巴哈马",
-      "ipv4_cidrs": 40,
+      "ipv4_cidrs": 41,
       "ipv6_cidrs": 10,
-      "total_cidrs": 50
+      "total_cidrs": 51
     },
     "BT": {
       "name_en": "Bhutan",
@@ -256,9 +256,9 @@
     "BY": {
       "name_en": "Belarus",
       "name_zh": "白俄罗斯",
-      "ipv4_cidrs": 147,
+      "ipv4_cidrs": 148,
       "ipv6_cidrs": 39,
-      "total_cidrs": 186
+      "total_cidrs": 187
     },
     "BZ": {
       "name_en": "Belize",
@@ -270,9 +270,9 @@
     "CA": {
       "name_en": "Canada",
       "name_zh": "加拿大",
-      "ipv4_cidrs": 8225,
+      "ipv4_cidrs": 8236,
       "ipv6_cidrs": 1416,
-      "total_cidrs": 9641
+      "total_cidrs": 9652
     },
     "CD": {
       "name_en": "Democratic Republic of the Congo",
@@ -298,9 +298,9 @@
     "CH": {
       "name_en": "Switzerland",
       "name_zh": "瑞士",
-      "ipv4_cidrs": 3117,
+      "ipv4_cidrs": 3123,
       "ipv6_cidrs": 928,
-      "total_cidrs": 4045
+      "total_cidrs": 4051
     },
     "CI": {
       "name_en": "Côte d'Ivoire",
@@ -319,37 +319,37 @@
     "CL": {
       "name_en": "Chile",
       "name_zh": "智利",
-      "ipv4_cidrs": 768,
-      "ipv6_cidrs": 341,
-      "total_cidrs": 1109
+      "ipv4_cidrs": 770,
+      "ipv6_cidrs": 343,
+      "total_cidrs": 1113
     },
     "CM": {
       "name_en": "Cameroon",
       "name_zh": "喀麦隆",
       "ipv4_cidrs": 61,
-      "ipv6_cidrs": 24,
-      "total_cidrs": 85
+      "ipv6_cidrs": 23,
+      "total_cidrs": 84
     },
     "CN": {
       "name_en": "China",
       "name_zh": "中国",
-      "ipv4_cidrs": 7054,
-      "ipv6_cidrs": 2982,
+      "ipv4_cidrs": 7053,
+      "ipv6_cidrs": 2983,
       "total_cidrs": 10036
     },
     "CO": {
       "name_en": "Colombia",
       "name_zh": "哥伦比亚",
-      "ipv4_cidrs": 870,
-      "ipv6_cidrs": 819,
-      "total_cidrs": 1689
+      "ipv4_cidrs": 872,
+      "ipv6_cidrs": 828,
+      "total_cidrs": 1700
     },
     "CR": {
       "name_en": "Costa Rica",
       "name_zh": "哥斯达黎加",
-      "ipv4_cidrs": 232,
-      "ipv6_cidrs": 112,
-      "total_cidrs": 344
+      "ipv4_cidrs": 233,
+      "ipv6_cidrs": 113,
+      "total_cidrs": 346
     },
     "CU": {
       "name_en": "Cuba",
@@ -375,23 +375,23 @@
     "CY": {
       "name_en": "Cyprus",
       "name_zh": "塞浦路斯",
-      "ipv4_cidrs": 2335,
-      "ipv6_cidrs": 446,
-      "total_cidrs": 2781
+      "ipv4_cidrs": 2337,
+      "ipv6_cidrs": 447,
+      "total_cidrs": 2784
     },
     "CZ": {
       "name_en": "Czechia",
       "name_zh": "捷克",
-      "ipv4_cidrs": 1730,
+      "ipv4_cidrs": 1734,
       "ipv6_cidrs": 753,
-      "total_cidrs": 2483
+      "total_cidrs": 2487
     },
     "DE": {
       "name_en": "Germany",
       "name_zh": "德国",
-      "ipv4_cidrs": 10780,
-      "ipv6_cidrs": 3952,
-      "total_cidrs": 14732
+      "ipv4_cidrs": 10803,
+      "ipv6_cidrs": 3973,
+      "total_cidrs": 14776
     },
     "DJ": {
       "name_en": "Djibouti",
@@ -418,8 +418,8 @@
       "name_en": "Dominican Republic",
       "name_zh": "多米尼加",
       "ipv4_cidrs": 455,
-      "ipv6_cidrs": 222,
-      "total_cidrs": 677
+      "ipv6_cidrs": 225,
+      "total_cidrs": 680
     },
     "DZ": {
       "name_en": "Algeria",
@@ -432,15 +432,15 @@
       "name_en": "Ecuador",
       "name_zh": "厄瓜多尔",
       "ipv4_cidrs": 394,
-      "ipv6_cidrs": 285,
-      "total_cidrs": 679
+      "ipv6_cidrs": 286,
+      "total_cidrs": 680
     },
     "EE": {
       "name_en": "Estonia",
       "name_zh": "爱沙尼亚",
-      "ipv4_cidrs": 1103,
-      "ipv6_cidrs": 274,
-      "total_cidrs": 1377
+      "ipv4_cidrs": 1101,
+      "ipv6_cidrs": 279,
+      "total_cidrs": 1380
     },
     "EG": {
       "name_en": "Egypt",
@@ -459,9 +459,9 @@
     "ES": {
       "name_en": "Spain",
       "name_zh": "西班牙",
-      "ipv4_cidrs": 4026,
-      "ipv6_cidrs": 1165,
-      "total_cidrs": 5191
+      "ipv4_cidrs": 4025,
+      "ipv6_cidrs": 1164,
+      "total_cidrs": 5189
     },
     "ET": {
       "name_en": "Ethiopia",
@@ -480,9 +480,9 @@
     "FI": {
       "name_en": "Finland",
       "name_zh": "芬兰",
-      "ipv4_cidrs": 1183,
+      "ipv4_cidrs": 1185,
       "ipv6_cidrs": 341,
-      "total_cidrs": 1524
+      "total_cidrs": 1526
     },
     "FJ": {
       "name_en": "Fiji",
@@ -515,9 +515,9 @@
     "FR": {
       "name_en": "France",
       "name_zh": "法国",
-      "ipv4_cidrs": 6001,
+      "ipv4_cidrs": 6005,
       "ipv6_cidrs": 1917,
-      "total_cidrs": 7918
+      "total_cidrs": 7922
     },
     "GA": {
       "name_en": "Gabon",
@@ -529,9 +529,9 @@
     "GB": {
       "name_en": "United Kingdom",
       "name_zh": "英国",
-      "ipv4_cidrs": 16796,
-      "ipv6_cidrs": 3595,
-      "total_cidrs": 20391
+      "ipv4_cidrs": 16826,
+      "ipv6_cidrs": 3590,
+      "total_cidrs": 20416
     },
     "GD": {
       "name_en": "Grenada",
@@ -544,8 +544,8 @@
       "name_en": "Georgia",
       "name_zh": "格鲁吉亚",
       "ipv4_cidrs": 537,
-      "ipv6_cidrs": 97,
-      "total_cidrs": 634
+      "ipv6_cidrs": 96,
+      "total_cidrs": 633
     },
     "GF": {
       "name_en": "French Guiana",
@@ -571,9 +571,9 @@
     "GI": {
       "name_en": "Gibraltar",
       "name_zh": "直布罗陀",
-      "ipv4_cidrs": 76,
+      "ipv4_cidrs": 75,
       "ipv6_cidrs": 13,
-      "total_cidrs": 89
+      "total_cidrs": 88
     },
     "GL": {
       "name_en": "Greenland",
@@ -592,9 +592,9 @@
     "GN": {
       "name_en": "Guinea",
       "name_zh": "几内亚",
-      "ipv4_cidrs": 26,
-      "ipv6_cidrs": 12,
-      "total_cidrs": 38
+      "ipv4_cidrs": 27,
+      "ipv6_cidrs": 13,
+      "total_cidrs": 40
     },
     "GP": {
       "name_en": "Guadeloupe",
@@ -613,9 +613,9 @@
     "GR": {
       "name_en": "Greece",
       "name_zh": "希腊",
-      "ipv4_cidrs": 568,
+      "ipv4_cidrs": 569,
       "ipv6_cidrs": 153,
-      "total_cidrs": 721
+      "total_cidrs": 722
     },
     "GS": {
       "name_en": "South Georgia and the South Sandwich Islands",
@@ -627,9 +627,9 @@
     "GT": {
       "name_en": "Guatemala",
       "name_zh": "危地马拉",
-      "ipv4_cidrs": 337,
+      "ipv4_cidrs": 338,
       "ipv6_cidrs": 121,
-      "total_cidrs": 458
+      "total_cidrs": 459
     },
     "GU": {
       "name_en": "Guam",
@@ -641,9 +641,9 @@
     "GW": {
       "name_en": "Guinea-Bissau",
       "name_zh": "几内亚比绍",
-      "ipv4_cidrs": 4,
-      "ipv6_cidrs": 2,
-      "total_cidrs": 6
+      "ipv4_cidrs": 6,
+      "ipv6_cidrs": 3,
+      "total_cidrs": 9
     },
     "GY": {
       "name_en": "Guyana",
@@ -655,16 +655,16 @@
     "HK": {
       "name_en": "Hong Kong",
       "name_zh": "中国香港",
-      "ipv4_cidrs": 8049,
-      "ipv6_cidrs": 1499,
-      "total_cidrs": 9548
+      "ipv4_cidrs": 8053,
+      "ipv6_cidrs": 1504,
+      "total_cidrs": 9557
     },
     "HN": {
       "name_en": "Honduras",
       "name_zh": "洪都拉斯",
       "ipv4_cidrs": 308,
-      "ipv6_cidrs": 119,
-      "total_cidrs": 427
+      "ipv6_cidrs": 120,
+      "total_cidrs": 428
     },
     "HR": {
       "name_en": "Croatia",
@@ -684,43 +684,43 @@
       "name_en": "Hungary",
       "name_zh": "匈牙利",
       "ipv4_cidrs": 727,
-      "ipv6_cidrs": 194,
-      "total_cidrs": 921
+      "ipv6_cidrs": 195,
+      "total_cidrs": 922
     },
     "ID": {
       "name_en": "Indonesia",
       "name_zh": "印度尼西亚",
-      "ipv4_cidrs": 5340,
-      "ipv6_cidrs": 2977,
-      "total_cidrs": 8317
+      "ipv4_cidrs": 5372,
+      "ipv6_cidrs": 3014,
+      "total_cidrs": 8386
     },
     "IE": {
       "name_en": "Ireland",
       "name_zh": "爱尔兰",
-      "ipv4_cidrs": 1097,
+      "ipv4_cidrs": 1100,
       "ipv6_cidrs": 315,
-      "total_cidrs": 1412
+      "total_cidrs": 1415
     },
     "IL": {
       "name_en": "Israel",
       "name_zh": "以色列",
-      "ipv4_cidrs": 1181,
-      "ipv6_cidrs": 264,
-      "total_cidrs": 1445
+      "ipv4_cidrs": 1180,
+      "ipv6_cidrs": 263,
+      "total_cidrs": 1443
     },
     "IM": {
       "name_en": "Isle of Man",
       "name_zh": "马恩岛",
-      "ipv4_cidrs": 82,
+      "ipv4_cidrs": 83,
       "ipv6_cidrs": 19,
-      "total_cidrs": 101
+      "total_cidrs": 102
     },
     "IN": {
       "name_en": "India",
       "name_zh": "印度",
-      "ipv4_cidrs": 9008,
-      "ipv6_cidrs": 3046,
-      "total_cidrs": 12054
+      "ipv4_cidrs": 9019,
+      "ipv6_cidrs": 3052,
+      "total_cidrs": 12071
     },
     "IO": {
       "name_en": "British Indian Ocean Territory",
@@ -732,30 +732,30 @@
     "IQ": {
       "name_en": "Iraq",
       "name_zh": "伊拉克",
-      "ipv4_cidrs": 503,
-      "ipv6_cidrs": 132,
-      "total_cidrs": 635
+      "ipv4_cidrs": 504,
+      "ipv6_cidrs": 135,
+      "total_cidrs": 639
     },
     "IR": {
       "name_en": "Iran",
       "name_zh": "伊朗",
-      "ipv4_cidrs": 1880,
-      "ipv6_cidrs": 584,
-      "total_cidrs": 2464
+      "ipv4_cidrs": 1882,
+      "ipv6_cidrs": 585,
+      "total_cidrs": 2467
     },
     "IS": {
       "name_en": "Iceland",
       "name_zh": "冰岛",
-      "ipv4_cidrs": 180,
+      "ipv4_cidrs": 186,
       "ipv6_cidrs": 93,
-      "total_cidrs": 273
+      "total_cidrs": 279
     },
     "IT": {
       "name_en": "Italy",
       "name_zh": "意大利",
-      "ipv4_cidrs": 4173,
-      "ipv6_cidrs": 1275,
-      "total_cidrs": 5448
+      "ipv4_cidrs": 4183,
+      "ipv6_cidrs": 1271,
+      "total_cidrs": 5454
     },
     "JE": {
       "name_en": "Jersey",
@@ -788,23 +788,23 @@
     "KE": {
       "name_en": "Kenya",
       "name_zh": "肯尼亚",
-      "ipv4_cidrs": 442,
-      "ipv6_cidrs": 192,
-      "total_cidrs": 634
+      "ipv4_cidrs": 445,
+      "ipv6_cidrs": 198,
+      "total_cidrs": 643
     },
     "KG": {
       "name_en": "Kyrgyzstan",
       "name_zh": "吉尔吉斯斯坦",
-      "ipv4_cidrs": 240,
+      "ipv4_cidrs": 239,
       "ipv6_cidrs": 35,
-      "total_cidrs": 275
+      "total_cidrs": 274
     },
     "KH": {
       "name_en": "Cambodia",
       "name_zh": "柬埔寨",
-      "ipv4_cidrs": 310,
-      "ipv6_cidrs": 92,
-      "total_cidrs": 402
+      "ipv4_cidrs": 309,
+      "ipv6_cidrs": 91,
+      "total_cidrs": 400
     },
     "KI": {
       "name_en": "Kiribati",
@@ -837,16 +837,16 @@
     "KR": {
       "name_en": "South Korea",
       "name_zh": "韩国",
-      "ipv4_cidrs": 1636,
-      "ipv6_cidrs": 194,
-      "total_cidrs": 1830
+      "ipv4_cidrs": 1637,
+      "ipv6_cidrs": 195,
+      "total_cidrs": 1832
     },
     "KW": {
       "name_en": "Kuwait",
       "name_zh": "科威特",
       "ipv4_cidrs": 134,
-      "ipv6_cidrs": 36,
-      "total_cidrs": 170
+      "ipv6_cidrs": 37,
+      "total_cidrs": 171
     },
     "KY": {
       "name_en": "Cayman Islands",
@@ -858,9 +858,9 @@
     "KZ": {
       "name_en": "Kazakhstan",
       "name_zh": "哈萨克斯坦",
-      "ipv4_cidrs": 1039,
+      "ipv4_cidrs": 1043,
       "ipv6_cidrs": 112,
-      "total_cidrs": 1151
+      "total_cidrs": 1155
     },
     "LA": {
       "name_en": "Laos",
@@ -915,8 +915,8 @@
       "name_en": "Lithuania",
       "name_zh": "立陶宛",
       "ipv4_cidrs": 2396,
-      "ipv6_cidrs": 413,
-      "total_cidrs": 2809
+      "ipv6_cidrs": 394,
+      "total_cidrs": 2790
     },
     "LU": {
       "name_en": "Luxembourg",
@@ -928,9 +928,9 @@
     "LV": {
       "name_en": "Latvia",
       "name_zh": "拉脱维亚",
-      "ipv4_cidrs": 860,
+      "ipv4_cidrs": 861,
       "ipv6_cidrs": 217,
-      "total_cidrs": 1077
+      "total_cidrs": 1078
     },
     "LY": {
       "name_en": "Libya",
@@ -956,16 +956,16 @@
     "MD": {
       "name_en": "Moldova",
       "name_zh": "摩尔多瓦",
-      "ipv4_cidrs": 569,
-      "ipv6_cidrs": 236,
-      "total_cidrs": 805
+      "ipv4_cidrs": 501,
+      "ipv6_cidrs": 217,
+      "total_cidrs": 718
     },
     "ME": {
       "name_en": "Montenegro",
       "name_zh": "黑山",
       "ipv4_cidrs": 48,
-      "ipv6_cidrs": 21,
-      "total_cidrs": 69
+      "ipv6_cidrs": 20,
+      "total_cidrs": 68
     },
     "MF": {
       "name_en": "Saint Martin (French part)",
@@ -1005,16 +1005,16 @@
     "MM": {
       "name_en": "Myanmar",
       "name_zh": "缅甸",
-      "ipv4_cidrs": 262,
-      "ipv6_cidrs": 132,
-      "total_cidrs": 394
+      "ipv4_cidrs": 264,
+      "ipv6_cidrs": 133,
+      "total_cidrs": 397
     },
     "MN": {
       "name_en": "Mongolia",
       "name_zh": "蒙古",
-      "ipv4_cidrs": 138,
+      "ipv4_cidrs": 137,
       "ipv6_cidrs": 55,
-      "total_cidrs": 193
+      "total_cidrs": 192
     },
     "MO": {
       "name_en": "Macao",
@@ -1083,15 +1083,15 @@
       "name_en": "Mexico",
       "name_zh": "墨西哥",
       "ipv4_cidrs": 1285,
-      "ipv6_cidrs": 243,
-      "total_cidrs": 1528
+      "ipv6_cidrs": 246,
+      "total_cidrs": 1531
     },
     "MY": {
       "name_en": "Malaysia",
       "name_zh": "马来西亚",
-      "ipv4_cidrs": 1182,
+      "ipv4_cidrs": 1183,
       "ipv6_cidrs": 365,
-      "total_cidrs": 1547
+      "total_cidrs": 1548
     },
     "MZ": {
       "name_en": "Mozambique",
@@ -1131,9 +1131,9 @@
     "NG": {
       "name_en": "Nigeria",
       "name_zh": "尼日利亚",
-      "ipv4_cidrs": 415,
-      "ipv6_cidrs": 142,
-      "total_cidrs": 557
+      "ipv4_cidrs": 417,
+      "ipv6_cidrs": 143,
+      "total_cidrs": 560
     },
     "NI": {
       "name_en": "Nicaragua",
@@ -1145,23 +1145,23 @@
     "NL": {
       "name_en": "Netherlands",
       "name_zh": "荷兰",
-      "ipv4_cidrs": 11818,
-      "ipv6_cidrs": 5179,
-      "total_cidrs": 16997
+      "ipv4_cidrs": 11886,
+      "ipv6_cidrs": 5226,
+      "total_cidrs": 17112
     },
     "NO": {
       "name_en": "Norway",
       "name_zh": "挪威",
-      "ipv4_cidrs": 1456,
-      "ipv6_cidrs": 496,
-      "total_cidrs": 1952
+      "ipv4_cidrs": 1461,
+      "ipv6_cidrs": 497,
+      "total_cidrs": 1958
     },
     "NP": {
       "name_en": "Nepal",
       "name_zh": "尼泊尔",
-      "ipv4_cidrs": 278,
-      "ipv6_cidrs": 167,
-      "total_cidrs": 445
+      "ipv4_cidrs": 280,
+      "ipv6_cidrs": 169,
+      "total_cidrs": 449
     },
     "NR": {
       "name_en": "Nauru",
@@ -1201,9 +1201,9 @@
     "PE": {
       "name_en": "Peru",
       "name_zh": "秘鲁",
-      "ipv4_cidrs": 508,
-      "ipv6_cidrs": 273,
-      "total_cidrs": 781
+      "ipv4_cidrs": 506,
+      "ipv6_cidrs": 272,
+      "total_cidrs": 778
     },
     "PF": {
       "name_en": "French Polynesia",
@@ -1222,23 +1222,23 @@
     "PH": {
       "name_en": "Philippines",
       "name_zh": "菲律宾",
-      "ipv4_cidrs": 1104,
-      "ipv6_cidrs": 496,
-      "total_cidrs": 1600
+      "ipv4_cidrs": 1107,
+      "ipv6_cidrs": 500,
+      "total_cidrs": 1607
     },
     "PK": {
       "name_en": "Pakistan",
       "name_zh": "巴基斯坦",
-      "ipv4_cidrs": 936,
-      "ipv6_cidrs": 359,
-      "total_cidrs": 1295
+      "ipv4_cidrs": 939,
+      "ipv6_cidrs": 361,
+      "total_cidrs": 1300
     },
     "PL": {
       "name_en": "Poland",
       "name_zh": "波兰",
-      "ipv4_cidrs": 4345,
-      "ipv6_cidrs": 1094,
-      "total_cidrs": 5439
+      "ipv4_cidrs": 4347,
+      "ipv6_cidrs": 1096,
+      "total_cidrs": 5443
     },
     "PM": {
       "name_en": "Saint Pierre and Miquelon",
@@ -1264,9 +1264,9 @@
     "PT": {
       "name_en": "Portugal",
       "name_zh": "葡萄牙",
-      "ipv4_cidrs": 495,
+      "ipv4_cidrs": 496,
       "ipv6_cidrs": 151,
-      "total_cidrs": 646
+      "total_cidrs": 647
     },
     "PW": {
       "name_en": "Palau",
@@ -1285,9 +1285,9 @@
     "QA": {
       "name_en": "Qatar",
       "name_zh": "卡塔尔",
-      "ipv4_cidrs": 58,
+      "ipv4_cidrs": 59,
       "ipv6_cidrs": 25,
-      "total_cidrs": 83
+      "total_cidrs": 84
     },
     "RE": {
       "name_en": "Réunion",
@@ -1299,23 +1299,23 @@
     "RO": {
       "name_en": "Romania",
       "name_zh": "罗马尼亚",
-      "ipv4_cidrs": 4924,
-      "ipv6_cidrs": 552,
-      "total_cidrs": 5476
+      "ipv4_cidrs": 4927,
+      "ipv6_cidrs": 554,
+      "total_cidrs": 5481
     },
     "RS": {
       "name_en": "Serbia",
       "name_zh": "塞尔维亚",
       "ipv4_cidrs": 535,
-      "ipv6_cidrs": 127,
-      "total_cidrs": 662
+      "ipv6_cidrs": 130,
+      "total_cidrs": 665
     },
     "RU": {
       "name_en": "Russia",
       "name_zh": "俄罗斯",
-      "ipv4_cidrs": 10758,
-      "ipv6_cidrs": 2432,
-      "total_cidrs": 13190
+      "ipv4_cidrs": 10773,
+      "ipv6_cidrs": 2429,
+      "total_cidrs": 13202
     },
     "RW": {
       "name_en": "Rwanda",
@@ -1355,16 +1355,16 @@
     "SE": {
       "name_en": "Sweden",
       "name_zh": "瑞典",
-      "ipv4_cidrs": 2388,
-      "ipv6_cidrs": 950,
-      "total_cidrs": 3338
+      "ipv4_cidrs": 2391,
+      "ipv6_cidrs": 954,
+      "total_cidrs": 3345
     },
     "SG": {
       "name_en": "Singapore",
       "name_zh": "新加坡",
-      "ipv4_cidrs": 3236,
-      "ipv6_cidrs": 795,
-      "total_cidrs": 4031
+      "ipv4_cidrs": 3238,
+      "ipv6_cidrs": 796,
+      "total_cidrs": 4034
     },
     "SH": {
       "name_en": "Saint Helena, Ascension and Tristan da Cunha",
@@ -1376,15 +1376,15 @@
     "SI": {
       "name_en": "Slovenia",
       "name_zh": "斯洛文尼亚",
-      "ipv4_cidrs": 577,
+      "ipv4_cidrs": 578,
       "ipv6_cidrs": 163,
-      "total_cidrs": 740
+      "total_cidrs": 741
     },
     "SK": {
       "name_en": "Slovakia",
       "name_zh": "斯洛伐克",
-      "ipv4_cidrs": 493,
-      "ipv6_cidrs": 176,
+      "ipv4_cidrs": 494,
+      "ipv6_cidrs": 175,
       "total_cidrs": 669
     },
     "SL": {
@@ -1425,9 +1425,9 @@
     "SS": {
       "name_en": "South Sudan",
       "name_zh": "南苏丹",
-      "ipv4_cidrs": 33,
-      "ipv6_cidrs": 10,
-      "total_cidrs": 43
+      "ipv4_cidrs": 31,
+      "ipv6_cidrs": 9,
+      "total_cidrs": 40
     },
     "ST": {
       "name_en": "São Tomé and Príncipe",
@@ -1440,8 +1440,8 @@
       "name_en": "El Salvador",
       "name_zh": "萨尔瓦多",
       "ipv4_cidrs": 138,
-      "ipv6_cidrs": 47,
-      "total_cidrs": 185
+      "ipv6_cidrs": 48,
+      "total_cidrs": 186
     },
     "SX": {
       "name_en": "Sint Maarten (Dutch part)",
@@ -1460,9 +1460,9 @@
     "SZ": {
       "name_en": "Eswatini",
       "name_zh": "斯威士兰",
-      "ipv4_cidrs": 26,
+      "ipv4_cidrs": 27,
       "ipv6_cidrs": 9,
-      "total_cidrs": 35
+      "total_cidrs": 36
     },
     "TC": {
       "name_en": "Turks and Caicos Islands",
@@ -1474,9 +1474,9 @@
     "TD": {
       "name_en": "Chad",
       "name_zh": "乍得",
-      "ipv4_cidrs": 20,
+      "ipv4_cidrs": 19,
       "ipv6_cidrs": 5,
-      "total_cidrs": 25
+      "total_cidrs": 24
     },
     "TG": {
       "name_en": "Togo",
@@ -1488,9 +1488,9 @@
     "TH": {
       "name_en": "Thailand",
       "name_zh": "泰国",
-      "ipv4_cidrs": 968,
-      "ipv6_cidrs": 262,
-      "total_cidrs": 1230
+      "ipv4_cidrs": 975,
+      "ipv6_cidrs": 265,
+      "total_cidrs": 1240
     },
     "TJ": {
       "name_en": "Tajikistan",
@@ -1537,9 +1537,9 @@
     "TR": {
       "name_en": "Turkey",
       "name_zh": "土耳其",
-      "ipv4_cidrs": 2294,
+      "ipv4_cidrs": 2295,
       "ipv6_cidrs": 774,
-      "total_cidrs": 3068
+      "total_cidrs": 3069
     },
     "TT": {
       "name_en": "Trinidad and Tobago",
@@ -1558,37 +1558,37 @@
     "TW": {
       "name_en": "Taiwan",
       "name_zh": "中国台湾",
-      "ipv4_cidrs": 957,
-      "ipv6_cidrs": 485,
-      "total_cidrs": 1442
+      "ipv4_cidrs": 959,
+      "ipv6_cidrs": 487,
+      "total_cidrs": 1446
     },
     "TZ": {
       "name_en": "Tanzania",
       "name_zh": "坦桑尼亚",
       "ipv4_cidrs": 231,
-      "ipv6_cidrs": 83,
-      "total_cidrs": 314
+      "ipv6_cidrs": 84,
+      "total_cidrs": 315
     },
     "UA": {
       "name_en": "Ukraine",
       "name_zh": "乌克兰",
-      "ipv4_cidrs": 4003,
-      "ipv6_cidrs": 719,
+      "ipv4_cidrs": 4004,
+      "ipv6_cidrs": 718,
       "total_cidrs": 4722
     },
     "UG": {
       "name_en": "Uganda",
       "name_zh": "乌干达",
-      "ipv4_cidrs": 109,
+      "ipv4_cidrs": 110,
       "ipv6_cidrs": 38,
-      "total_cidrs": 147
+      "total_cidrs": 148
     },
     "US": {
       "name_en": "United States",
       "name_zh": "美国",
-      "ipv4_cidrs": 51341,
-      "ipv6_cidrs": 17467,
-      "total_cidrs": 68808
+      "ipv4_cidrs": 51761,
+      "ipv6_cidrs": 17504,
+      "total_cidrs": 69265
     },
     "UY": {
       "name_en": "Uruguay",
@@ -1600,9 +1600,9 @@
     "UZ": {
       "name_en": "Uzbekistan",
       "name_zh": "乌兹别克斯坦",
-      "ipv4_cidrs": 287,
+      "ipv4_cidrs": 290,
       "ipv6_cidrs": 51,
-      "total_cidrs": 338
+      "total_cidrs": 341
     },
     "VA": {
       "name_en": "Holy See",
@@ -1621,9 +1621,9 @@
     "VE": {
       "name_en": "Venezuela",
       "name_zh": "委内瑞拉",
-      "ipv4_cidrs": 563,
-      "ipv6_cidrs": 246,
-      "total_cidrs": 809
+      "ipv4_cidrs": 564,
+      "ipv6_cidrs": 248,
+      "total_cidrs": 812
     },
     "VG": {
       "name_en": "British Virgin Islands",
@@ -1642,9 +1642,9 @@
     "VN": {
       "name_en": "Vietnam",
       "name_zh": "越南",
-      "ipv4_cidrs": 1374,
-      "ipv6_cidrs": 990,
-      "total_cidrs": 2364
+      "ipv4_cidrs": 1377,
+      "ipv6_cidrs": 993,
+      "total_cidrs": 2370
     },
     "VU": {
       "name_en": "Vanuatu",
@@ -1684,9 +1684,9 @@
     "ZA": {
       "name_en": "South Africa",
       "name_zh": "南非",
-      "ipv4_cidrs": 1973,
-      "ipv6_cidrs": 571,
-      "total_cidrs": 2544
+      "ipv4_cidrs": 1977,
+      "ipv6_cidrs": 570,
+      "total_cidrs": 2547
     },
     "ZM": {
       "name_en": "Zambia",

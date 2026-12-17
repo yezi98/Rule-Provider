@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: DO
 # 多米尼加（Dominican Republic）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 677 条（IPv4: 455 / IPv6: 222）
+# 规则统计: 共 680 条（IPv4: 455 / IPv6: 225）
 # ============================================================
 payload:
   - IP-CIDR,103.207.44.0/22,no-resolve
@@ -499,6 +499,7 @@ payload:
   - IP-CIDR6,2803:26d0::/32,no-resolve
   - IP-CIDR6,2803:2a50::/32,no-resolve
   - IP-CIDR6,2803:2ad0::/32,no-resolve
+  - IP-CIDR6,2803:2b0::/32,no-resolve
   - IP-CIDR6,2803:2b80::/32,no-resolve
   - IP-CIDR6,2803:2e10::/32,no-resolve
   - IP-CIDR6,2803:2ee0::/32,no-resolve
@@ -614,6 +615,7 @@ payload:
   - IP-CIDR6,2803:aad0::/32,no-resolve
   - IP-CIDR6,2803:ab00::/32,no-resolve
   - IP-CIDR6,2803:ab50::/32,no-resolve
+  - IP-CIDR6,2803:acb0::/32,no-resolve
   - IP-CIDR6,2803:ace0::/32,no-resolve
   - IP-CIDR6,2803:ad50::/32,no-resolve
   - IP-CIDR6,2803:ae50::/32,no-resolve
@@ -664,6 +666,7 @@ payload:
   - IP-CIDR6,2803:e950::/32,no-resolve
   - IP-CIDR6,2803:ebd0::/32,no-resolve
   - IP-CIDR6,2803:ec30::/32,no-resolve
+  - IP-CIDR6,2803:ecb0::/32,no-resolve
   - IP-CIDR6,2803:ed0::/32,no-resolve
   - IP-CIDR6,2803:f10::/32,no-resolve
   - IP-CIDR6,2803:f1a0::/32,no-resolve

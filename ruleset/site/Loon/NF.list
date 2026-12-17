@@ -1,23 +1,24 @@
 # ============================================================
 # Rule-Provider: NF
 # 诺福克岛（Norfolk Island）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 23 条（域名: 23）
+# 规则统计: 共 26 条（域名: 26）
 # ============================================================
 DOMAIN-SUFFIX,abc.net.au
 DOMAIN-SUFFIX,amazon.com.au
 DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bom.gov.au
+DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,commbank.com.au
-DOMAIN-SUFFIX,domain.com.au
-DOMAIN-SUFFIX,ebay.com.au
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,indiatimes.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,news.com.au
 DOMAIN-SUFFIX,nf
 DOMAIN-SUFFIX,nine.com.au
+DOMAIN-SUFFIX,nirc.gov.au
 DOMAIN-SUFFIX,norfolkisland.com.au
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,qantas.com
@@ -27,4 +28,6 @@ DOMAIN-SUFFIX,smh.com.au
 DOMAIN-SUFFIX,theguardian.com
 DOMAIN-SUFFIX,tripadvisor.com.au
 DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,yahoo.com
 DOMAIN-SUFFIX,youtube.com

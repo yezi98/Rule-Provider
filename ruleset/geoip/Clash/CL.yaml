@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: CL
 # 智利（Chile）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 1109 条（IPv4: 768 / IPv6: 341）
+# 规则统计: 共 1113 条（IPv4: 770 / IPv6: 343）
 # ============================================================
 payload:
   - IP-CIDR,104.234.7.0/24,no-resolve
@@ -335,6 +335,7 @@ payload:
   - IP-CIDR,199.103.102.0/24,no-resolve
   - IP-CIDR,199.186.28.0/24,no-resolve
   - IP-CIDR,199.58.92.0/22,no-resolve
+  - IP-CIDR,2.152.77.0/24,no-resolve
   - IP-CIDR,200.0.108.0/24,no-resolve
   - IP-CIDR,200.0.115.0/24,no-resolve
   - IP-CIDR,200.0.116.0/23,no-resolve
@@ -760,6 +761,7 @@ payload:
   - IP-CIDR,45.65.240.0/22,no-resolve
   - IP-CIDR,45.68.114.0/23,no-resolve
   - IP-CIDR,45.68.124.0/22,no-resolve
+  - IP-CIDR,45.68.152.0/22,no-resolve
   - IP-CIDR,45.68.16.0/22,no-resolve
   - IP-CIDR,45.68.44.0/22,no-resolve
   - IP-CIDR,45.7.228.0/22,no-resolve
@@ -842,6 +844,7 @@ payload:
   - IP-CIDR6,2801:1f:1800::/48,no-resolve
   - IP-CIDR6,2801:1f:a000::/48,no-resolve
   - IP-CIDR6,2801:1f:b000::/48,no-resolve
+  - IP-CIDR6,2801:1fd::/36,no-resolve
   - IP-CIDR6,2801:2::/32,no-resolve
   - IP-CIDR6,2803:1020::/32,no-resolve
   - IP-CIDR6,2803:1150::/32,no-resolve
@@ -903,6 +906,7 @@ payload:
   - IP-CIDR6,2803:4200::/32,no-resolve
   - IP-CIDR6,2803:420::/32,no-resolve
   - IP-CIDR6,2803:42a0::/32,no-resolve
+  - IP-CIDR6,2803:42b0::/32,no-resolve
   - IP-CIDR6,2803:43a0::/32,no-resolve
   - IP-CIDR6,2803:43c0::/32,no-resolve
   - IP-CIDR6,2803:43e0::/32,no-resolve

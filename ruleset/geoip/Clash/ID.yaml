@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: ID
 # 印度尼西亚（Indonesia）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 8317 条（IPv4: 5340 / IPv6: 2977）
+# 规则统计: 共 8386 条（IPv4: 5372 / IPv6: 3014）
 # ============================================================
 payload:
   - IP-CIDR,101.0.4.0/22,no-resolve
@@ -3475,7 +3475,17 @@ payload:
   - IP-CIDR,141.11.25.0/24,no-resolve
   - IP-CIDR,141.11.78.0/24,no-resolve
   - IP-CIDR,141.11.88.0/23,no-resolve
+  - IP-CIDR,141.229.104.0/23,no-resolve
+  - IP-CIDR,141.229.112.0/22,no-resolve
+  - IP-CIDR,141.229.124.0/23,no-resolve
+  - IP-CIDR,141.229.140.0/22,no-resolve
+  - IP-CIDR,141.229.166.0/23,no-resolve
+  - IP-CIDR,141.229.168.0/22,no-resolve
+  - IP-CIDR,141.229.176.0/21,no-resolve
+  - IP-CIDR,141.229.190.0/23,no-resolve
+  - IP-CIDR,141.229.192.0/22,no-resolve
   - IP-CIDR,141.229.2.0/23,no-resolve
+  - IP-CIDR,141.229.204.0/23,no-resolve
   - IP-CIDR,141.229.24.0/23,no-resolve
   - IP-CIDR,141.229.4.0/23,no-resolve
   - IP-CIDR,141.229.48.0/23,no-resolve
@@ -3483,6 +3493,7 @@ payload:
   - IP-CIDR,141.229.60.0/23,no-resolve
   - IP-CIDR,141.229.66.0/23,no-resolve
   - IP-CIDR,141.229.8.0/23,no-resolve
+  - IP-CIDR,141.229.92.0/23,no-resolve
   - IP-CIDR,141.92.116.0/22,no-resolve
   - IP-CIDR,142.111.188.0/24,no-resolve
   - IP-CIDR,142.111.205.0/24,no-resolve
@@ -4355,7 +4366,9 @@ payload:
   - IP-CIDR,191.222.34.0/23,no-resolve
   - IP-CIDR,192.103.132.0/24,no-resolve
   - IP-CIDR,192.103.46.0/24,no-resolve
+  - IP-CIDR,192.104.80.0/24,no-resolve
   - IP-CIDR,192.122.210.0/24,no-resolve
+  - IP-CIDR,192.124.24.0/24,no-resolve
   - IP-CIDR,192.133.14.0/24,no-resolve
   - IP-CIDR,192.135.210.0/24,no-resolve
   - IP-CIDR,192.135.97.0/24,no-resolve
@@ -4366,8 +4379,19 @@ payload:
   - IP-CIDR,192.144.92.0/22,no-resolve
   - IP-CIDR,192.145.228.0/23,no-resolve
   - IP-CIDR,192.147.114.0/24,no-resolve
+  - IP-CIDR,192.147.151.0/24,no-resolve
+  - IP-CIDR,192.147.152.0/23,no-resolve
+  - IP-CIDR,192.149.149.0/24,no-resolve
+  - IP-CIDR,192.149.239.0/24,no-resolve
+  - IP-CIDR,192.150.200.0/24,no-resolve
+  - IP-CIDR,192.150.220.0/24,no-resolve
   - IP-CIDR,192.152.146.0/24,no-resolve
+  - IP-CIDR,192.152.86.0/23,no-resolve
   - IP-CIDR,192.156.142.0/24,no-resolve
+  - IP-CIDR,192.156.156.0/24,no-resolve
+  - IP-CIDR,192.156.249.0/24,no-resolve
+  - IP-CIDR,192.157.162.0/24,no-resolve
+  - IP-CIDR,192.157.191.0/24,no-resolve
   - IP-CIDR,192.172.246.0/24,no-resolve
   - IP-CIDR,192.188.175.0/24,no-resolve
   - IP-CIDR,192.188.80.0/24,no-resolve
@@ -4398,9 +4422,17 @@ payload:
   - IP-CIDR,192.77.17.0/24,no-resolve
   - IP-CIDR,192.77.8.0/24,no-resolve
   - IP-CIDR,192.82.230.0/24,no-resolve
+  - IP-CIDR,192.83.104.0/24,no-resolve
+  - IP-CIDR,192.83.122.0/24,no-resolve
+  - IP-CIDR,192.84.241.0/24,no-resolve
   - IP-CIDR,192.86.132.0/24,no-resolve
   - IP-CIDR,192.88.101.0/24,no-resolve
+  - IP-CIDR,192.88.102.0/24,no-resolve
+  - IP-CIDR,192.88.119.0/24,no-resolve
+  - IP-CIDR,192.88.80.0/24,no-resolve
   - IP-CIDR,192.92.15.0/24,no-resolve
+  - IP-CIDR,192.94.200.0/24,no-resolve
+  - IP-CIDR,192.94.220.0/24,no-resolve
   - IP-CIDR,192.94.238.0/24,no-resolve
   - IP-CIDR,193.163.127.0/24,no-resolve
   - IP-CIDR,194.34.255.0/24,no-resolve
@@ -5436,8 +5468,10 @@ payload:
   - IP-CIDR6,2001:df0:46c::/48,no-resolve
   - IP-CIDR6,2001:df0:4880::/48,no-resolve
   - IP-CIDR6,2001:df0:48::/48,no-resolve
+  - IP-CIDR6,2001:df0:4a0::/48,no-resolve
   - IP-CIDR6,2001:df0:4d00::/48,no-resolve
   - IP-CIDR6,2001:df0:4dc0::/48,no-resolve
+  - IP-CIDR6,2001:df0:4e0::/48,no-resolve
   - IP-CIDR6,2001:df0:5380::/48,no-resolve
   - IP-CIDR6,2001:df0:5480::/48,no-resolve
   - IP-CIDR6,2001:df0:54c0::/48,no-resolve
@@ -5451,13 +5485,17 @@ payload:
   - IP-CIDR6,2001:df0:6500::/48,no-resolve
   - IP-CIDR6,2001:df0:6540::/48,no-resolve
   - IP-CIDR6,2001:df0:65::/48,no-resolve
+  - IP-CIDR6,2001:df0:660::/48,no-resolve
   - IP-CIDR6,2001:df0:6680::/48,no-resolve
   - IP-CIDR6,2001:df0:6700::/48,no-resolve
   - IP-CIDR6,2001:df0:6780::/48,no-resolve
   - IP-CIDR6,2001:df0:69c0::/48,no-resolve
+  - IP-CIDR6,2001:df0:6a0::/48,no-resolve
   - IP-CIDR6,2001:df0:6b40::/48,no-resolve
+  - IP-CIDR6,2001:df0:6e0::/48,no-resolve
   - IP-CIDR6,2001:df0:6f80::/48,no-resolve
   - IP-CIDR6,2001:df0:7080::/48,no-resolve
+  - IP-CIDR6,2001:df0:720::/48,no-resolve
   - IP-CIDR6,2001:df0:7280::/48,no-resolve
   - IP-CIDR6,2001:df0:7440::/48,no-resolve
   - IP-CIDR6,2001:df0:7500::/48,no-resolve
@@ -5471,6 +5509,8 @@ payload:
   - IP-CIDR6,2001:df0:7c40::/48,no-resolve
   - IP-CIDR6,2001:df0:7d00::/48,no-resolve
   - IP-CIDR6,2001:df0:800::/48,no-resolve
+  - IP-CIDR6,2001:df0:820::/48,no-resolve
+  - IP-CIDR6,2001:df0:860::/48,no-resolve
   - IP-CIDR6,2001:df0:8680::/48,no-resolve
   - IP-CIDR6,2001:df0:8b40::/48,no-resolve
   - IP-CIDR6,2001:df0:8b80::/48,no-resolve
@@ -5478,11 +5518,14 @@ payload:
   - IP-CIDR6,2001:df0:8d80::/48,no-resolve
   - IP-CIDR6,2001:df0:8f00::/48,no-resolve
   - IP-CIDR6,2001:df0:9100::/48,no-resolve
+  - IP-CIDR6,2001:df0:920::/48,no-resolve
   - IP-CIDR6,2001:df0:95c0::/48,no-resolve
+  - IP-CIDR6,2001:df0:960::/48,no-resolve
   - IP-CIDR6,2001:df0:9640::/48,no-resolve
   - IP-CIDR6,2001:df0:96::/48,no-resolve
   - IP-CIDR6,2001:df0:980::/48,no-resolve
   - IP-CIDR6,2001:df0:98::/47,no-resolve
+  - IP-CIDR6,2001:df0:9a0::/48,no-resolve
   - IP-CIDR6,2001:df0:9a::/48,no-resolve
   - IP-CIDR6,2001:df0:9b80::/48,no-resolve
   - IP-CIDR6,2001:df0:9c::/48,no-resolve
@@ -5501,16 +5544,20 @@ payload:
   - IP-CIDR6,2001:df0:a80::/48,no-resolve
   - IP-CIDR6,2001:df0:a8::/48,no-resolve
   - IP-CIDR6,2001:df0:a900::/48,no-resolve
+  - IP-CIDR6,2001:df0:aa0::/48,no-resolve
   - IP-CIDR6,2001:df0:aa::/47,no-resolve
   - IP-CIDR6,2001:df0:ad80::/48,no-resolve
+  - IP-CIDR6,2001:df0:ae0::/48,no-resolve
   - IP-CIDR6,2001:df0:af00::/48,no-resolve
   - IP-CIDR6,2001:df0:b00::/48,no-resolve
   - IP-CIDR6,2001:df0:b1::/48,no-resolve
+  - IP-CIDR6,2001:df0:b20::/48,no-resolve
   - IP-CIDR6,2001:df0:b280::/48,no-resolve
   - IP-CIDR6,2001:df0:b2::/47,no-resolve
   - IP-CIDR6,2001:df0:b300::/48,no-resolve
   - IP-CIDR6,2001:df0:b4::/46,no-resolve
   - IP-CIDR6,2001:df0:b580::/48,no-resolve
+  - IP-CIDR6,2001:df0:b60::/48,no-resolve
   - IP-CIDR6,2001:df0:b8::/48,no-resolve
   - IP-CIDR6,2001:df0:b900::/48,no-resolve
   - IP-CIDR6,2001:df0:ba80::/48,no-resolve
@@ -6322,7 +6369,6 @@ payload:
   - IP-CIDR6,2001:df4:5500::/48,no-resolve
   - IP-CIDR6,2001:df4:5540::/48,no-resolve
   - IP-CIDR6,2001:df4:5580::/48,no-resolve
-  - IP-CIDR6,2001:df4:5680::/48,no-resolve
   - IP-CIDR6,2001:df4:56c0::/48,no-resolve
   - IP-CIDR6,2001:df4:5700::/48,no-resolve
   - IP-CIDR6,2001:df4:58c0::/48,no-resolve
@@ -7364,14 +7410,35 @@ payload:
   - IP-CIDR6,2001:df7:ebc0::/48,no-resolve
   - IP-CIDR6,2001:df7:ec0::/48,no-resolve
   - IP-CIDR6,2001:df7:ec40::/48,no-resolve
+  - IP-CIDR6,2001:df7:ecc0::/48,no-resolve
   - IP-CIDR6,2001:df7:ed00::/48,no-resolve
+  - IP-CIDR6,2001:df7:ee40::/48,no-resolve
+  - IP-CIDR6,2001:df7:eec0::/48,no-resolve
+  - IP-CIDR6,2001:df7:efc0::/48,no-resolve
+  - IP-CIDR6,2001:df7:f040::/48,no-resolve
+  - IP-CIDR6,2001:df7:f0c0::/48,no-resolve
   - IP-CIDR6,2001:df7:f100::/48,no-resolve
+  - IP-CIDR6,2001:df7:f140::/48,no-resolve
+  - IP-CIDR6,2001:df7:f1c0::/48,no-resolve
   - IP-CIDR6,2001:df7:f200::/48,no-resolve
+  - IP-CIDR6,2001:df7:f440::/48,no-resolve
   - IP-CIDR6,2001:df7:f500::/48,no-resolve
+  - IP-CIDR6,2001:df7:f540::/48,no-resolve
+  - IP-CIDR6,2001:df7:f5c0::/48,no-resolve
   - IP-CIDR6,2001:df7:f700::/48,no-resolve
+  - IP-CIDR6,2001:df7:f740::/48,no-resolve
+  - IP-CIDR6,2001:df7:f7c0::/48,no-resolve
+  - IP-CIDR6,2001:df7:f840::/48,no-resolve
+  - IP-CIDR6,2001:df7:f940::/48,no-resolve
   - IP-CIDR6,2001:df7:fa00::/48,no-resolve
+  - IP-CIDR6,2001:df7:fac0::/48,no-resolve
+  - IP-CIDR6,2001:df7:fb40::/48,no-resolve
+  - IP-CIDR6,2001:df7:fdc0::/48,no-resolve
   - IP-CIDR6,2001:df7:fe00::/48,no-resolve
+  - IP-CIDR6,2001:df7:fe40::/48,no-resolve
   - IP-CIDR6,2001:df7:ff00::/48,no-resolve
+  - IP-CIDR6,2001:df7:ff40::/48,no-resolve
+  - IP-CIDR6,2001:df7:ffc0::/48,no-resolve
   - IP-CIDR6,2001:f20::/32,no-resolve
   - IP-CIDR6,2400:1400::/32,no-resolve
   - IP-CIDR6,2400:17e0::/32,no-resolve
@@ -7639,7 +7706,9 @@ payload:
   - IP-CIDR6,2402:82c0::/32,no-resolve
   - IP-CIDR6,2402:82e0::/32,no-resolve
   - IP-CIDR6,2402:8600::/32,no-resolve
+  - IP-CIDR6,2402:86e0::/32,no-resolve
   - IP-CIDR6,2402:8780::/32,no-resolve
+  - IP-CIDR6,2402:8820::/32,no-resolve
   - IP-CIDR6,2402:8ac0::/32,no-resolve
   - IP-CIDR6,2402:8b00::/32,no-resolve
   - IP-CIDR6,2402:9080::/32,no-resolve

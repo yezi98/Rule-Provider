@@ -1,219 +1,198 @@
 # ============================================================
 # Rule-Provider: SZ
 # 斯威士兰（Eswatini）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 1232 条（域名: 1232）
+# 规则统计: 共 1096 条（域名: 1096）
 # ============================================================
 payload:
-  - DOMAIN-SUFFIX,073m.com
   - DOMAIN-SUFFIX,0lin.com
   - DOMAIN-SUFFIX,100crorescompany.com
   - DOMAIN-SUFFIX,123moviesfree.net
+  - DOMAIN-SUFFIX,1337x.la
   - DOMAIN-SUFFIX,1337x.to
   - DOMAIN-SUFFIX,13o.net
   - DOMAIN-SUFFIX,1nto.com
   - DOMAIN-SUFFIX,1win.com
   - DOMAIN-SUFFIX,1x1x5.com
-  - DOMAIN-SUFFIX,20percent.co.za
+  - DOMAIN-SUFFIX,1xlite-32085.pro
   - DOMAIN-SUFFIX,24liveresults.com
   - DOMAIN-SUFFIX,2osb.com
   - DOMAIN-SUFFIX,365scores.com
-  - DOMAIN-SUFFIX,3gdirectpay.com
-  - DOMAIN-SUFFIX,4568r6tue46wu7ye5.blogspot.com
+  - DOMAIN-SUFFIX,49s.co.uk
   - DOMAIN-SUFFIX,4download.net
   - DOMAIN-SUFFIX,4kidsgames.com
-  - DOMAIN-SUFFIX,61yes.com
-  - DOMAIN-SUFFIX,79akq.com
   - DOMAIN-SUFFIX,7hyy.com
-  - DOMAIN-SUFFIX,7r0p1c04515.top
-  - DOMAIN-SUFFIX,808ball15.com
+  - DOMAIN-SUFFIX,7r0p1c4ll1f3.top
   - DOMAIN-SUFFIX,808ball16.com
   - DOMAIN-SUFFIX,888bets.co.mz
   - DOMAIN-SUFFIX,9jarocks.net
   - DOMAIN-SUFFIX,a1sound.co.za
+  - DOMAIN-SUFFIX,aaag.africa
   - DOMAIN-SUFFIX,aabdw.com
   - DOMAIN-SUFFIX,aaxxgames.com
   - DOMAIN-SUFFIX,academia.edu
   - DOMAIN-SUFFIX,academiaerp.com
+  - DOMAIN-SUFFIX,accaglobal.com
   - DOMAIN-SUFFIX,accuweather.com
-  - DOMAIN-SUFFIX,acdcexpress.com
-  - DOMAIN-SUFFIX,aceimg.com
   - DOMAIN-SUFFIX,ackermans.co.za
+  - DOMAIN-SUFFIX,activewellnesslife.com
   - DOMAIN-SUFFIX,adendorff.co.za
   - DOMAIN-SUFFIX,adidas.co.za
-  - DOMAIN-SUFFIX,adobe.com
-  - DOMAIN-SUFFIX,adsboosters.xyz
-  - DOMAIN-SUFFIX,adulsthot.online
+  - DOMAIN-SUFFIX,admeking.com
+  - DOMAIN-SUFFIX,adselect.biz
+  - DOMAIN-SUFFIX,adselect.co.ke
+  - DOMAIN-SUFFIX,adselect.info
+  - DOMAIN-SUFFIX,adselect.net
+  - DOMAIN-SUFFIX,adselect.org
+  - DOMAIN-SUFFIX,adulttempttation.com
   - DOMAIN-SUFFIX,adumoonline.com
-  - DOMAIN-SUFFIX,afriendofvidi.blogspot.com
+  - DOMAIN-SUFFIX,africacdc.org
   - DOMAIN-SUFFIX,afrohouseking.com
   - DOMAIN-SUFFIX,afrohousekings.co.za
   - DOMAIN-SUFFIX,afrointroductions.com
   - DOMAIN-SUFFIX,agoda.com
-  - DOMAIN-SUFFIX,agsportsinc.com
   - DOMAIN-SUFFIX,aiscore.com
-  - DOMAIN-SUFFIX,ajamodars.github.io
-  - DOMAIN-SUFFIX,alandalusflamenco.fr
+  - DOMAIN-SUFFIX,alfalfaemployeeresource.com
   - DOMAIN-SUFFIX,alibaba.com
   - DOMAIN-SUFFIX,aliexpress.com
   - DOMAIN-SUFFIX,alison.com
   - DOMAIN-SUFFIX,aljazeera.com
   - DOMAIN-SUFFIX,allcruisejobs.com
+  - DOMAIN-SUFFIX,allporncomic.com
   - DOMAIN-SUFFIX,almahyraa1233.blogspot.com
-  - DOMAIN-SUFFIX,almamaterinternationalschool.co.za
-  - DOMAIN-SUFFIX,aloghor.com
-  - DOMAIN-SUFFIX,altcointrader.co.za
   - DOMAIN-SUFFIX,amapiano.co
   - DOMAIN-SUFFIX,amazon.co.uk
   - DOMAIN-SUFFIX,amazon.co.za
   - DOMAIN-SUFFIX,amazon.com
-  - DOMAIN-SUFFIX,amro.co.za
+  - DOMAIN-SUFFIX,americanswissonline.co.za
   - DOMAIN-SUFFIX,amrod.co.za
   - DOMAIN-SUFFIX,an1.com
-  - DOMAIN-SUFFIX,androidpolice.com
-  - DOMAIN-SUFFIX,angielski-osielsko.pl
+  - DOMAIN-SUFFIX,anfieldwatch.co.uk
+  - DOMAIN-SUFFIX,anikoto.cz
   - DOMAIN-SUFFIX,animeheaven.me
   - DOMAIN-SUFFIX,animepahe.pw
   - DOMAIN-SUFFIX,ankergames.net
+  - DOMAIN-SUFFIX,anysex.com
+  - DOMAIN-SUFFIX,aonenews.workers.dev
   - DOMAIN-SUFFIX,apkaward.com
   - DOMAIN-SUFFIX,apkmirror.com
   - DOMAIN-SUFFIX,apkpure.com
   - DOMAIN-SUFFIX,apkvision.org
-  - DOMAIN-SUFFIX,appcreator24.com
+  - DOMAIN-SUFFIX,apollopharmacy.in
   - DOMAIN-SUFFIX,apple.com
-  - DOMAIN-SUFFIX,applodo.com
-  - DOMAIN-SUFFIX,appynstore.com
   - DOMAIN-SUFFIX,arcgis.com
   - DOMAIN-SUFFIX,archive.org
   - DOMAIN-SUFFIX,archiveofourown.org
-  - DOMAIN-SUFFIX,arrivealive.co.za
   - DOMAIN-SUFFIX,articleskill.com
-  - DOMAIN-SUFFIX,astradaihatsukediri.my.id
-  - DOMAIN-SUFFIX,astrocade.com
+  - DOMAIN-SUFFIX,aruportal.com
+  - DOMAIN-SUFFIX,ashemaletube.com
   - DOMAIN-SUFFIX,asurascans.com
-  - DOMAIN-SUFFIX,athomechef2604.blogspot.com
-  - DOMAIN-SUFFIX,atingi.org
-  - DOMAIN-SUFFIX,atlasgasafrica.co.za
   - DOMAIN-SUFFIX,auctionnation.co.za
   - DOMAIN-SUFFIX,audio.com
-  - DOMAIN-SUFFIX,audiomack.co.za
   - DOMAIN-SUFFIX,audiomack.com
   - DOMAIN-SUFFIX,auth0.com
-  - DOMAIN-SUFFIX,autoescuelacfcportugal.com
+  - DOMAIN-SUFFIX,autostyle.co.za
   - DOMAIN-SUFFIX,autotrader.co.za
+  - DOMAIN-SUFFIX,avanihotels.com
   - DOMAIN-SUFFIX,averageocelot.online
-  - DOMAIN-SUFFIX,aviator-game.digital
   - DOMAIN-SUFFIX,avon.co.za
   - DOMAIN-SUFFIX,avroyshlain.co.za
   - DOMAIN-SUFFIX,ay267.com
   - DOMAIN-SUFFIX,ayhal.com
   - DOMAIN-SUFFIX,aznude.com
   - DOMAIN-SUFFIX,b2clogin.com
-  - DOMAIN-SUFFIX,backmarket.com
-  - DOMAIN-SUFFIX,backtotheretro.games
+  - DOMAIN-SUFFIX,babehub.com
   - DOMAIN-SUFFIX,badoo.com
   - DOMAIN-SUFFIX,bala268.com
-  - DOMAIN-SUFFIX,ballondor.com
   - DOMAIN-SUFFIX,bancus.io
   - DOMAIN-SUFFIX,bangbrosblackporn.com
-  - DOMAIN-SUFFIX,bangbrosnetwork.com
-  - DOMAIN-SUFFIX,bannerhealth.com
+  - DOMAIN-SUFFIX,bar-moon-21.pages.dev
   - DOMAIN-SUFFIX,barcauniversal.com
+  - DOMAIN-SUFFIX,bartererfaxtingling.com
   - DOMAIN-SUFFIX,bash.com
-  - DOMAIN-SUFFIX,bastacasinoutansvensklicens.co
   - DOMAIN-SUFFIX,bbc.co.uk
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bblaa.com
-  - DOMAIN-SUFFIX,bdebooks.com
   - DOMAIN-SUFFIX,bds.ms
-  - DOMAIN-SUFFIX,beautifulmelonz111.lol
   - DOMAIN-SUFFIX,beeg.porn
   - DOMAIN-SUFFIX,beforward.jp
-  - DOMAIN-SUFFIX,benditamariamaria.com
+  - DOMAIN-SUFFIX,bengkeltv.id
   - DOMAIN-SUFFIX,besetadmiredbates.com
   - DOMAIN-SUFFIX,besoccer.com
-  - DOMAIN-SUFFIX,best-tutorials.info
-  - DOMAIN-SUFFIX,beste-casinos-ohne-verifizierung.de
   - DOMAIN-SUFFIX,bestexamhelp.com
-  - DOMAIN-SUFFIX,bestnon-gamstopcasinos.co
+  - DOMAIN-SUFFIX,bestsonline.xyz
+  - DOMAIN-SUFFIX,bestwinsz221.lol
   - DOMAIN-SUFFIX,bet365.com
   - DOMAIN-SUFFIX,betexplorer.com
   - DOMAIN-SUFFIX,betimate.com
+  - DOMAIN-SUFFIX,betpawa.co.mz
   - DOMAIN-SUFFIX,bettingclosed.com
   - DOMAIN-SUFFIX,bettingtips.today
   - DOMAIN-SUFFIX,betway.co.mz
   - DOMAIN-SUFFIX,betway.co.za
+  - DOMAIN-SUFFIX,betwayafrica.com
   - DOMAIN-SUFFIX,biahosted.net
   - DOMAIN-SUFFIX,bible.com
   - DOMAIN-SUFFIX,biblegateway.com
   - DOMAIN-SUFFIX,biblehub.com
   - DOMAIN-SUFFIX,biblestudytools.com
   - DOMAIN-SUFFIX,bigtitslust.com
-  - DOMAIN-SUFFIX,binance.bh
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bit.ly
+  - DOMAIN-SUFFIX,bitl.si
   - DOMAIN-SUFFIX,bitville-api.com
+  - DOMAIN-SUFFIX,bizcommunity.com
   - DOMAIN-SUFFIX,blackboard.com
-  - DOMAIN-SUFFIX,blackchinacaucus.org
-  - DOMAIN-SUFFIX,blackhubsofficial.github.io
+  - DOMAIN-SUFFIX,blackhubs0ffi.github.io
   - DOMAIN-SUFFIX,blackporn24.com
-  - DOMAIN-SUFFIX,blesseveryday.com
-  - DOMAIN-SUFFIX,bloomandwild.com
-  - DOMAIN-SUFFIX,blumen-bamberg.de
-  - DOMAIN-SUFFIX,boardgames65.com
   - DOMAIN-SUFFIX,bobshop.co.za
   - DOMAIN-SUFFIX,booking.com
-  - DOMAIN-SUFFIX,bootcrown.pages.dev
   - DOMAIN-SUFFIX,boxer.co.za
   - DOMAIN-SUFFIX,boyfriendtv.com
   - DOMAIN-SUFFIX,bradlows.co.za
+  - DOMAIN-SUFFIX,brandability.co.za
+  - DOMAIN-SUFFIX,brazerer21.blogspot.com
+  - DOMAIN-SUFFIX,brazzers.com
   - DOMAIN-SUFFIX,breachbillboardpredestination.com
-  - DOMAIN-SUFFIX,breannabeauty.com
+  - DOMAIN-SUFFIX,breezy.hr
   - DOMAIN-SUFFIX,briefly.co.za
-  - DOMAIN-SUFFIX,budgingtusseh.qpon
-  - DOMAIN-SUFFIX,buffermotivatorsuffice.com
-  - DOMAIN-SUFFIX,bush-fire.com
+  - DOMAIN-SUFFIX,bright-analytics.shop
+  - DOMAIN-SUFFIX,brightside.me
+  - DOMAIN-SUFFIX,burlingtonhotels.org
+  - DOMAIN-SUFFIX,bus4x4.com.au
   - DOMAIN-SUFFIX,businessinsider.com
   - DOMAIN-SUFFIX,businesstech.co.za
-  - DOMAIN-SUFFIX,bxdd.com
   - DOMAIN-SUFFIX,bydesign.com
   - DOMAIN-SUFFIX,byupathway.edu
-  - DOMAIN-SUFFIX,cactussettlingwhacking.com
-  - DOMAIN-SUFFIX,calculategwa.com
+  - DOMAIN-SUFFIX,cabledfluting.com
+  - DOMAIN-SUFFIX,cafex.biz
   - DOMAIN-SUFFIX,calculator.net
-  - DOMAIN-SUFFIX,callofduty.com
-  - DOMAIN-SUFFIX,cambridge.org
+  - DOMAIN-SUFFIX,cambridgeassistant.com
   - DOMAIN-SUFFIX,cambridgeinternational.org
   - DOMAIN-SUFFIX,camel1.tv
-  - DOMAIN-SUFFIX,canon-europe.com
-  - DOMAIN-SUFFIX,canva.com
+  - DOMAIN-SUFFIX,campurannn.github.io
   - DOMAIN-SUFFIX,cao.ac.za
-  - DOMAIN-SUFFIX,capitalcityfoods.com
-  - DOMAIN-SUFFIX,capstutor-info.netlify.app
-  - DOMAIN-SUFFIX,capstutor.netlify.app
   - DOMAIN-SUFFIX,cardiaccrystaleternity.com
   - DOMAIN-SUFFIX,cardinalcommerce.com
   - DOMAIN-SUFFIX,cardinaltrusted.com
   - DOMAIN-SUFFIX,careers-page.com
   - DOMAIN-SUFFIX,carfind.co.za
+  - DOMAIN-SUFFIX,carnival.com
+  - DOMAIN-SUFFIX,carrier-advertising.shop
   - DOMAIN-SUFFIX,carrottickets.com
   - DOMAIN-SUFFIX,cars.co.za
-  - DOMAIN-SUFFIX,carsearchdirect.com
+  - DOMAIN-SUFFIX,cashconverters.co.za
   - DOMAIN-SUFFIX,cashcrusaders.co.za
   - DOMAIN-SUFFIX,casino-in-ontario.com
-  - DOMAIN-SUFFIX,casino-retrait-immediat.co
-  - DOMAIN-SUFFIX,casinos-online-bulgaria.com
   - DOMAIN-SUFFIX,casinosvensklicens.com
   - DOMAIN-SUFFIX,catalogue.africa
-  - DOMAIN-SUFFIX,cataloguespecials.co.za
-  - DOMAIN-SUFFIX,cdn-playvidey.online
-  - DOMAIN-SUFFIX,cdn2directan.blogspot.com
-  - DOMAIN-SUFFIX,cdn2pisaniyeumahmang.blogspot.com
+  - DOMAIN-SUFFIX,caughtoffside.com
+  - DOMAIN-SUFFIX,cdn-videy.online
   - DOMAIN-SUFFIX,ceenaija.com
-  - DOMAIN-SUFFIX,centerpag.com
-  - DOMAIN-SUFFIX,centervalleyclubgolf.com
+  - DOMAIN-SUFFIX,cellc.mobi
+  - DOMAIN-SUFFIX,centralsponsorship.shop
   - DOMAIN-SUFFIX,cfaomobility.co.za
   - DOMAIN-SUFFIX,cgtn.com
   - DOMAIN-SUFFIX,chantikh.com
@@ -222,88 +201,95 @@ payload:
   - DOMAIN-SUFFIX,checkout.com
   - DOMAIN-SUFFIX,cheelony.com
   - DOMAIN-SUFFIX,chess.com
-  - DOMAIN-SUFFIX,choice-map.com
-  - DOMAIN-SUFFIX,christendom.edu
-  - DOMAIN-SUFFIX,cie.org.uk
+  - DOMAIN-SUFFIX,chudaiempire.com
+  - DOMAIN-SUFFIX,churchcenter.com
+  - DOMAIN-SUFFIX,churchilltopless.com
+  - DOMAIN-SUFFIX,ciifood.com
   - DOMAIN-SUFFIX,cips.org
   - DOMAIN-SUFFIX,citadelpathstatue.com
   - DOMAIN-SUFFIX,citimuzik.com
   - DOMAIN-SUFFIX,citizen.co.za
+  - DOMAIN-SUFFIX,classcentral.com
   - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,claude.com
-  - DOMAIN-SUFFIX,claystack.pro
   - DOMAIN-SUFFIX,clear-guide.org
   - DOMAIN-SUFFIX,clevelandclinic.org
   - DOMAIN-SUFFIX,cleverhumanizer.ai
   - DOMAIN-SUFFIX,clicks.co.za
   - DOMAIN-SUFFIX,clicksgroup.co.za
   - DOMAIN-SUFFIX,cloud.microsoft
+  - DOMAIN-SUFFIX,cloudflare.com
+  - DOMAIN-SUFFIX,cmu.edu
   - DOMAIN-SUFFIX,cnn.com
+  - DOMAIN-SUFFIX,co-b9b.workers.dev
   - DOMAIN-SUFFIX,coinsys268.com
   - DOMAIN-SUFFIX,colliderporn.com
   - DOMAIN-SUFFIX,comfortweather.com
   - DOMAIN-SUFFIX,comix.to
-  - DOMAIN-SUFFIX,commonapp.org
-  - DOMAIN-SUFFIX,comparacasinosonline.pt
+  - DOMAIN-SUFFIX,completesports.com
+  - DOMAIN-SUFFIX,computeremporium.co.za
+  - DOMAIN-SUFFIX,concilium.co.za
+  - DOMAIN-SUFFIX,conduithelpdesk.shop
+  - DOMAIN-SUFFIX,continue24play.com
   - DOMAIN-SUFFIX,coolgames.app
-  - DOMAIN-SUFFIX,coolrom.com
   - DOMAIN-SUFFIX,coretec.co.ke
+  - DOMAIN-SUFFIX,corpus-conversion.shop
   - DOMAIN-SUFFIX,cottonon.com
   - DOMAIN-SUFFIX,coursera.org
   - DOMAIN-SUFFIX,crane.aero
+  - DOMAIN-SUFFIX,crazy8s.live
   - DOMAIN-SUFFIX,crazygames.com
   - DOMAIN-SUFFIX,cricbuzz.com
   - DOMAIN-SUFFIX,crn77.com
-  - DOMAIN-SUFFIX,crocssa.co.za
   - DOMAIN-SUFFIX,crossthegame.com
-  - DOMAIN-SUFFIX,crunchyroll.com
+  - DOMAIN-SUFFIX,crumpetprankerstench.com
   - DOMAIN-SUFFIX,crushabledoorwaykung.com
   - DOMAIN-SUFFIX,cryptogold.exchange
-  - DOMAIN-SUFFIX,csccentralonline.org.uk
-  - DOMAIN-SUFFIX,culverssmenu.com
+  - DOMAIN-SUFFIX,crystalconversion.shop
+  - DOMAIN-SUFFIX,ctm.co.za
+  - DOMAIN-SUFFIX,cursosmarketing.info
   - DOMAIN-SUFFIX,dailymail.com
+  - DOMAIN-SUFFIX,dailymaverick.co.za
   - DOMAIN-SUFFIX,dailymotion.com
   - DOMAIN-SUFFIX,dailypost.ng
+  - DOMAIN-SUFFIX,dailysports.net
   - DOMAIN-SUFFIX,dailysportx.com
   - DOMAIN-SUFFIX,dailytools.online
+  - DOMAIN-SUFFIX,dandehjlp.com
   - DOMAIN-SUFFIX,darknaija.com
-  - DOMAIN-SUFFIX,dasad.app
   - DOMAIN-SUFFIX,dasad.io
-  - DOMAIN-SUFFIX,dasbuch-weilheim.de
-  - DOMAIN-SUFFIX,dazn.com
+  - DOMAIN-SUFFIX,datemyage.com
+  - DOMAIN-SUFFIX,decofurnsa.co.za
   - DOMAIN-SUFFIX,deductgreedyheadroom.com
-  - DOMAIN-SUFFIX,deepai.org
+  - DOMAIN-SUFFIX,deeporbitfuture.surf
   - DOMAIN-SUFFIX,deepseek.com
   - DOMAIN-SUFFIX,deezer.com
-  - DOMAIN-SUFFIX,definebabe.com
-  - DOMAIN-SUFFIX,delafisconsultores.es
   - DOMAIN-SUFFIX,demandingoverdriveunthread.com
   - DOMAIN-SUFFIX,deriv.com
   - DOMAIN-SUFFIX,desertcart.co.za
+  - DOMAIN-SUFFIX,deskvote.com
   - DOMAIN-SUFFIX,developmentaid.org
+  - DOMAIN-SUFFIX,deviantart.com
   - DOMAIN-SUFFIX,dha.gov.za
   - DOMAIN-SUFFIX,diagramjawlineunhappy.com
-  - DOMAIN-SUFFIX,digiopinion.com
-  - DOMAIN-SUFFIX,diguosd.com
+  - DOMAIN-SUFFIX,dickssportinggoods.com
+  - DOMAIN-SUFFIX,digital-conversion.shop
   - DOMAIN-SUFFIX,dischem.co.za
   - DOMAIN-SUFFIX,diskibet.com
-  - DOMAIN-SUFFIX,docusign.com
+  - DOMAIN-SUFFIX,disruptivetechdev.buzz
+  - DOMAIN-SUFFIX,djunbqxwkc.net
   - DOMAIN-SUFFIX,downloadwella.com
-  - DOMAIN-SUFFIX,dr-gracie-qmqjayl.work
-  - DOMAIN-SUFFIX,dr-jessika-nzljmgq.work
-  - DOMAIN-SUFFIX,dr-marge-ufsvchf.work
-  - DOMAIN-SUFFIX,dr-sonya-qkywmnt.work
+  - DOMAIN-SUFFIX,downtoearth.org.in
   - DOMAIN-SUFFIX,dreamlikefostergala.com
   - DOMAIN-SUFFIX,driverhugoverblown.com
   - DOMAIN-SUFFIX,dstv.com
   - DOMAIN-SUFFIX,dstv.stream
-  - DOMAIN-SUFFIX,dtcujxy.com
   - DOMAIN-SUFFIX,duckduckgo.com
-  - DOMAIN-SUFFIX,duesouth.co.za
-  - DOMAIN-SUFFIX,dxzxb.site
-  - DOMAIN-SUFFIX,eaeimore-csjkad.xyz
+  - DOMAIN-SUFFIX,duneteleagentssedes.shop
+  - DOMAIN-SUFFIX,dunns.co.za
+  - DOMAIN-SUFFIX,dysenteryanywhere.com
+  - DOMAIN-SUFFIX,earnify.africa
+  - DOMAIN-SUFFIX,earningtricks.in
   - DOMAIN-SUFFIX,easybet.co.za
-  - DOMAIN-SUFFIX,easyequities.co.za
   - DOMAIN-SUFFIX,easyequities.io
   - DOMAIN-SUFFIX,easymarkets.institute
   - DOMAIN-SUFFIX,ebay.co.uk
@@ -311,390 +297,339 @@ payload:
   - DOMAIN-SUFFIX,ebet.co.za
   - DOMAIN-SUFFIX,ebet.ls
   - DOMAIN-SUFFIX,ebonygalore.com
+  - DOMAIN-SUFFIX,ecer.com
   - DOMAIN-SUFFIX,ecosia.org
+  - DOMAIN-SUFFIX,ed-space.net
   - DOMAIN-SUFFIX,edgars.co.za
-  - DOMAIN-SUFFIX,efootball-patch.com
+  - DOMAIN-SUFFIX,ehynr.xyz
   - DOMAIN-SUFFIX,ekasiwap.com
-  - DOMAIN-SUFFIX,ekskluzywnyslub.pl
+  - DOMAIN-SUFFIX,elections.org.za
   - DOMAIN-SUFFIX,elephantbet.co.mz
   - DOMAIN-SUFFIX,elitebabes.com
-  - DOMAIN-SUFFIX,empireofthekop.com
+  - DOMAIN-SUFFIX,emiratesgroupcareers.com
   - DOMAIN-SUFFIX,enca.com
   - DOMAIN-SUFFIX,endlesshandbaglinked.com
-  - DOMAIN-SUFFIX,endorphina.network
-  - DOMAIN-SUFFIX,enginefinder.co.za
   - DOMAIN-SUFFIX,entersekt.com
   - DOMAIN-SUFFIX,entersekt.eu
+  - DOMAIN-SUFFIX,enyc-portal-production.up.railway.app
+  - DOMAIN-SUFFIX,epidemicsound.com
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,equinox-menu.netlify.app
+  - DOMAIN-SUFFIX,equityedge.io
+  - DOMAIN-SUFFIX,ero-labs.global
   - DOMAIN-SUFFIX,erome.com
   - DOMAIN-SUFFIX,espn.co.uk
   - DOMAIN-SUFFIX,espn.com
   - DOMAIN-SUFFIX,esportslive.site
-  - DOMAIN-SUFFIX,essex.ac.uk
   - DOMAIN-SUFFIX,eswatinicollegeoftheology.org
-  - DOMAIN-SUFFIX,eswatinicontenthub.com
+  - DOMAIN-SUFFIX,eswatinijobsearch.com
   - DOMAIN-SUFFIX,eswatinilii.org
   - DOMAIN-SUFFIX,eswatininursingcouncil.com
   - DOMAIN-SUFFIX,eswatiniobserver.com
   - DOMAIN-SUFFIX,eswatinipapers.com
   - DOMAIN-SUFFIX,eswatinipositivenews.online
-  - DOMAIN-SUFFIX,eswatinitechacademy.tech
-  - DOMAIN-SUFFIX,eswatinitradeportal.com
   - DOMAIN-SUFFIX,eswazi.org
-  - DOMAIN-SUFFIX,ethiopianairlines.com
   - DOMAIN-SUFFIX,etsy.com
-  - DOMAIN-SUFFIX,etxprecisiondetail.com
-  - DOMAIN-SUFFIX,evo-games.com
-  - DOMAIN-SUFFIX,examinations.ie
+  - DOMAIN-SUFFIX,euume.com
+  - DOMAIN-SUFFIX,example.com
+  - DOMAIN-SUFFIX,examscouncil.org.ls
   - DOMAIN-SUFFIX,excavatenearbywand.com
   - DOMAIN-SUFFIX,exness.com
-  - DOMAIN-SUFFIX,explorads.com
   - DOMAIN-SUFFIX,ext.to
   - DOMAIN-SUFFIX,ey43.com
   - DOMAIN-SUFFIX,eyerys.net
+  - DOMAIN-SUFFIX,f-moviess.org
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,fakaza.com
   - DOMAIN-SUFFIX,fakazadeep.com
-  - DOMAIN-SUFFIX,fakazadownload.co.za
+  - DOMAIN-SUFFIX,fakazaduo.co.za
   - DOMAIN-SUFFIX,fakazahub.com
-  - DOMAIN-SUFFIX,fakazaloaded.co.za
-  - DOMAIN-SUFFIX,fakazamag.co.za
   - DOMAIN-SUFFIX,fakazamusic.co
-  - DOMAIN-SUFFIX,fantex.online
+  - DOMAIN-SUFFIX,fakazapro.co.za
+  - DOMAIN-SUFFIX,family-locator.com
+  - DOMAIN-SUFFIX,familysearch.org
   - DOMAIN-SUFFIX,fapello.com
   - DOMAIN-SUFFIX,faphouse.com
+  - DOMAIN-SUFFIX,farpost.co.za
+  - DOMAIN-SUFFIX,fashionnova.com
   - DOMAIN-SUFFIX,fast.com
   - DOMAIN-SUFFIX,fastdl.app
-  - DOMAIN-SUFFIX,fastedu360.com
   - DOMAIN-SUFFIX,faveloaded.com
   - DOMAIN-SUFFIX,fawanews.sc
   - DOMAIN-SUFFIX,fdown.net
   - DOMAIN-SUFFIX,fdownloader.net
   - DOMAIN-SUFFIX,featuredsavings.com
   - DOMAIN-SUFFIX,fflivegame.com
+  - DOMAIN-SUFFIX,fidelispromedia.shop
   - DOMAIN-SUFFIX,files.fm
-  - DOMAIN-SUFFIX,findglocal.com
+  - DOMAIN-SUFFIX,financecardify.com
+  - DOMAIN-SUFFIX,find247hub.com
   - DOMAIN-SUFFIX,finishtime.co.za
   - DOMAIN-SUFFIX,fitgirl-repacks.site
-  - DOMAIN-SUFFIX,fkinw.com
-  - DOMAIN-SUFFIX,flareton.com
+  - DOMAIN-SUFFIX,fiverr.com
+  - DOMAIN-SUFFIX,flashscore.co.ke
   - DOMAIN-SUFFIX,flashscore.co.uk
   - DOMAIN-SUFFIX,flashscore.co.za
   - DOMAIN-SUFFIX,flashscore.com
+  - DOMAIN-SUFFIX,flashscore.com.gh
   - DOMAIN-SUFFIX,flashscore.com.ng
   - DOMAIN-SUFFIX,flashscore.info
   - DOMAIN-SUFFIX,flashscore.mobi
-  - DOMAIN-SUFFIX,flashscoreusa.com
   - DOMAIN-SUFFIX,flatstomachtea.co.za
-  - DOMAIN-SUFFIX,flightradar24.com
-  - DOMAIN-SUFFIX,flippingbook.com
-  - DOMAIN-SUFFIX,flyability.com
+  - DOMAIN-SUFFIX,flockconversion.shop
   - DOMAIN-SUFFIX,flyairlink.com
   - DOMAIN-SUFFIX,fnb.co.za
-  - DOMAIN-SUFFIX,foltecpeir.net
-  - DOMAIN-SUFFIX,football.london
+  - DOMAIN-SUFFIX,fnyfeds.com
+  - DOMAIN-SUFFIX,football.com
   - DOMAIN-SUFFIX,footballfancast.com
-  - DOMAIN-SUFFIX,footballpredictions.ai
   - DOMAIN-SUFFIX,footballpredictions.com
   - DOMAIN-SUFFIX,footballpredictions.net
   - DOMAIN-SUFFIX,footballsuper.tips
-  - DOMAIN-SUFFIX,footballwhispers.com
   - DOMAIN-SUFFIX,footystats.org
   - DOMAIN-SUFFIX,forebet.com
   - DOMAIN-SUFFIX,foreverliving.com
   - DOMAIN-SUFFIX,forexfactory.com
-  - DOMAIN-SUFFIX,formula.care
   - DOMAIN-SUFFIX,fotmob.com
-  - DOMAIN-SUFFIX,freedot.info
+  - DOMAIN-SUFFIX,founder-story.github.io
+  - DOMAIN-SUFFIX,fpo.xxx
   - DOMAIN-SUFFIX,freemeteo.com
   - DOMAIN-SUFFIX,freepornvideo.sex
-  - DOMAIN-SUFFIX,freeslotgames.app
+  - DOMAIN-SUFFIX,frengkyonly21.blogspot.com
   - DOMAIN-SUFFIX,frhiys.com
   - DOMAIN-SUFFIX,friendshipdares.com
   - DOMAIN-SUFFIX,ftgames.com
   - DOMAIN-SUFFIX,funaitools.com
   - DOMAIN-SUFFIX,fundsforngos.org
+  - DOMAIN-SUFFIX,funyme.com
   - DOMAIN-SUFFIX,fuq.com
   - DOMAIN-SUFFIX,futbol24.com
-  - DOMAIN-SUFFIX,fwsfranchising.com
   - DOMAIN-SUFFIX,fzmovie.web.za
   - DOMAIN-SUFFIX,fztvseries.ng
   - DOMAIN-SUFFIX,gaana.com
+  - DOMAIN-SUFFIX,galxboy.co.za
   - DOMAIN-SUFFIX,gameapps.guru
   - DOMAIN-SUFFIX,gamemasha.com
-  - DOMAIN-SUFFIX,gamersflicks.com
   - DOMAIN-SUFFIX,gamessofun.com
-  - DOMAIN-SUFFIX,gamesufo.com
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,genyt.net
-  - DOMAIN-SUFFIX,getinfodata.com
   - DOMAIN-SUFFIX,getintopc.com
   - DOMAIN-SUFFIX,getsmarter.com
-  - DOMAIN-SUFFIX,gettyimages.com
+  - DOMAIN-SUFFIX,gibboncaliver.cfd
   - DOMAIN-SUFFIX,github.com
-  - DOMAIN-SUFFIX,giveoraafrica.com
+  - DOMAIN-SUFFIX,globalarcus.com
   - DOMAIN-SUFFIX,goal.com
   - DOMAIN-SUFFIX,goatfundedtrader.com
   - DOMAIN-SUFFIX,gobid.co.za
-  - DOMAIN-SUFFIX,godaddy.com
-  - DOMAIN-SUFFIX,goldeneaglesint.net
+  - DOMAIN-SUFFIX,gogunlocked.com
   - DOMAIN-SUFFIX,goldfishouncereburial.com
   - DOMAIN-SUFFIX,goldwagen.com
-  - DOMAIN-SUFFIX,golivetv.site
   - DOMAIN-SUFFIX,golzu.com
-  - DOMAIN-SUFFIX,goodnewsnetwork.org
+  - DOMAIN-SUFFIX,gomula.com
+  - DOMAIN-SUFFIX,goodlim.online
   - DOMAIN-SUFFIX,goodreads.com
+  - DOMAIN-SUFFIX,google.co.id
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,goojara.to
-  - DOMAIN-SUFFIX,gopretoria.co.za
+  - DOMAIN-SUFFIX,gptgirlfriend.online
+  - DOMAIN-SUFFIX,greatonvidey.blogspot.com
   - DOMAIN-SUFFIX,greenhouse.io
   - DOMAIN-SUFFIX,grok.com
-  - DOMAIN-SUFFIX,groundingwell.com
+  - DOMAIN-SUFFIX,grorganics.co.za
   - DOMAIN-SUFFIX,gsmarena.com
   - DOMAIN-SUFFIX,gt.tc
-  - DOMAIN-SUFFIX,gumtree.co.za
+  - DOMAIN-SUFFIX,guestrevuapp.com
+  - DOMAIN-SUFFIX,guzzle.co.za
   - DOMAIN-SUFFIX,hai8g.com
   - DOMAIN-SUFFIX,happy-porn.com
-  - DOMAIN-SUFFIX,hausmeister-ahlen.de
+  - DOMAIN-SUFFIX,happyonvidey.blogspot.com
+  - DOMAIN-SUFFIX,hdporncomics.com
   - DOMAIN-SUFFIX,healthline.com
-  - DOMAIN-SUFFIX,heraldonline.co.zw
   - DOMAIN-SUFFIX,hificorp.co.za
   - DOMAIN-SUFFIX,highlifeng.com
   - DOMAIN-SUFFIX,hiphopkit.com
-  - DOMAIN-SUFFIX,hiphopsa.co.za
   - DOMAIN-SUFFIX,hiphopza.co.za
   - DOMAIN-SUFFIX,hiponline.cloud
-  - DOMAIN-SUFFIX,hirezuri.com
+  - DOMAIN-SUFFIX,hkadoc.com
   - DOMAIN-SUFFIX,hollywoodbets.net
+  - DOMAIN-SUFFIX,hoodtlerss.github.io
   - DOMAIN-SUFFIX,hookupeasytonight.com
-  - DOMAIN-SUFFIX,hornystudents.com
-  - DOMAIN-SUFFIX,hospitalsanjorge.mx
-  - DOMAIN-SUFFIX,hostinger.com
-  - DOMAIN-SUFFIX,hot-local-babes.com
   - DOMAIN-SUFFIX,hotebonytube.com
   - DOMAIN-SUFFIX,hotinthehood.com
-  - DOMAIN-SUFFIX,hotxcelebritybabe.com
   - DOMAIN-SUFFIX,hotxv.com
+  - DOMAIN-SUFFIX,housejogger.com
   - DOMAIN-SUFFIX,howknowseek.com
+  - DOMAIN-SUFFIX,hpyfeds.com
   - DOMAIN-SUFFIX,huawei.com
   - DOMAIN-SUFFIX,hungryliononlinelearning.co.za
-  - DOMAIN-SUFFIX,iafrika.org
-  - DOMAIN-SUFFIX,ibdocs.re
-  - DOMAIN-SUFFIX,icims.com
   - DOMAIN-SUFFIX,idiskitimes.co.za
   - DOMAIN-SUFFIX,ieb.co.za
+  - DOMAIN-SUFFIX,ifitdontbringmepeace.blogspot.com
   - DOMAIN-SUFFIX,ijavhd.com
   - DOMAIN-SUFFIX,ilovepdf.com
-  - DOMAIN-SUFFIX,ilovezedmusic.org
-  - DOMAIN-SUFFIX,imagetotext.info
-  - DOMAIN-SUFFIX,imbubemarathon.com
   - DOMAIN-SUFFIX,imdb.com
-  - DOMAIN-SUFFIX,impactpool.org
-  - DOMAIN-SUFFIX,impresionlososos.com.es
-  - DOMAIN-SUFFIX,impumelelosacco.com
+  - DOMAIN-SUFFIX,incredible.co.za
   - DOMAIN-SUFFIX,indeed.com
   - DOMAIN-SUFFIX,indiatimes.com
   - DOMAIN-SUFFIX,inews21.com
+  - DOMAIN-SUFFIX,inexhaustiblenormcall.com
   - DOMAIN-SUFFIX,info-instacams.com
-  - DOMAIN-SUFFIX,infomediacarhub.shop
-  - DOMAIN-SUFFIX,innovation-realm.com
   - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,instructables.com
   - DOMAIN-SUFFIX,instructure.com
   - DOMAIN-SUFFIX,integreet.com
-  - DOMAIN-SUFFIX,intemperieturismo.cl
+  - DOMAIN-SUFFIX,interactivebrokers.com
   - DOMAIN-SUFFIX,interbet.co.za
   - DOMAIN-SUFFIX,interbet.mobi
-  - DOMAIN-SUFFIX,intercape.co.za
-  - DOMAIN-SUFFIX,internationaleapp.shop
-  - DOMAIN-SUFFIX,internationalehub.shop
-  - DOMAIN-SUFFIX,internetdownloadmanager.com
-  - DOMAIN-SUFFIX,interpretdreams.io
-  - DOMAIN-SUFFIX,invite-wagroup-c1.vercel.app
+  - DOMAIN-SUFFIX,international-maths-challenge.com
+  - DOMAIN-SUFFIX,intimatebooster.app
+  - DOMAIN-SUFFIX,inuka.co.za
   - DOMAIN-SUFFIX,inxxx.com
   - DOMAIN-SUFFIX,iol.co.za
-  - DOMAIN-SUFFIX,iono.fm
   - DOMAIN-SUFFIX,ipsosinteractive.com
   - DOMAIN-SUFFIX,istore.co.za
   - DOMAIN-SUFFIX,itch.io
+  - DOMAIN-SUFFIX,its-crypto.com
   - DOMAIN-SUFFIX,ixxx.com
   - DOMAIN-SUFFIX,izithakazelo.blog
-  - DOMAIN-SUFFIX,izy0.com
-  - DOMAIN-SUFFIX,japanesecartrade.com
+  - DOMAIN-SUFFIX,jabulabets.co.za
+  - DOMAIN-SUFFIX,jacarandafm.com
+  - DOMAIN-SUFFIX,janitorprecisiontrio.com
   - DOMAIN-SUFFIX,jennydfe.co.za
   - DOMAIN-SUFFIX,jennyhotspot.co.za
   - DOMAIN-SUFFIX,jennymovies.com
+  - DOMAIN-SUFFIX,jobconnectsz.pages.dev
   - DOMAIN-SUFFIX,jobsmartscale.com
   - DOMAIN-SUFFIX,johncraig.co.za
-  - DOMAIN-SUFFIX,johnsonfitness.co.za
-  - DOMAIN-SUFFIX,journalistate.com
-  - DOMAIN-SUFFIX,jovialconnection.org
   - DOMAIN-SUFFIX,joziporn.com
-  - DOMAIN-SUFFIX,jqoixymiqz.net
-  - DOMAIN-SUFFIX,jsrkqcncwa.net
-  - DOMAIN-SUFFIX,jstor.org
-  - DOMAIN-SUFFIX,julianrio.github.io
-  - DOMAIN-SUFFIX,jumpon.co.za
   - DOMAIN-SUFFIX,junkmail.co.za
   - DOMAIN-SUFFIX,jup9.com
-  - DOMAIN-SUFFIX,jurnalindo.com
   - DOMAIN-SUFFIX,justine.co.za
   - DOMAIN-SUFFIX,justnaija.com
   - DOMAIN-SUFFIX,justzahiphop.co
   - DOMAIN-SUFFIX,jw.org
-  - DOMAIN-SUFFIX,kaga88.com
   - DOMAIN-SUFFIX,kenya-airways.com
-  - DOMAIN-SUFFIX,kesug.com
-  - DOMAIN-SUFFIX,kfc-listens.com
-  - DOMAIN-SUFFIX,kgare.com
+  - DOMAIN-SUFFIX,kenyaadultblog.com
+  - DOMAIN-SUFFIX,kepalasekolah.id
+  - DOMAIN-SUFFIX,kezgames.com
   - DOMAIN-SUFFIX,khanyisa.online
-  - DOMAIN-SUFFIX,kianzhuwa.blogspot.com
+  - DOMAIN-SUFFIX,kick.com
   - DOMAIN-SUFFIX,kickoff.com
   - DOMAIN-SUFFIX,kimoitv.com
   - DOMAIN-SUFFIX,kingjamesbibleonline.org
-  - DOMAIN-SUFFIX,kinglahem.pages.dev
   - DOMAIN-SUFFIX,kingopinion.com
   - DOMAIN-SUFFIX,kisskh.do
-  - DOMAIN-SUFFIX,klaus-fischer-fussballschule.de
-  - DOMAIN-SUFFIX,klinikawet.com.pl
   - DOMAIN-SUFFIX,knackvideos.com
-  - DOMAIN-SUFFIX,kungesihle.com
-  - DOMAIN-SUFFIX,kwiaciarnia-bydgoszcz.pl
-  - DOMAIN-SUFFIX,ladygreta-sxrselt.work
-  - DOMAIN-SUFFIX,ladyima-tneggba.work
-  - DOMAIN-SUFFIX,ladysunny-prdlanr.work
+  - DOMAIN-SUFFIX,koko5000-official.com
+  - DOMAIN-SUFFIX,lagged.com
+  - DOMAIN-SUFFIX,land-13bcbb4c.pages.dev
   - DOMAIN-SUFFIX,lanepo.online
   - DOMAIN-SUFFIX,laptopsolutions.co.za
   - DOMAIN-SUFFIX,lassskincare.co.za
-  - DOMAIN-SUFFIX,lavender-riddle-1.online
+  - DOMAIN-SUFFIX,leakgallery.com
   - DOMAIN-SUFFIX,leaktube.net
-  - DOMAIN-SUFFIX,learnerprofiler.com
   - DOMAIN-SUFFIX,learningpassport.org
   - DOMAIN-SUFFIX,legit.co.za
-  - DOMAIN-SUFFIX,legit.ng
   - DOMAIN-SUFFIX,lekkeslaap.co.za
-  - DOMAIN-SUFFIX,lenovo.com
-  - DOMAIN-SUFFIX,lesothoeducation.info
   - DOMAIN-SUFFIX,letsporn.com
-  - DOMAIN-SUFFIX,lewisstores.co.za
   - DOMAIN-SUFFIX,lichess.org
-  - DOMAIN-SUFFIX,lifestyleasia.com
+  - DOMAIN-SUFFIX,lidwalainsurance.com
   - DOMAIN-SUFFIX,linkedin.com
   - DOMAIN-SUFFIX,linktr.ee
   - DOMAIN-SUFFIX,liteapks.com
   - DOMAIN-SUFFIX,live.com
-  - DOMAIN-SUFFIX,liveblog365.com
   - DOMAIN-SUFFIX,liverpoolfc.com
   - DOMAIN-SUFFIX,livescore.com
   - DOMAIN-SUFFIX,livescore.cz
   - DOMAIN-SUFFIX,livescore.in
   - DOMAIN-SUFFIX,livescore.mobi
-  - DOMAIN-SUFFIX,livescoregroup.com
-  - DOMAIN-SUFFIX,livescores.com
   - DOMAIN-SUFFIX,livesoccertv.com
   - DOMAIN-SUFFIX,livesports088.is
   - DOMAIN-SUFFIX,livingwaters.education
   - DOMAIN-SUFFIX,loadedfiles.net
-  - DOMAIN-SUFFIX,lontarmadura.com
   - DOMAIN-SUFFIX,lookmovie2.to
+  - DOMAIN-SUFFIX,lopreonix.site
   - DOMAIN-SUFFIX,lotteryextreme.com
   - DOMAIN-SUFFIX,lottostar.co.za
-  - DOMAIN-SUFFIX,luckyfish.co.za
-  - DOMAIN-SUFFIX,lumenlearning.com
+  - DOMAIN-SUFFIX,lusofluente.blogspot.com
+  - DOMAIN-SUFFIX,lusohub9.blogspot.com
   - DOMAIN-SUFFIX,luugy.com
   - DOMAIN-SUFFIX,luxuretv.com
-  - DOMAIN-SUFFIX,m-scents.co.za
   - DOMAIN-SUFFIX,m1vm.com
   - DOMAIN-SUFFIX,ma.services
   - DOMAIN-SUFFIX,made-in-china.com
-  - DOMAIN-SUFFIX,madriduniversal.com
-  - DOMAIN-SUFFIX,magictechai.com
-  - DOMAIN-SUFFIX,maisbn.com
-  - DOMAIN-SUFFIX,majoarestaurante.es
+  - DOMAIN-SUFFIX,majhibharti.in
   - DOMAIN-SUFFIX,makro.co.za
-  - DOMAIN-SUFFIX,mandelawashingtonfellowship.org
-  - DOMAIN-SUFFIX,manualslib.com
-  - DOMAIN-SUFFIX,manuksawah.blogspot.com
-  - DOMAIN-SUFFIX,mariniere-energie.fr
-  - DOMAIN-SUFFIX,markoali.store
-  - DOMAIN-SUFFIX,marksbryggeri.com.se
-  - DOMAIN-SUFFIX,maroolatrack.com
-  - DOMAIN-SUFFIX,marydeefoundation.org
+  - DOMAIN-SUFFIX,malalanetoyota.co.za
+  - DOMAIN-SUFFIX,manchestereveningnews.co.uk
+  - DOMAIN-SUFFIX,marcusbeilby.com
   - DOMAIN-SUFFIX,maskanda.co.za
-  - DOMAIN-SUFFIX,matchtruly.com
-  - DOMAIN-SUFFIX,matheusfeed.com
+  - DOMAIN-SUFFIX,maskandisa.com
   - DOMAIN-SUFFIX,mayoclinic.org
-  - DOMAIN-SUFFIX,mbabanemarathon.com
-  - DOMAIN-SUFFIX,mbtitesthub.net
   - DOMAIN-SUFFIX,mcidirecthire.com
-  - DOMAIN-SUFFIX,mdanderson.org
   - DOMAIN-SUFFIX,mdundo.com
   - DOMAIN-SUFFIX,mecidiyekoymarka.com
   - DOMAIN-SUFFIX,media-openup-ltd.com
   - DOMAIN-SUFFIX,mediafire.com
-  - DOMAIN-SUFFIX,mediaterbuka.com
-  - DOMAIN-SUFFIX,medscape.com
+  - DOMAIN-SUFFIX,mediaxnewhub.blogspot.com
   - DOMAIN-SUFFIX,meetdownload.com
   - DOMAIN-SUFFIX,meetheage.com
-  - DOMAIN-SUFFIX,meetinfoclock.shop
-  - DOMAIN-SUFFIX,meetinterspecial.shop
-  - DOMAIN-SUFFIX,meilleur-casino.co
-  - DOMAIN-SUFFIX,melhor-casinoonline.pt
-  - DOMAIN-SUFFIX,melhorescasinosonline-portugal.pt
+  - DOMAIN-SUFFIX,meetsweetmeet.online
+  - DOMAIN-SUFFIX,mega.nz
+  - DOMAIN-SUFFIX,meiiwmlwqo.net
   - DOMAIN-SUFFIX,mensjournal.com
-  - DOMAIN-SUFFIX,merriam-webster.com
+  - DOMAIN-SUFFIX,meta1s.com
+  - DOMAIN-SUFFIX,meteoblue.com
   - DOMAIN-SUFFIX,metroopinion.com
-  - DOMAIN-SUFFIX,mfcauctions.co.za
-  - DOMAIN-SUFFIX,micaffe.co.za
+  - DOMAIN-SUFFIX,metropolitaninsurance.co.za
   - DOMAIN-SUFFIX,microsoft.com
-  - DOMAIN-SUFFIX,mikrosteps.com
+  - DOMAIN-SUFFIX,migrationcanada.com
+  - DOMAIN-SUFFIX,mindbodygreen.com
+  - DOMAIN-SUFFIX,minigamesbox.com
   - DOMAIN-SUFFIX,miracle0ne.blogspot.com
-  - DOMAIN-SUFFIX,missgeorgette-xsbovqk.work
-  - DOMAIN-SUFFIX,missjuliet-iliewjx.work
-  - DOMAIN-SUFFIX,mixlr.com
   - DOMAIN-SUFFIX,mks98.com
   - DOMAIN-SUFFIX,mo.biz
   - DOMAIN-SUFFIX,mobiletracking.ru
   - DOMAIN-SUFFIX,modsfire.com
   - DOMAIN-SUFFIX,mojaticket.com
   - DOMAIN-SUFFIX,momentpay.io
-  - DOMAIN-SUFFIX,monalisamarques.com
-  - DOMAIN-SUFFIX,moodlecloud.com
+  - DOMAIN-SUFFIX,morongwanews.co.za
   - DOMAIN-SUFFIX,movie-box.co
-  - DOMAIN-SUFFIX,moviebox.com.im
   - DOMAIN-SUFFIX,moviebox.com.ph
+  - DOMAIN-SUFFIX,moviebox01.com
   - DOMAIN-SUFFIX,movieboxapks.app
   - DOMAIN-SUFFIX,movieboxhd.net
   - DOMAIN-SUFFIX,moviesdl.cc
   - DOMAIN-SUFFIX,mp3juice.sc
   - DOMAIN-SUFFIX,mp3juice.za.com
   - DOMAIN-SUFFIX,mql5.com
-  - DOMAIN-SUFFIX,mrs-gia-kilqajk.work
-  - DOMAIN-SUFFIX,mrs-heaven-eevcggx.work
-  - DOMAIN-SUFFIX,mrs-itzel-ficqdba.work
-  - DOMAIN-SUFFIX,msccruises.co.za
+  - DOMAIN-SUFFIX,mrp.com
+  - DOMAIN-SUFFIX,ms-rachelle-iyitdcb.work
+  - DOMAIN-SUFFIX,msccruises.com
   - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,mtn.co.za
   - DOMAIN-SUFFIX,mtn.com
+  - DOMAIN-SUFFIX,mtndep.co.za
   - DOMAIN-SUFFIX,mtnluckypick.com
-  - DOMAIN-SUFFIX,mtnmegapromo.com
+  - DOMAIN-SUFFIX,mtnmagicnumber.com
   - DOMAIN-SUFFIX,mtnplefanbox.com
-  - DOMAIN-SUFFIX,muggandbean.co.za
-  - DOMAIN-SUFFIX,mujair6754.blogspot.com
-  - DOMAIN-SUFFIX,mukeshlpm.com
   - DOMAIN-SUFFIX,mulasport-promo-production.up.railway.app
+  - DOMAIN-SUFFIX,mulasport.cd
+  - DOMAIN-SUFFIX,mulasport.co.ls
   - DOMAIN-SUFFIX,mulasport.com
+  - DOMAIN-SUFFIX,mulasport.com.gh
   - DOMAIN-SUFFIX,musicbaze.co.za
+  - DOMAIN-SUFFIX,musicfakaza.com
+  - DOMAIN-SUFFIX,my-hotdating.com
   - DOMAIN-SUFFIX,my-logico.com
   - DOMAIN-SUFFIX,my9jarocks.bz
   - DOMAIN-SUFFIX,myaupairinamerica.com
   - DOMAIN-SUFFIX,mybets.today
   - DOMAIN-SUFFIX,mydramalist.com
-  - DOMAIN-SUFFIX,myglobalgames.com
+  - DOMAIN-SUFFIX,mymovieboxproapp.com
   - DOMAIN-SUFFIX,myrclhome.com
-  - DOMAIN-SUFFIX,myrnasbootsnbits.com
   - DOMAIN-SUFFIX,mytopsolutions.com
+  - DOMAIN-SUFFIX,mywebnook.com
   - DOMAIN-SUFFIX,mzansi247.com
   - DOMAIN-SUFFIX,mzansi2ks.co.za
   - DOMAIN-SUFFIX,mzansifun.com
@@ -704,101 +639,91 @@ payload:
   - DOMAIN-SUFFIX,mzansipornvideos.com
   - DOMAIN-SUFFIX,mzansixxx.com
   - DOMAIN-SUFFIX,mzfi.me
-  - DOMAIN-SUFFIX,nahuatlecaanopsyshoreland.com
+  - DOMAIN-SUFFIX,nacknaija.com
   - DOMAIN-SUFFIX,naijafap.com
   - DOMAIN-SUFFIX,naijaprey.tv
   - DOMAIN-SUFFIX,naijared.com
   - DOMAIN-SUFFIX,naijaremix.com
   - DOMAIN-SUFFIX,naijatape.com
-  - DOMAIN-SUFFIX,najpopularniejszemetodyplatnosci.com
-  - DOMAIN-SUFFIX,nationallottery.co.za
+  - DOMAIN-SUFFIX,naijauncut.com
+  - DOMAIN-SUFFIX,najbolji-online-casino-hr.org
+  - DOMAIN-SUFFIX,namazium.com
+  - DOMAIN-SUFFIX,national-lottery.com
+  - DOMAIN-SUFFIX,naughttyrush.com
   - DOMAIN-SUFFIX,naughtyza.co.za
   - DOMAIN-SUFFIX,nbpublic.com
   - DOMAIN-SUFFIX,net9ja.tv
-  - DOMAIN-SUFFIX,net9jaseries.com
   - DOMAIN-SUFFIX,netacad.com
   - DOMAIN-SUFFIX,netflix.com
-  - DOMAIN-SUFFIX,neuntyercm.net
-  - DOMAIN-SUFFIX,newfilevideos.blogspot.com
   - DOMAIN-SUFFIX,newsnow.co.uk
+  - DOMAIN-SUFFIX,newstomax.com
+  - DOMAIN-SUFFIX,nexa-living.net
+  - DOMAIN-SUFFIX,nexusmods.com
+  - DOMAIN-SUFFIX,nfieldmr.com
   - DOMAIN-SUFFIX,ngl.link
   - DOMAIN-SUFFIX,ngwanecollege.org
-  - DOMAIN-SUFFIX,nightlink.online
-  - DOMAIN-SUFFIX,nightlinkx.my.id
-  - DOMAIN-SUFFIX,nightlinkx.web.id
-  - DOMAIN-SUFFIX,nih.gov
   - DOMAIN-SUFFIX,niightsparkle.com
   - DOMAIN-SUFFIX,nike.com
-  - DOMAIN-SUFFIX,njctl.org
-  - DOMAIN-SUFFIX,nm4138jpcid.akamaized.net
+  - DOMAIN-SUFFIX,nogginbank.com
   - DOMAIN-SUFFIX,noodlemagazine.com
   - DOMAIN-SUFFIX,northernwiki.com.ng
+  - DOMAIN-SUFFIX,novos-casinos-online-pt.pt
   - DOMAIN-SUFFIX,np-downloader.com
   - DOMAIN-SUFFIX,nsfas.org.za
-  - DOMAIN-SUFFIX,nya2.com
+  - DOMAIN-SUFFIX,ntu.edu.tw
   - DOMAIN-SUFFIX,nya5.com
+  - DOMAIN-SUFFIX,nyangulearning.com
   - DOMAIN-SUFFIX,nytimes.com
   - DOMAIN-SUFFIX,o2tvseries4u.com
-  - DOMAIN-SUFFIX,obar.info
   - DOMAIN-SUFFIX,oceanofpdf.com
   - DOMAIN-SUFFIX,oddspedia.com
   - DOMAIN-SUFFIX,offers1st.com
   - DOMAIN-SUFFIX,office.com
   - DOMAIN-SUFFIX,office365.com
+  - DOMAIN-SUFFIX,offsetacrefalsify.com
   - DOMAIN-SUFFIX,okfurniture.co.za
-  - DOMAIN-SUFFIX,olbg.com
-  - DOMAIN-SUFFIX,oldmutual.co.za
   - DOMAIN-SUFFIX,omg10.com
+  - DOMAIN-SUFFIX,omnicalculator.com
+  - DOMAIN-SUFFIX,onestopmobilekiosk.com
   - DOMAIN-SUFFIX,online-reservations.com
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,onlyplaygames.net
-  - DOMAIN-SUFFIX,openmrs.org
-  - DOMAIN-SUFFIX,opportunitiesfeed.com
+  - DOMAIN-SUFFIX,open.edu
+  - DOMAIN-SUFFIX,openstreetmap.org
+  - DOMAIN-SUFFIX,opportunitiescorners.com
   - DOMAIN-SUFFIX,oraclecloud.com
+  - DOMAIN-SUFFIX,orchestrabruisereason.com
   - DOMAIN-SUFFIX,orlandopiratesfc.com
-  - DOMAIN-SUFFIX,ourbigday.co.za
   - DOMAIN-SUFFIX,ourdream.ai
-  - DOMAIN-SUFFIX,outdoorwarehouse.co.za
+  - DOMAIN-SUFFIX,outlookindia.com
   - DOMAIN-SUFFIX,overleaf.com
-  - DOMAIN-SUFFIX,page6entertainmentnews.blogspot.com
-  - DOMAIN-SUFFIX,pageantvote.co
-  - DOMAIN-SUFFIX,pagerrentablespotlight.com
+  - DOMAIN-SUFFIX,overturncogentconcealment.com
+  - DOMAIN-SUFFIX,ox989.com
+  - DOMAIN-SUFFIX,pageuppeople.com
   - DOMAIN-SUFFIX,pahe.win
-  - DOMAIN-SUFFIX,paidwork.com
   - DOMAIN-SUFFIX,papacambridge.com
-  - DOMAIN-SUFFIX,papelerialapalma.com
-  - DOMAIN-SUFFIX,paroles-musique.com
   - DOMAIN-SUFFIX,partsouq.com
-  - DOMAIN-SUFFIX,patriciostevens.cl
+  - DOMAIN-SUFFIX,payfast.io
   - DOMAIN-SUFFIX,payoneer.com
   - DOMAIN-SUFFIX,paypal.com
-  - DOMAIN-SUFFIX,paysafecard-casino.co
   - DOMAIN-SUFFIX,payspace.com
+  - DOMAIN-SUFFIX,payus.co.za
   - DOMAIN-SUFFIX,payway.top
-  - DOMAIN-SUFFIX,peacecorps.gov
-  - DOMAIN-SUFFIX,peachpayments.com
   - DOMAIN-SUFFIX,people.com
   - DOMAIN-SUFFIX,pepstores.com
-  - DOMAIN-SUFFIX,pescadosdelgolfo.com
-  - DOMAIN-SUFFIX,phonearena.com
+  - DOMAIN-SUFFIX,perfectgirls.xxx
   - DOMAIN-SUFFIX,physicsandmathstutor.com
+  - DOMAIN-SUFFIX,pimpbunny.com
   - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,pixabay.com
-  - DOMAIN-SUFFIX,placementpartner.com
-  - DOMAIN-SUFFIX,placesonline.fr
-  - DOMAIN-SUFFIX,plagiarism.org
-  - DOMAIN-SUFFIX,planetfootball.com
-  - DOMAIN-SUFFIX,playmobile.games
-  - DOMAIN-SUFFIX,playngonetwork.com
+  - DOMAIN-SUFFIX,pla3.com
   - DOMAIN-SUFFIX,playtube.co.za
   - DOMAIN-SUFFIX,playvid009.blogspot.com
-  - DOMAIN-SUFFIX,playviedy.online
-  - DOMAIN-SUFFIX,plengerjaya.github.io
+  - DOMAIN-SUFFIX,plumeria-viersen.de
   - DOMAIN-SUFFIX,plutomovies.com
   - DOMAIN-SUFFIX,pnet.co.za
-  - DOMAIN-SUFFIX,pocket-broker.com
   - DOMAIN-SUFFIX,pocketoption.com
-  - DOMAIN-SUFFIX,pointswitbank.co.za
+  - DOMAIN-SUFFIX,pocketoption.xyz
   - DOMAIN-SUFFIX,poki.com
   - DOMAIN-SUFFIX,pokiigame.com
   - DOMAIN-SUFFIX,poppo.com
@@ -806,102 +731,87 @@ payload:
   - DOMAIN-SUFFIX,pornchat.com
   - DOMAIN-SUFFIX,pornfreenow.com
   - DOMAIN-SUFFIX,pornhat.com
-  - DOMAIN-SUFFIX,pornhdmate.com
   - DOMAIN-SUFFIX,pornhub.com
-  - DOMAIN-SUFFIX,pornhub.org
   - DOMAIN-SUFFIX,pornone.com
   - DOMAIN-SUFFIX,pornpics.com
   - DOMAIN-SUFFIX,pornpics.de
   - DOMAIN-SUFFIX,postermywall.com
-  - DOMAIN-SUFFIX,powerthesaurus.org
   - DOMAIN-SUFFIX,ppsspp.org
-  - DOMAIN-SUFFIX,prdgforward.com
   - DOMAIN-SUFFIX,predictz.com
   - DOMAIN-SUFFIX,premierleague.com
+  - DOMAIN-SUFFIX,prenet.world
   - DOMAIN-SUFFIX,preply.com
   - DOMAIN-SUFFIX,pressreader.com
   - DOMAIN-SUFFIX,prestigewealthinvest.com
-  - DOMAIN-SUFFIX,primestream.online
   - DOMAIN-SUFFIX,primevestgroup.biz
-  - DOMAIN-SUFFIX,princesscarlie-nukhfji.work
-  - DOMAIN-SUFFIX,princesscecilia-ccmlkna.work
-  - DOMAIN-SUFFIX,princessjaniya-lyrxxll.work
-  - DOMAIN-SUFFIX,privashield-zone.com
-  - DOMAIN-SUFFIX,privatehomeclips.com
+  - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,privateproperty.co.za
-  - DOMAIN-SUFFIX,prof-emelie-vlbwcts.work
-  - DOMAIN-SUFFIX,prof-pearlie-gfkpuen.work
   - DOMAIN-SUFFIX,profitroom.com
   - DOMAIN-SUFFIX,property24.com
   - DOMAIN-SUFFIX,prostudiomasters.com
-  - DOMAIN-SUFFIX,protipster.com
-  - DOMAIN-SUFFIX,prottoypesofficial.com
   - DOMAIN-SUFFIX,psl.co.za
-  - DOMAIN-SUFFIX,puskominfoppdi.or.id
   - DOMAIN-SUFFIX,pussyboy.net
   - DOMAIN-SUFFIX,qorno.com
-  - DOMAIN-SUFFIX,queenjeanne-zpcgbfa.work
-  - DOMAIN-SUFFIX,queenmary-hrvrdju.work
-  - DOMAIN-SUFFIX,queue-it.net
-  - DOMAIN-SUFFIX,quizwinz.com
+  - DOMAIN-SUFFIX,quizoraa.com
   - DOMAIN-SUFFIX,quora.com
-  - DOMAIN-SUFFIX,radiancerelaysacred.com
+  - DOMAIN-SUFFIX,qureka.com
   - DOMAIN-SUFFIX,radio-south-africa.co.za
-  - DOMAIN-SUFFIX,radiotimes.com
   - DOMAIN-SUFFIX,rahaporn.com
-  - DOMAIN-SUFFIX,rat.xxx
   - DOMAIN-SUFFIX,razormarkets.co.za
+  - DOMAIN-SUFFIX,rclctrac.com
+  - DOMAIN-SUFFIX,realbedsonline.co.za
   - DOMAIN-SUFFIX,realintelligence360.com
-  - DOMAIN-SUFFIX,recetas-abuela.online
+  - DOMAIN-SUFFIX,realtimesearchresults.com
   - DOMAIN-SUFFIX,reddit.com
   - DOMAIN-SUFFIX,redtube.com
+  - DOMAIN-SUFFIX,redvelvet.co.za
+  - DOMAIN-SUFFIX,redwap.me
   - DOMAIN-SUFFIX,redwap.sex
-  - DOMAIN-SUFFIX,reelkasifiles.xyz
-  - DOMAIN-SUFFIX,refaccionariavinas.com
   - DOMAIN-SUFFIX,regent.ac.za
-  - DOMAIN-SUFFIX,reisemobile-heide.de
+  - DOMAIN-SUFFIX,rekomend.id
+  - DOMAIN-SUFFIX,rekomendasiani.me
   - DOMAIN-SUFFIX,rel-s.com
-  - DOMAIN-SUFFIX,rembezzz-ai.pages.dev
-  - DOMAIN-SUFFIX,remove.bg
   - DOMAIN-SUFFIX,renamereptiliantrance.com
   - DOMAIN-SUFFIX,researchgate.net
   - DOMAIN-SUFFIX,reuters.com
   - DOMAIN-SUFFIX,reverselookup.com
-  - DOMAIN-SUFFIX,rexporn.pro
-  - DOMAIN-SUFFIX,rgsgames.com
+  - DOMAIN-SUFFIX,rexporn.sex
   - DOMAIN-SUFFIX,ripe-trip-78.net
   - DOMAIN-SUFFIX,ristechy.com
-  - DOMAIN-SUFFIX,riversidechp.co.uk
+  - DOMAIN-SUFFIX,riverconversion.shop
   - DOMAIN-SUFFIX,rm358.com
+  - DOMAIN-SUFFIX,roadadvertising.shop
   - DOMAIN-SUFFIX,roblox.com
-  - DOMAIN-SUFFIX,robotrader-bot.com
+  - DOMAIN-SUFFIX,rocketreach.co
+  - DOMAIN-SUFFIX,rockstargames.com
   - DOMAIN-SUFFIX,romsfun.com
   - DOMAIN-SUFFIX,romsgames.net
   - DOMAIN-SUFFIX,romspedia.com
-  - DOMAIN-SUFFIX,routenote.com
-  - DOMAIN-SUFFIX,royalstylevillas.com
+  - DOMAIN-SUFFIX,royalcaribbean.com
   - DOMAIN-SUFFIX,rule34.xxx
-  - DOMAIN-SUFFIX,runnersworld.com
+  - DOMAIN-SUFFIX,rule34video.com
+  - DOMAIN-SUFFIX,rumble.com
+  - DOMAIN-SUFFIX,runningcalendar.co.za
+  - DOMAIN-SUFFIX,runningstate.com
   - DOMAIN-SUFFIX,rxnvg.com
   - DOMAIN-SUFFIX,sa-hiphop.com
   - DOMAIN-SUFFIX,sabc-plus.com
   - DOMAIN-SUFFIX,sabcnews.com
+  - DOMAIN-SUFFIX,sabisongs.com
+  - DOMAIN-SUFFIX,sacellularnet.co.za
   - DOMAIN-SUFFIX,sageone.co.za
-  - DOMAIN-SUFFIX,sajaapa1211.blogspot.com
+  - DOMAIN-SUFFIX,salvtec.net
   - DOMAIN-SUFFIX,samsung.com
-  - DOMAIN-SUFFIX,sanyglobal.com
-  - DOMAIN-SUFFIX,saps.gov.za
   - DOMAIN-SUFFIX,sars.gov.za
+  - DOMAIN-SUFFIX,satinengagement.shop
   - DOMAIN-SUFFIX,savefrom.net
   - DOMAIN-SUFFIX,savemyexams.com
   - DOMAIN-SUFFIX,sbtjapan.com
-  - DOMAIN-SUFFIX,schnelle-casino.co
-  - DOMAIN-SUFFIX,scholarshipscorner.website
-  - DOMAIN-SUFFIX,scholarshiptab.com
+  - DOMAIN-SUFFIX,scholarshipsads.com
   - DOMAIN-SUFFIX,sciencedirect.com
+  - DOMAIN-SUFFIX,scientiatargeting.shop
   - DOMAIN-SUFFIX,score808live.tv
   - DOMAIN-SUFFIX,scorebat.com
-  - DOMAIN-SUFFIX,scores24.live
   - DOMAIN-SUFFIX,scoresinlive.com
   - DOMAIN-SUFFIX,screechdeprivescatter.com
   - DOMAIN-SUFFIX,scribd.com
@@ -911,93 +821,82 @@ payload:
   - DOMAIN-SUFFIX,semanticscholar.org
   - DOMAIN-SUFFIX,seriezloaded.tv
   - DOMAIN-SUFFIX,service-et-reception.fr
+  - DOMAIN-SUFFIX,sexdot.top
   - DOMAIN-SUFFIX,sexvid.xxx
+  - DOMAIN-SUFFIX,shareitlite.com
   - DOMAIN-SUFFIX,shazam.com
   - DOMAIN-SUFFIX,shein.com
   - DOMAIN-SUFFIX,shoprite.co.za
   - DOMAIN-SUFFIX,shunifu.app
-  - DOMAIN-SUFFIX,shutterstock.com
   - DOMAIN-SUFFIX,simple.life
-  - DOMAIN-SUFFIX,skilltrainingplan.com
+  - DOMAIN-SUFFIX,simplify.hr
+  - DOMAIN-SUFFIX,simplypsychology.org
+  - DOMAIN-SUFFIX,simplyrecipes.com
+  - DOMAIN-SUFFIX,sivivanefund.com
   - DOMAIN-SUFFIX,skipperbar.co.za
+  - DOMAIN-SUFFIX,skyscanner.co.za
   - DOMAIN-SUFFIX,skyscanner.net
   - DOMAIN-SUFFIX,skysports.com
   - DOMAIN-SUFFIX,slabs.co.za
   - DOMAIN-SUFFIX,slicedrive.com
+  - DOMAIN-SUFFIX,slicedriveco.blogspot.com
   - DOMAIN-SUFFIX,slicedrv.com
-  - DOMAIN-SUFFIX,slideshare.net
   - DOMAIN-SUFFIX,slotsbingofree.com
-  - DOMAIN-SUFFIX,slotsfunfree.com
-  - DOMAIN-SUFFIX,smartsheet.com
   - DOMAIN-SUFFIX,smartticket.co.za
-  - DOMAIN-SUFFIX,sn0w2sun.top
-  - DOMAIN-SUFFIX,snaparbitrage.pro
-  - DOMAIN-SUFFIX,snapchat.com
+  - DOMAIN-SUFFIX,smartymeapp.com
   - DOMAIN-SUFFIX,snapsave.app
   - DOMAIN-SUFFIX,snaptik.app
-  - DOMAIN-SUFFIX,snatburialscheme.com
-  - DOMAIN-SUFFIX,snatunion.com
-  - DOMAIN-SUFFIX,sobatuangemas99.com
+  - DOMAIN-SUFFIX,snethembamtshizana.blogspot.com
   - DOMAIN-SUFFIX,soccer6.co.za
   - DOMAIN-SUFFIX,soccerladuma.co.za
   - DOMAIN-SUFFIX,soccertvhdlive.com
-  - DOMAIN-SUFFIX,soccertvstream.com
   - DOMAIN-SUFFIX,soccervista.com
   - DOMAIN-SUFFIX,soccervital.com
   - DOMAIN-SUFFIX,soccerway.com
   - DOMAIN-SUFFIX,sofascore.com
   - DOMAIN-SUFFIX,softonic.com
   - DOMAIN-SUFFIX,songslover.net
-  - DOMAIN-SUFFIX,sotwe.com
-  - DOMAIN-SUFFIX,soulboxe.com
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
   - DOMAIN-SUFFIX,soundcloud.com
   - DOMAIN-SUFFIX,southafricanews.site
   - DOMAIN-SUFFIX,southernsun.com
   - DOMAIN-SUFFIX,sowetan.co.za
   - DOMAIN-SUFFIX,spankbang.com
   - DOMAIN-SUFFIX,sparsz.com
-  - DOMAIN-SUFFIX,speare.firebaseapp.com
   - DOMAIN-SUFFIX,speedtest.net
+  - DOMAIN-SUFFIX,spiritualityinfo.com
   - DOMAIN-SUFFIX,splitthepot.games
+  - DOMAIN-SUFFIX,sponsorshipcoral.shop
   - DOMAIN-SUFFIX,sportingbet.co.za
-  - DOMAIN-SUFFIX,sportradar.com
   - DOMAIN-SUFFIX,sportsgambler.com
-  - DOMAIN-SUFFIX,sportskeeda.com
-  - DOMAIN-SUFFIX,sportsmasters.live
   - DOMAIN-SUFFIX,sportsmole.co.uk
   - DOMAIN-SUFFIX,sporty.com
   - DOMAIN-SUFFIX,sportybet.co.za
   - DOMAIN-SUFFIX,sportybet.com
   - DOMAIN-SUFFIX,sportytrader.com
   - DOMAIN-SUFFIX,spotify.com
-  - DOMAIN-SUFFIX,springer.com
-  - DOMAIN-SUFFIX,squichy-bot.zone.id
   - DOMAIN-SUFFIX,ssgportal.com
   - DOMAIN-SUFFIX,ssstik.io
   - DOMAIN-SUFFIX,ssstwitter.com
   - DOMAIN-SUFFIX,stackexchange.com
-  - DOMAIN-SUFFIX,standard.co.uk
+  - DOMAIN-SUFFIX,stagatv.com
   - DOMAIN-SUFFIX,standardbank.co.za
   - DOMAIN-SUFFIX,standardbank.com
   - DOMAIN-SUFFIX,stanlib.com
-  - DOMAIN-SUFFIX,starlink.com
-  - DOMAIN-SUFFIX,starvids.github.io
   - DOMAIN-SUFFIX,state.gov
   - DOMAIN-SUFFIX,statusisdown.com
   - DOMAIN-SUFFIX,steampowered.com
   - DOMAIN-SUFFIX,steamrip.com
-  - DOMAIN-SUFFIX,steamunlocked.org
-  - DOMAIN-SUFFIX,stellamariscollege.org
-  - DOMAIN-SUFFIX,stellenboschbusiness.ac.za
-  - DOMAIN-SUFFIX,stoperdireuc.space
   - DOMAIN-SUFFIX,streetartutopia.com
+  - DOMAIN-SUFFIX,stremio.cx
   - DOMAIN-SUFFIX,stripchat.com
+  - DOMAIN-SUFFIX,strong-sponsorship.shop
   - DOMAIN-SUFFIX,studio-88.co.za
   - DOMAIN-SUFFIX,studocu.com
+  - DOMAIN-SUFFIX,styloconnect.co.za
+  - DOMAIN-SUFFIX,suarajavaindo.com
   - DOMAIN-SUFFIX,successfactors.eu
-  - DOMAIN-SUFFIX,successwise.ai
   - DOMAIN-SUFFIX,summertimesaga.com
-  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,superbalist.com
   - DOMAIN-SUFFIX,superporn.com
   - DOMAIN-SUFFIX,supersport.com
@@ -1008,31 +907,26 @@ payload:
   - DOMAIN-SUFFIX,surveoo.com
   - DOMAIN-SUFFIX,surveylama.com
   - DOMAIN-SUFFIX,survimo.com
-  - DOMAIN-SUFFIX,swapfone.org
   - DOMAIN-SUFFIX,swazi.net
-  - DOMAIN-SUFFIX,swazibridge.com
   - DOMAIN-SUFFIX,swazilandnews.co.za
-  - DOMAIN-SUFFIX,swazimobile.com
+  - DOMAIN-SUFFIX,symbolengagement.shop
   - DOMAIN-SUFFIX,sz
   - DOMAIN-SUFFIX,szlxskj.com
   - DOMAIN-SUFFIX,t.me
-  - DOMAIN-SUFFIX,takaglobals.com
+  - DOMAIN-SUFFIX,taiwanembassy.org
   - DOMAIN-SUFFIX,takealot.com
-  - DOMAIN-SUFFIX,tampermonkey.net
-  - DOMAIN-SUFFIX,tandfonline.com
   - DOMAIN-SUFFIX,taplink.bio
-  - DOMAIN-SUFFIX,tcdirect.co.za
+  - DOMAIN-SUFFIX,teacherspayteachers.com
   - DOMAIN-SUFFIX,teamtalk.com
   - DOMAIN-SUFFIX,techblog.page
   - DOMAIN-SUFFIX,techpointspot.com
   - DOMAIN-SUFFIX,telegram.org
   - DOMAIN-SUFFIX,telkom.co.za
   - DOMAIN-SUFFIX,temu.com
+  - DOMAIN-SUFFIX,thabucyntwentle.com
   - DOMAIN-SUFFIX,theawafim.net
   - DOMAIN-SUFFIX,thecourierguy.co.za
   - DOMAIN-SUFFIX,theearplatform.com
-  - DOMAIN-SUFFIX,theeverydayplay.com
-  - DOMAIN-SUFFIX,theforage.com
   - DOMAIN-SUFFIX,thefuse.co.za
   - DOMAIN-SUFFIX,thefzmovies.com
   - DOMAIN-SUFFIX,theguardian.com
@@ -1040,143 +934,121 @@ payload:
   - DOMAIN-SUFFIX,thenkiri.com
   - DOMAIN-SUFFIX,thenkiri.org.ng
   - DOMAIN-SUFFIX,theolivetreetrust.com
+  - DOMAIN-SUFFIX,thepeoplesperson.com
   - DOMAIN-SUFFIX,theperfumeco.online
   - DOMAIN-SUFFIX,thepiratebay.org
-  - DOMAIN-SUFFIX,theprideoflondon.com
   - DOMAIN-SUFFIX,thesouthafrican.com
-  - DOMAIN-SUFFIX,thesun.co.uk
-  - DOMAIN-SUFFIX,thirdspacelearning.com
+  - DOMAIN-SUFFIX,thickvids.github.io
   - DOMAIN-SUFFIX,thisvid.com
-  - DOMAIN-SUFFIX,thorheim-taverne.de
   - DOMAIN-SUFFIX,threads.com
-  - DOMAIN-SUFFIX,ticketmaster.co.za
-  - DOMAIN-SUFFIX,ticketmaster.com
   - DOMAIN-SUFFIX,tiguaxzikh.net
   - DOMAIN-SUFFIX,tik.porn
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,timeanddate.com
   - DOMAIN-SUFFIX,timebucks.com
   - DOMAIN-SUFFIX,timeslive.co.za
+  - DOMAIN-SUFFIX,timewall.io
   - DOMAIN-SUFFIX,tinder.com
-  - DOMAIN-SUFFIX,tiyu612-lab.github.io
+  - DOMAIN-SUFFIX,tissuepapermakingmachine.com
   - DOMAIN-SUFFIX,tnaflix.com
-  - DOMAIN-SUFFIX,topcasinoonline.cl
-  - DOMAIN-SUFFIX,topcasinoonline.pt
-  - DOMAIN-SUFFIX,topcasinoonlinedineroreal.es
-  - DOMAIN-SUFFIX,topcasinoonlinehoy.pt
-  - DOMAIN-SUFFIX,toplakehorizon.com
-  - DOMAIN-SUFFIX,totaladblock.com
-  - DOMAIN-SUFFIX,totalav.com
-  - DOMAIN-SUFFIX,totalcleaner.com
-  - DOMAIN-SUFFIX,totalcorner.com
   - DOMAIN-SUFFIX,totalvpn.com
-  - DOMAIN-SUFFIX,tottenhamhotspur.com
   - DOMAIN-SUFFIX,trackfllighttour.com
   - DOMAIN-SUFFIX,tradingarenahq.com
   - DOMAIN-SUFFIX,tradingview.com
-  - DOMAIN-SUFFIX,trafficmachine.shop
-  - DOMAIN-SUFFIX,transfermarkt.com
-  - DOMAIN-SUFFIX,travelnews.co.za
   - DOMAIN-SUFFIX,treeiq.biz
   - DOMAIN-SUFFIX,trendybeatz.com
   - DOMAIN-SUFFIX,trendyhiphop.com
   - DOMAIN-SUFFIX,tripadvisor.com
-  - DOMAIN-SUFFIX,tripadvisor.in
-  - DOMAIN-SUFFIX,truckandplantconnection.co.za
   - DOMAIN-SUFFIX,truecaller.com
-  - DOMAIN-SUFFIX,trustpilot.com
+  - DOMAIN-SUFFIX,trustcheck.club
   - DOMAIN-SUFFIX,truworths.co.za
   - DOMAIN-SUFFIX,tubidy.buzz
   - DOMAIN-SUFFIX,tubidy.com
   - DOMAIN-SUFFIX,tubidy.cool
   - DOMAIN-SUFFIX,tubidy.ke
   - DOMAIN-SUFFIX,tubidy.llc
-  - DOMAIN-SUFFIX,tuko.co.ke
+  - DOMAIN-SUFFIX,tubidy.mobi
   - DOMAIN-SUFFIX,tukrd.com
-  - DOMAIN-SUFFIX,turkishairlines.com
+  - DOMAIN-SUFFIX,tune.africa.com
   - DOMAIN-SUFFIX,turnitin.com
   - DOMAIN-SUFFIX,tvsa.co.za
+  - DOMAIN-SUFFIX,tvseries.in
   - DOMAIN-SUFFIX,twisteronlyfns.online
-  - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,twitter.com
   - DOMAIN-SUFFIX,twittervideodownloader.com
   - DOMAIN-SUFFIX,twpornstars.com
   - DOMAIN-SUFFIX,txnhh.com
   - DOMAIN-SUFFIX,typedeal.com
-  - DOMAIN-SUFFIX,uct.ac.za
+  - DOMAIN-SUFFIX,ubelivablebridge.work
   - DOMAIN-SUFFIX,uefa.com
   - DOMAIN-SUFFIX,uj.ac.za
+  - DOMAIN-SUFFIX,umbuluzivalleysales.com
   - DOMAIN-SUFFIX,ump.ac.za
-  - DOMAIN-SUFFIX,unesco.org
+  - DOMAIN-SUFFIX,umshova.games
+  - DOMAIN-SUFFIX,unicaf.org
   - DOMAIN-SUFFIX,unisa.ac.za
-  - DOMAIN-SUFFIX,uniselinus.education
   - DOMAIN-SUFFIX,universityofafricaportal.com
   - DOMAIN-SUFFIX,up.ac.za
   - DOMAIN-SUFFIX,upges.com
   - DOMAIN-SUFFIX,uplcm.com
   - DOMAIN-SUFFIX,uptodown.com
   - DOMAIN-SUFFIX,upwork.com
+  - DOMAIN-SUFFIX,user-media.pages.dev
   - DOMAIN-SUFFIX,usvisa-info.com
   - DOMAIN-SUFFIX,uyeshare.cc
-  - DOMAIN-SUFFIX,v1br4n7bud.top
-  - DOMAIN-SUFFIX,vacationrenter.com
-  - DOMAIN-SUFFIX,vantagemarkets.com
-  - DOMAIN-SUFFIX,vavel.com
-  - DOMAIN-SUFFIX,vidbox.wtf
+  - DOMAIN-SUFFIX,vamos-6re.pages.dev
   - DOMAIN-SUFFIX,videodownloader.site
-  - DOMAIN-SUFFIX,videohubza1.blogspot.com
+  - DOMAIN-SUFFIX,videoviewonline.com
   - DOMAIN-SUFFIX,videoxx.com
   - DOMAIN-SUFFIX,videy.co
-  - DOMAIN-SUFFIX,videyhub118.blogspot.com
-  - DOMAIN-SUFFIX,videyhub125.blogspot.com
-  - DOMAIN-SUFFIX,videyhub126.blogspot.com
-  - DOMAIN-SUFFIX,videyhub131.blogspot.com
-  - DOMAIN-SUFFIX,videyhub138.blogspot.com
-  - DOMAIN-SUFFIX,videyhub160.blogspot.com
-  - DOMAIN-SUFFIX,videyhub172.blogspot.com
-  - DOMAIN-SUFFIX,videyhub173.blogspot.com
-  - DOMAIN-SUFFIX,vidmate-official.com
+  - DOMAIN-SUFFIX,videyonwath.blogspot.com
   - DOMAIN-SUFFIX,vidmateapp.com
-  - DOMAIN-SUFFIX,vietnam-haus.de
-  - DOMAIN-SUFFIX,viralvideoshub.xyz
+  - DOMAIN-SUFFIX,vidshare-online.com
+  - DOMAIN-SUFFIX,vidslimited.blogspot.com
+  - DOMAIN-SUFFIX,vidstores.github.io
+  - DOMAIN-SUFFIX,violetcampaign.shop
+  - DOMAIN-SUFFIX,vistaengagement.shop
   - DOMAIN-SUFFIX,vitibet.com
-  - DOMAIN-SUFFIX,vividlovestories.com
-  - DOMAIN-SUFFIX,vodacom.co.za
-  - DOMAIN-SUFFIX,voyance-enligne-gratuite.fr
+  - DOMAIN-SUFFIX,vltwtuigfe.net
   - DOMAIN-SUFFIX,vpn-trusthub.com
+  - DOMAIN-SUFFIX,vpnapptoggle.com
   - DOMAIN-SUFFIX,vshowapi.com
   - DOMAIN-SUFFIX,w3schools.com
+  - DOMAIN-SUFFIX,wacaberita.com
   - DOMAIN-SUFFIX,waploaded.com
   - DOMAIN-SUFFIX,wattpad.com
-  - DOMAIN-SUFFIX,wcea.education
+  - DOMAIN-SUFFIX,wavenewz.com
   - DOMAIN-SUFFIX,weather.com
   - DOMAIN-SUFFIX,webloadedmovie.com
   - DOMAIN-SUFFIX,webuycars.co.za
-  - DOMAIN-SUFFIX,weelee.co.za
+  - DOMAIN-SUFFIX,weetwatjedieet.com
+  - DOMAIN-SUFFIX,weinstoyotaexport.jp
+  - DOMAIN-SUFFIX,weinstube-haardtblick.de
+  - DOMAIN-SUFFIX,wepanutritiontampa.com
+  - DOMAIN-SUFFIX,westerncape.gov.za
   - DOMAIN-SUFFIX,wetafiles.com
+  - DOMAIN-SUFFIX,wetransfer.com
   - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,whauctions.com
-  - DOMAIN-SUFFIX,whoscored.com
-  - DOMAIN-SUFFIX,wigglepoploaderfast.monster
-  - DOMAIN-SUFFIX,wigleyorchard.co.uk
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,wildshare.net
+  - DOMAIN-SUFFIX,willingnessdrizzleleverage.com
   - DOMAIN-SUFFIX,wincomparator.com
   - DOMAIN-SUFFIX,windrawwin.com
-  - DOMAIN-SUFFIX,windsurfercrs.com
+  - DOMAIN-SUFFIX,winnerjosjis.blogspot.com
   - DOMAIN-SUFFIX,winzyx.com
-  - DOMAIN-SUFFIX,wir-koennen-pflege.de
-  - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,wits.ac.za
-  - DOMAIN-SUFFIX,wootware.co.za
-  - DOMAIN-SUFFIX,workday.com
-  - DOMAIN-SUFFIX,worldpopulationreview.com
+  - DOMAIN-SUFFIX,woolworths.co.za
+  - DOMAIN-SUFFIX,wordpress.com
+  - DOMAIN-SUFFIX,worldbank.org
   - DOMAIN-SUFFIX,worldsportsbetting.co.za
+  - DOMAIN-SUFFIX,worthyprofiles.com
   - DOMAIN-SUFFIX,wowne.ws
+  - DOMAIN-SUFFIX,wps.com
   - DOMAIN-SUFFIX,www-y2mate.com
   - DOMAIN-SUFFIX,wy903.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,x365.ai
+  - DOMAIN-SUFFIX,xemgihomnay247.com
   - DOMAIN-SUFFIX,xgroovy.com
   - DOMAIN-SUFFIX,xhaccess.com
   - DOMAIN-SUFFIX,xhamster.com
@@ -1184,57 +1056,49 @@ payload:
   - DOMAIN-SUFFIX,xhamster1.desi
   - DOMAIN-SUFFIX,xhamster19.com
   - DOMAIN-SUFFIX,xhamster2.com
-  - DOMAIN-SUFFIX,xhamster3.com
   - DOMAIN-SUFFIX,xhamsterlive.com
   - DOMAIN-SUFFIX,xhopen.com
-  - DOMAIN-SUFFIX,xhspot.com
   - DOMAIN-SUFFIX,xm.com
   - DOMAIN-SUFFIX,xnxx-livecams.com
   - DOMAIN-SUFFIX,xnxx.com
   - DOMAIN-SUFFIX,xnxx.health
   - DOMAIN-SUFFIX,xnxx.tv
   - DOMAIN-SUFFIX,xnxxvideos.me
-  - DOMAIN-SUFFIX,xnxxxdd.blogspot.com
   - DOMAIN-SUFFIX,xpresstunez.com
   - DOMAIN-SUFFIX,xscores.com
   - DOMAIN-SUFFIX,xvideos.com
   - DOMAIN-SUFFIX,xvideos.es
-  - DOMAIN-SUFFIX,xvideos.red
   - DOMAIN-SUFFIX,xvideos2.com
   - DOMAIN-SUFFIX,xvideos3.com
   - DOMAIN-SUFFIX,xvv1deos.com
   - DOMAIN-SUFFIX,xxx.com
   - DOMAIN-SUFFIX,xxxbule.com
+  - DOMAIN-SUFFIX,xxxvideo.sex
   - DOMAIN-SUFFIX,y2mate.gs
   - DOMAIN-SUFFIX,yahoo.com
+  - DOMAIN-SUFFIX,yandex.com
   - DOMAIN-SUFFIX,yesplay.bet
-  - DOMAIN-SUFFIX,yoma.world
   - DOMAIN-SUFFIX,yona-yethuu.co.za
   - DOMAIN-SUFFIX,youcinetvapk.com
   - DOMAIN-SUFFIX,youjizz.com
   - DOMAIN-SUFFIX,youporn.com
-  - DOMAIN-SUFFIX,yourtaste95.blogspot.com
   - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,yr.no
   - DOMAIN-SUFFIX,ytmp3.gl
-  - DOMAIN-SUFFIX,yts-official.to
   - DOMAIN-SUFFIX,yts.gg
-  - DOMAIN-SUFFIX,yum.com
-  - DOMAIN-SUFFIX,yzrpbbfyvm.net
+  - DOMAIN-SUFFIX,yts.pw
   - DOMAIN-SUFFIX,yzwtz.com
   - DOMAIN-SUFFIX,zakavibes.com
   - DOMAIN-SUFFIX,zamaskandi.co.za
-  - DOMAIN-SUFFIX,zamusic.co.za
   - DOMAIN-SUFFIX,zamusic.net
   - DOMAIN-SUFFIX,zamusic.org
-  - DOMAIN-SUFFIX,zamusichub.com
   - DOMAIN-SUFFIX,zatunes.co.za
-  - DOMAIN-SUFFIX,zaynithflow3.blogspot.com
   - DOMAIN-SUFFIX,zedwap.co
-  - DOMAIN-SUFFIX,zlqiqxzlfn.net
+  - DOMAIN-SUFFIX,zlatasimari.lol
   - DOMAIN-SUFFIX,znanja.com
-  - DOMAIN-SUFFIX,zoccer-casino-au.online
-  - DOMAIN-SUFFIX,zohopublic.com
   - DOMAIN-SUFFIX,zooporndogfucks.com
+  - DOMAIN-SUFFIX,zoosexwithanimals.net
   - DOMAIN-SUFFIX,zulti.com
+  - DOMAIN-SUFFIX,zulujam.co.za
+  - DOMAIN-SUFFIX,zusd43xf8g2i.com
   - DOMAIN-SUFFIX,zzgo2.org

@@ -1,15 +1,13 @@
 # ============================================================
 # Rule-Provider: SH
 # 圣赫勒拿（Saint Helena, Ascension and Tristan da Cunha）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 74 条（域名: 74）
+# 规则统计: 共 77 条（域名: 77）
 # ============================================================
-host-suffix, 2osb.com
 host-suffix, ac
 host-suffix, allrecipes.com
 host-suffix, amazon.co.uk
-host-suffix, amazon.co.za
 host-suffix, amazon.com
 host-suffix, apps.chrome
 host-suffix, argos.co.uk
@@ -18,13 +16,12 @@ host-suffix, autotrader.co.uk
 host-suffix, bbc.co.uk
 host-suffix, bbc.com
 host-suffix, bbcgoodfood.com
-host-suffix, bing.com
 host-suffix, blooket.com
 host-suffix, booking.com
-host-suffix, canva.com
 host-suffix, chatgpt.com
-host-suffix, clevelandclinic.org
 host-suffix, contentkeeper.net
+host-suffix, currys.co.uk
+host-suffix, duckduckgo.com
 host-suffix, ebay.co.uk
 host-suffix, ebay.com
 host-suffix, eporner.com
@@ -35,21 +32,25 @@ host-suffix, flightradar24.com
 host-suffix, flyairlink.com
 host-suffix, genius.com
 host-suffix, google.com
+host-suffix, hai8g.com
 host-suffix, imdb.com
-host-suffix, independent.co.uk
 host-suffix, indiatimes.com
 host-suffix, instagram.com
+host-suffix, kahoot.it
 host-suffix, leta.com.tr
 host-suffix, linkedin.com
-host-suffix, marinetraffic.com
 host-suffix, mathswatch.co.uk
 host-suffix, mitie.com
 host-suffix, netflix.com
+host-suffix, nytimes.com
+host-suffix, oneclearwinner.co.uk
 host-suffix, pinterest.com
 host-suffix, pornhub.com
+host-suffix, quora.com
 host-suffix, recipetineats.com
 host-suffix, reddit.com
 host-suffix, renaissance-go.com
+host-suffix, renaissance.com
 host-suffix, richardjamesinternational.co.uk
 host-suffix, saint.fm
 host-suffix, sainthelenabank.com
@@ -60,11 +61,13 @@ host-suffix, sessd-mwricp.com
 host-suffix, sh
 host-suffix, shein.co.uk
 host-suffix, shein.com
+host-suffix, simple.life
 host-suffix, sims.co.uk
+host-suffix, skyscanner.net
 host-suffix, skysports.com
 host-suffix, sportsdirect.com
-host-suffix, starlink.com
-host-suffix, sthelenaonline.org
+host-suffix, stripchat.com
+host-suffix, sweeteducation.co.uk
 host-suffix, takealot.com
 host-suffix, temu.com
 host-suffix, theguardian.com

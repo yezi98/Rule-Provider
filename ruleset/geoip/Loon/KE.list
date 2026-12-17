@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: KE
 # 肯尼亚（Kenya）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 634 条（IPv4: 442 / IPv6: 192）
+# 规则统计: 共 643 条（IPv4: 445 / IPv6: 198）
 # ============================================================
 IP-CIDR,102.0.0.0/13,no-resolve
 IP-CIDR,102.129.217.0/24,no-resolve
@@ -17,6 +17,9 @@ IP-CIDR,102.164.56.0/21,no-resolve
 IP-CIDR,102.165.24.0/24,no-resolve
 IP-CIDR,102.166.0.0/15,no-resolve
 IP-CIDR,102.176.180.0/22,no-resolve
+IP-CIDR,102.200.108.0/22,no-resolve
+IP-CIDR,102.200.112.0/21,no-resolve
+IP-CIDR,102.200.12.0/24,no-resolve
 IP-CIDR,102.200.132.0/22,no-resolve
 IP-CIDR,102.200.14.0/24,no-resolve
 IP-CIDR,102.200.140.0/22,no-resolve
@@ -29,6 +32,7 @@ IP-CIDR,102.200.204.0/22,no-resolve
 IP-CIDR,102.200.239.0/24,no-resolve
 IP-CIDR,102.200.240.0/22,no-resolve
 IP-CIDR,102.200.248.0/22,no-resolve
+IP-CIDR,102.200.8.0/22,no-resolve
 IP-CIDR,102.201.104.0/22,no-resolve
 IP-CIDR,102.201.110.0/24,no-resolve
 IP-CIDR,102.201.124.0/22,no-resolve
@@ -167,7 +171,6 @@ IP-CIDR,102.211.112.0/23,no-resolve
 IP-CIDR,102.211.136.0/22,no-resolve
 IP-CIDR,102.211.144.0/22,no-resolve
 IP-CIDR,102.211.160.0/23,no-resolve
-IP-CIDR,102.211.162.0/24,no-resolve
 IP-CIDR,102.211.212.0/22,no-resolve
 IP-CIDR,102.211.216.0/22,no-resolve
 IP-CIDR,102.211.248.0/22,no-resolve
@@ -498,7 +501,10 @@ IP-CIDR6,2c0f:1b20::/32,no-resolve
 IP-CIDR6,2c0f:1c20::/32,no-resolve
 IP-CIDR6,2c0f:1da0::/32,no-resolve
 IP-CIDR6,2c0f:1e00::/32,no-resolve
+IP-CIDR6,2c0f:1ea0::/32,no-resolve
 IP-CIDR6,2c0f:1ec0::/32,no-resolve
+IP-CIDR6,2c0f:1f20::/32,no-resolve
+IP-CIDR6,2c0f:1fa0::/32,no-resolve
 IP-CIDR6,2c0f:1fc0::/32,no-resolve
 IP-CIDR6,2c0f:20::/32,no-resolve
 IP-CIDR6,2c0f:2380::/32,no-resolve
@@ -575,7 +581,10 @@ IP-CIDR6,2c0f:5ac0::/32,no-resolve
 IP-CIDR6,2c0f:5b20::/32,no-resolve
 IP-CIDR6,2c0f:5ba0::/32,no-resolve
 IP-CIDR6,2c0f:5d20::/32,no-resolve
+IP-CIDR6,2c0f:5da0::/32,no-resolve
 IP-CIDR6,2c0f:5e80::/32,no-resolve
+IP-CIDR6,2c0f:5ea0::/32,no-resolve
+IP-CIDR6,2c0f:5f20::/32,no-resolve
 IP-CIDR6,2c0f:5fc0::/32,no-resolve
 IP-CIDR6,2c0f:620::/32,no-resolve
 IP-CIDR6,2c0f:6300::/32,no-resolve

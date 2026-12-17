@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: AT
 # 奥地利（Austria）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 2815 条（IPv4: 2115 / IPv6: 700）
+# 规则统计: 共 2819 条（IPv4: 2118 / IPv6: 701）
 # ============================================================
 payload:
   - IP-CIDR,103.203.180.0/22,no-resolve
@@ -42,6 +42,7 @@ payload:
   - IP-CIDR,130.117.7.0/24,no-resolve
   - IP-CIDR,131.100.0.0/22,no-resolve
   - IP-CIDR,131.130.0.0/16,no-resolve
+  - IP-CIDR,131.162.112.0/21,no-resolve
   - IP-CIDR,134.255.210.0/23,no-resolve
   - IP-CIDR,136.238.16.0/24,no-resolve
   - IP-CIDR,137.208.0.0/16,no-resolve
@@ -80,6 +81,7 @@ payload:
   - IP-CIDR,146.210.0.0/16,no-resolve
   - IP-CIDR,146.255.56.0/21,no-resolve
   - IP-CIDR,147.125.0.0/16,no-resolve
+  - IP-CIDR,147.153.249.0/24,no-resolve
   - IP-CIDR,147.78.220.0/22,no-resolve
   - IP-CIDR,147.78.248.0/22,no-resolve
   - IP-CIDR,147.78.32.0/22,no-resolve
@@ -2045,6 +2047,7 @@ payload:
   - IP-CIDR,91.239.231.0/24,no-resolve
   - IP-CIDR,91.239.37.0/24,no-resolve
   - IP-CIDR,91.240.117.0/24,no-resolve
+  - IP-CIDR,91.240.155.0/24,no-resolve
   - IP-CIDR,91.242.247.0/24,no-resolve
   - IP-CIDR,91.244.70.0/23,no-resolve
   - IP-CIDR,92.112.48.0/23,no-resolve
@@ -2140,6 +2143,7 @@ payload:
   - IP-CIDR6,2001:678:1248::/48,no-resolve
   - IP-CIDR6,2001:678:133c::/48,no-resolve
   - IP-CIDR6,2001:678:1404::/48,no-resolve
+  - IP-CIDR6,2001:678:1438::/48,no-resolve
   - IP-CIDR6,2001:678:18c::/48,no-resolve
   - IP-CIDR6,2001:678:1b8::/48,no-resolve
   - IP-CIDR6,2001:678:1c::/48,no-resolve

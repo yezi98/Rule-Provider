@@ -1,74 +1,74 @@
 {
   "type": "site",
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-12-17",
   "source": "v2fly domain-list-community + CrUX top sites",
   "country_count": 243,
   "global_provider": {
-    "total_rules": 181851
+    "total_rules": 185625
   },
   "countries": {
     "AD": {
       "name_en": "Andorra",
       "name_zh": "安道尔",
-      "total_rules": 763,
+      "total_rules": 766,
       "rules": {
-        "domain": 763
+        "domain": 766
       }
     },
     "AE": {
       "name_en": "United Arab Emirates",
       "name_zh": "阿联酋",
-      "total_rules": 4497,
+      "total_rules": 4504,
       "rules": {
-        "domain": 4497
+        "domain": 4504
       }
     },
     "AF": {
       "name_en": "Afghanistan",
       "name_zh": "阿富汗",
-      "total_rules": 4869,
+      "total_rules": 4870,
       "rules": {
-        "domain": 4869
+        "domain": 4870
       }
     },
     "AG": {
       "name_en": "Antigua and Barbuda",
       "name_zh": "安提瓜和巴布达",
-      "total_rules": 832,
+      "total_rules": 840,
       "rules": {
-        "domain": 832
+        "domain": 840
       }
     },
     "AI": {
       "name_en": "Anguilla",
       "name_zh": "安圭拉",
-      "total_rules": 253,
+      "total_rules": 272,
       "rules": {
-        "domain": 253
+        "domain": 272
       }
     },
     "AL": {
       "name_en": "Albania",
       "name_zh": "阿尔巴尼亚",
-      "total_rules": 4548,
+      "total_rules": 4486,
       "rules": {
-        "domain": 4548
+        "domain": 4486
       }
     },
     "AM": {
       "name_en": "Armenia",
       "name_zh": "亚美尼亚",
-      "total_rules": 4044,
+      "total_rules": 4028,
       "rules": {
-        "domain": 4044
+        "domain": 4028
       }
     },
     "AO": {
       "name_en": "Angola",
       "name_zh": "安哥拉",
-      "total_rules": 4614,
+      "total_rules": 4603,
       "rules": {
-        "domain": 4614
+        "domain": 4603
       }
     },
     "AQ": {
@@ -82,177 +82,177 @@
     "AR": {
       "name_en": "Argentina",
       "name_zh": "阿根廷",
-      "total_rules": 2980,
+      "total_rules": 2923,
       "rules": {
-        "domain": 2980
+        "domain": 2923
       }
     },
     "AS": {
       "name_en": "American Samoa",
       "name_zh": "美属萨摩亚",
-      "total_rules": 408,
+      "total_rules": 413,
       "rules": {
-        "domain": 408
+        "domain": 413
       }
     },
     "AT": {
       "name_en": "Austria",
       "name_zh": "奥地利",
-      "total_rules": 3336,
+      "total_rules": 3358,
       "rules": {
-        "domain": 3336
+        "domain": 3358
       }
     },
     "AU": {
       "name_en": "Australia",
       "name_zh": "澳大利亚",
-      "total_rules": 2896,
+      "total_rules": 2858,
       "rules": {
-        "domain": 2896
+        "domain": 2858
       }
     },
     "AW": {
       "name_en": "Aruba",
       "name_zh": "阿鲁巴",
-      "total_rules": 806,
+      "total_rules": 809,
       "rules": {
-        "domain": 806
+        "domain": 809
       }
     },
     "AX": {
       "name_en": "Åland Islands",
       "name_zh": "奥兰群岛",
-      "total_rules": 393,
+      "total_rules": 380,
       "rules": {
-        "domain": 393
+        "domain": 380
       }
     },
     "AZ": {
       "name_en": "Azerbaijan",
       "name_zh": "阿塞拜疆",
-      "total_rules": 3957,
+      "total_rules": 4417,
       "rules": {
-        "domain": 3957
+        "domain": 4417
       }
     },
     "BA": {
       "name_en": "Bosnia and Herzegovina",
       "name_zh": "波斯尼亚和黑塞哥维那",
-      "total_rules": 3840,
+      "total_rules": 3790,
       "rules": {
-        "domain": 3840
+        "domain": 3790
       }
     },
     "BB": {
       "name_en": "Barbados",
       "name_zh": "巴巴多斯",
-      "total_rules": 1908,
+      "total_rules": 1809,
       "rules": {
-        "domain": 1908
+        "domain": 1809
       }
     },
     "BD": {
       "name_en": "Bangladesh",
       "name_zh": "孟加拉国",
-      "total_rules": 4650,
+      "total_rules": 4635,
       "rules": {
-        "domain": 4650
+        "domain": 4635
       }
     },
     "BE": {
       "name_en": "Belgium",
       "name_zh": "比利时",
-      "total_rules": 3125,
+      "total_rules": 3152,
       "rules": {
-        "domain": 3125
+        "domain": 3152
       }
     },
     "BF": {
       "name_en": "Burkina Faso",
       "name_zh": "布基纳法索",
-      "total_rules": 4869,
+      "total_rules": 4870,
       "rules": {
-        "domain": 4869
+        "domain": 4870
       }
     },
     "BG": {
       "name_en": "Bulgaria",
       "name_zh": "保加利亚",
-      "total_rules": 3114,
+      "total_rules": 3133,
       "rules": {
-        "domain": 3114
+        "domain": 3133
       }
     },
     "BH": {
       "name_en": "Bahrain",
       "name_zh": "巴林",
-      "total_rules": 4830,
+      "total_rules": 4829,
       "rules": {
-        "domain": 4830
+        "domain": 4829
       }
     },
     "BI": {
       "name_en": "Burundi",
       "name_zh": "布隆迪",
-      "total_rules": 783,
+      "total_rules": 790,
       "rules": {
-        "domain": 783
+        "domain": 790
       }
     },
     "BJ": {
       "name_en": "Benin",
       "name_zh": "贝宁",
-      "total_rules": 4815,
+      "total_rules": 4809,
       "rules": {
-        "domain": 4815
+        "domain": 4809
       }
     },
     "BM": {
       "name_en": "Bermuda",
       "name_zh": "百慕大",
-      "total_rules": 731,
+      "total_rules": 732,
       "rules": {
-        "domain": 731
+        "domain": 732
       }
     },
     "BN": {
       "name_en": "Brunei Darussalam",
       "name_zh": "文莱",
-      "total_rules": 4457,
+      "total_rules": 4417,
       "rules": {
-        "domain": 4457
+        "domain": 4417
       }
     },
     "BO": {
       "name_en": "Bolivia",
       "name_zh": "玻利维亚",
-      "total_rules": 4478,
+      "total_rules": 4501,
       "rules": {
-        "domain": 4478
+        "domain": 4501
       }
     },
     "BR": {
       "name_en": "Brazil",
       "name_zh": "巴西",
-      "total_rules": 3141,
+      "total_rules": 3052,
       "rules": {
-        "domain": 3141
+        "domain": 3052
       }
     },
     "BS": {
       "name_en": "Bahamas",
       "name_zh": "巴哈马",
-      "total_rules": 2323,
+      "total_rules": 2325,
       "rules": {
-        "domain": 2323
+        "domain": 2325
       }
     },
     "BT": {
       "name_en": "Bhutan",
       "name_zh": "不丹",
-      "total_rules": 1323,
+      "total_rules": 1104,
       "rules": {
-        "domain": 1323
+        "domain": 1104
       }
     },
     "BV": {
@@ -266,33 +266,33 @@
     "BW": {
       "name_en": "Botswana",
       "name_zh": "博茨瓦纳",
-      "total_rules": 4740,
+      "total_rules": 4730,
       "rules": {
-        "domain": 4740
+        "domain": 4730
       }
     },
     "BY": {
       "name_en": "Belarus",
       "name_zh": "白俄罗斯",
-      "total_rules": 2776,
+      "total_rules": 2748,
       "rules": {
-        "domain": 2776
+        "domain": 2748
       }
     },
     "BZ": {
       "name_en": "Belize",
       "name_zh": "伯利兹",
-      "total_rules": 1001,
+      "total_rules": 856,
       "rules": {
-        "domain": 1001
+        "domain": 856
       }
     },
     "CA": {
       "name_en": "Canada",
       "name_zh": "加拿大",
-      "total_rules": 3851,
+      "total_rules": 3823,
       "rules": {
-        "domain": 3851
+        "domain": 3823
       }
     },
     "CC": {
@@ -306,73 +306,73 @@
     "CD": {
       "name_en": "Democratic Republic of the Congo",
       "name_zh": "刚果（金）",
-      "total_rules": 4841,
+      "total_rules": 4860,
       "rules": {
-        "domain": 4841
+        "domain": 4860
       }
     },
     "CF": {
       "name_en": "Central African Republic",
       "name_zh": "中非共和国",
-      "total_rules": 821,
+      "total_rules": 840,
       "rules": {
-        "domain": 821
+        "domain": 840
       }
     },
     "CG": {
       "name_en": "Congo",
       "name_zh": "刚果（布）",
-      "total_rules": 4080,
+      "total_rules": 3903,
       "rules": {
-        "domain": 4080
+        "domain": 3903
       }
     },
     "CH": {
       "name_en": "Switzerland",
       "name_zh": "瑞士",
-      "total_rules": 3144,
+      "total_rules": 3105,
       "rules": {
-        "domain": 3144
+        "domain": 3105
       }
     },
     "CI": {
       "name_en": "Côte d'Ivoire",
       "name_zh": "科特迪瓦",
-      "total_rules": 4715,
+      "total_rules": 4712,
       "rules": {
-        "domain": 4715
+        "domain": 4712
       }
     },
     "CK": {
       "name_en": "Cook Islands",
       "name_zh": "库克群岛",
-      "total_rules": 424,
+      "total_rules": 403,
       "rules": {
-        "domain": 424
+        "domain": 403
       }
     },
     "CL": {
       "name_en": "Chile",
       "name_zh": "智利",
-      "total_rules": 2606,
+      "total_rules": 2548,
       "rules": {
-        "domain": 2606
+        "domain": 2548
       }
     },
     "CM": {
       "name_en": "Cameroon",
       "name_zh": "喀麦隆",
-      "total_rules": 4822,
+      "total_rules": 4818,
       "rules": {
-        "domain": 4822
+        "domain": 4818
       }
     },
     "CN": {
       "name_en": "China",
       "name_zh": "中国",
-      "total_rules": 10532,
+      "total_rules": 10622,
       "rules": {
-        "domain": 10514,
+        "domain": 10604,
         "full": 15,
         "regexp": 3
       }
@@ -380,41 +380,41 @@
     "CO": {
       "name_en": "Colombia",
       "name_zh": "哥伦比亚",
-      "total_rules": 3570,
+      "total_rules": 3430,
       "rules": {
-        "domain": 3570
+        "domain": 3430
       }
     },
     "CR": {
       "name_en": "Costa Rica",
       "name_zh": "哥斯达黎加",
-      "total_rules": 4518,
+      "total_rules": 4548,
       "rules": {
-        "domain": 4518
+        "domain": 4548
       }
     },
     "CU": {
       "name_en": "Cuba",
       "name_zh": "古巴",
-      "total_rules": 4895,
+      "total_rules": 4889,
       "rules": {
-        "domain": 4895
+        "domain": 4889
       }
     },
     "CV": {
       "name_en": "Cape Verde",
       "name_zh": "佛得角",
-      "total_rules": 742,
+      "total_rules": 798,
       "rules": {
-        "domain": 742
+        "domain": 798
       }
     },
     "CW": {
       "name_en": "Curaçao",
       "name_zh": "库拉索",
-      "total_rules": 812,
+      "total_rules": 825,
       "rules": {
-        "domain": 812
+        "domain": 825
       }
     },
     "CX": {
@@ -428,113 +428,113 @@
     "CY": {
       "name_en": "Cyprus",
       "name_zh": "塞浦路斯",
-      "total_rules": 4506,
+      "total_rules": 4488,
       "rules": {
-        "domain": 4506
+        "domain": 4488
       }
     },
     "CZ": {
       "name_en": "Czechia",
       "name_zh": "捷克",
-      "total_rules": 1595,
+      "total_rules": 1613,
       "rules": {
-        "domain": 1595
+        "domain": 1613
       }
     },
     "DE": {
       "name_en": "Germany",
       "name_zh": "德国",
-      "total_rules": 2730,
+      "total_rules": 2724,
       "rules": {
-        "domain": 2730
+        "domain": 2724
       }
     },
     "DJ": {
       "name_en": "Djibouti",
       "name_zh": "吉布提",
-      "total_rules": 802,
+      "total_rules": 810,
       "rules": {
-        "domain": 802
+        "domain": 810
       }
     },
     "DK": {
       "name_en": "Denmark",
       "name_zh": "丹麦",
-      "total_rules": 2299,
+      "total_rules": 2268,
       "rules": {
-        "domain": 2299
+        "domain": 2268
       }
     },
     "DM": {
       "name_en": "Dominica",
       "name_zh": "多米尼克",
-      "total_rules": 823,
+      "total_rules": 817,
       "rules": {
-        "domain": 823
+        "domain": 817
       }
     },
     "DO": {
       "name_en": "Dominican Republic",
       "name_zh": "多米尼加",
-      "total_rules": 4476,
+      "total_rules": 4487,
       "rules": {
-        "domain": 4476
+        "domain": 4487
       }
     },
     "DZ": {
       "name_en": "Algeria",
       "name_zh": "阿尔及利亚",
-      "total_rules": 4703,
+      "total_rules": 4708,
       "rules": {
-        "domain": 4703
+        "domain": 4708
       }
     },
     "EC": {
       "name_en": "Ecuador",
       "name_zh": "厄瓜多尔",
-      "total_rules": 3983,
+      "total_rules": 3968,
       "rules": {
-        "domain": 3983
+        "domain": 3968
       }
     },
     "EE": {
       "name_en": "Estonia",
       "name_zh": "爱沙尼亚",
-      "total_rules": 2721,
+      "total_rules": 2818,
       "rules": {
-        "domain": 2721
+        "domain": 2818
       }
     },
     "EG": {
       "name_en": "Egypt",
       "name_zh": "埃及",
-      "total_rules": 4749,
+      "total_rules": 4736,
       "rules": {
-        "domain": 4749
+        "domain": 4736
       }
     },
     "ER": {
       "name_en": "Eritrea",
       "name_zh": "厄立特里亚",
-      "total_rules": 60,
+      "total_rules": 65,
       "rules": {
-        "domain": 60
+        "domain": 65
       }
     },
     "ES": {
       "name_en": "Spain",
       "name_zh": "西班牙",
-      "total_rules": 3693,
+      "total_rules": 3635,
       "rules": {
-        "domain": 3693
+        "domain": 3635
       }
     },
     "ET": {
       "name_en": "Ethiopia",
       "name_zh": "埃塞俄比亚",
-      "total_rules": 4701,
+      "total_rules": 4698,
       "rules": {
-        "domain": 4701
+        "domain": 4698
       }
     },
     "EU": {
@@ -548,161 +548,161 @@
     "FI": {
       "name_en": "Finland",
       "name_zh": "芬兰",
-      "total_rules": 2572,
+      "total_rules": 2560,
       "rules": {
-        "domain": 2572
+        "domain": 2560
       }
     },
     "FJ": {
       "name_en": "Fiji",
       "name_zh": "斐济",
-      "total_rules": 2127,
+      "total_rules": 1979,
       "rules": {
-        "domain": 2127
+        "domain": 1979
       }
     },
     "FK": {
       "name_en": "Falkland Islands",
       "name_zh": "福克兰群岛",
-      "total_rules": 81,
+      "total_rules": 93,
       "rules": {
-        "domain": 81
+        "domain": 93
       }
     },
     "FM": {
       "name_en": "Micronesia",
       "name_zh": "密克罗尼西亚",
-      "total_rules": 441,
+      "total_rules": 470,
       "rules": {
-        "domain": 441
+        "domain": 470
       }
     },
     "FO": {
       "name_en": "Faroe Islands",
       "name_zh": "法罗群岛",
-      "total_rules": 490,
+      "total_rules": 492,
       "rules": {
-        "domain": 490
+        "domain": 492
       }
     },
     "FR": {
       "name_en": "France",
       "name_zh": "法国",
-      "total_rules": 3286,
+      "total_rules": 3307,
       "rules": {
-        "domain": 3286
+        "domain": 3307
       }
     },
     "GA": {
       "name_en": "Gabon",
       "name_zh": "加蓬",
-      "total_rules": 4952,
+      "total_rules": 4926,
       "rules": {
-        "domain": 4952
+        "domain": 4926
       }
     },
     "GB": {
       "name_en": "United Kingdom",
       "name_zh": "英国",
-      "total_rules": 3336,
+      "total_rules": 3307,
       "rules": {
-        "domain": 3336
+        "domain": 3307
       }
     },
     "GD": {
       "name_en": "Grenada",
       "name_zh": "格林纳达",
-      "total_rules": 843,
-      "rules": {
-        "domain": 843
-      }
-    },
-    "GE": {
-      "name_en": "Georgia",
-      "name_zh": "格鲁吉亚",
-      "total_rules": 3766,
-      "rules": {
-        "domain": 3766
-      }
-    },
-    "GF": {
-      "name_en": "French Guiana",
-      "name_zh": "法属圭亚那",
-      "total_rules": 798,
-      "rules": {
-        "domain": 798
-      }
-    },
-    "GG": {
-      "name_en": "Guernsey",
-      "name_zh": "根西岛",
-      "total_rules": 752,
-      "rules": {
-        "domain": 752
-      }
-    },
-    "GH": {
-      "name_en": "Ghana",
-      "name_zh": "加纳",
-      "total_rules": 4729,
-      "rules": {
-        "domain": 4729
-      }
-    },
-    "GI": {
-      "name_en": "Gibraltar",
-      "name_zh": "直布罗陀",
-      "total_rules": 770,
-      "rules": {
-        "domain": 770
-      }
-    },
-    "GL": {
-      "name_en": "Greenland",
-      "name_zh": "格陵兰",
-      "total_rules": 726,
-      "rules": {
-        "domain": 726
-      }
-    },
-    "GM": {
-      "name_en": "Gambia",
-      "name_zh": "冈比亚",
-      "total_rules": 780,
-      "rules": {
-        "domain": 780
-      }
-    },
-    "GN": {
-      "name_en": "Guinea",
-      "name_zh": "几内亚",
-      "total_rules": 4937,
-      "rules": {
-        "domain": 4937
-      }
-    },
-    "GP": {
-      "name_en": "Guadeloupe",
-      "name_zh": "瓜德罗普",
-      "total_rules": 4962,
-      "rules": {
-        "domain": 4962
-      }
-    },
-    "GQ": {
-      "name_en": "Equatorial Guinea",
-      "name_zh": "赤道几内亚",
       "total_rules": 829,
       "rules": {
         "domain": 829
       }
     },
+    "GE": {
+      "name_en": "Georgia",
+      "name_zh": "格鲁吉亚",
+      "total_rules": 3708,
+      "rules": {
+        "domain": 3708
+      }
+    },
+    "GF": {
+      "name_en": "French Guiana",
+      "name_zh": "法属圭亚那",
+      "total_rules": 793,
+      "rules": {
+        "domain": 793
+      }
+    },
+    "GG": {
+      "name_en": "Guernsey",
+      "name_zh": "根西岛",
+      "total_rules": 754,
+      "rules": {
+        "domain": 754
+      }
+    },
+    "GH": {
+      "name_en": "Ghana",
+      "name_zh": "加纳",
+      "total_rules": 4751,
+      "rules": {
+        "domain": 4751
+      }
+    },
+    "GI": {
+      "name_en": "Gibraltar",
+      "name_zh": "直布罗陀",
+      "total_rules": 764,
+      "rules": {
+        "domain": 764
+      }
+    },
+    "GL": {
+      "name_en": "Greenland",
+      "name_zh": "格陵兰",
+      "total_rules": 738,
+      "rules": {
+        "domain": 738
+      }
+    },
+    "GM": {
+      "name_en": "Gambia",
+      "name_zh": "冈比亚",
+      "total_rules": 802,
+      "rules": {
+        "domain": 802
+      }
+    },
+    "GN": {
+      "name_en": "Guinea",
+      "name_zh": "几内亚",
+      "total_rules": 4944,
+      "rules": {
+        "domain": 4944
+      }
+    },
+    "GP": {
+      "name_en": "Guadeloupe",
+      "name_zh": "瓜德罗普",
+      "total_rules": 4955,
+      "rules": {
+        "domain": 4955
+      }
+    },
+    "GQ": {
+      "name_en": "Equatorial Guinea",
+      "name_zh": "赤道几内亚",
+      "total_rules": 835,
+      "rules": {
+        "domain": 835
+      }
+    },
     "GR": {
       "name_en": "Greece",
       "name_zh": "希腊",
-      "total_rules": 2136,
+      "total_rules": 2104,
       "rules": {
-        "domain": 2136
+        "domain": 2104
       }
     },
     "GS": {
@@ -716,41 +716,41 @@
     "GT": {
       "name_en": "Guatemala",
       "name_zh": "危地马拉",
-      "total_rules": 4390,
+      "total_rules": 4401,
       "rules": {
-        "domain": 4390
+        "domain": 4401
       }
     },
     "GU": {
       "name_en": "Guam",
       "name_zh": "关岛",
-      "total_rules": 829,
+      "total_rules": 836,
       "rules": {
-        "domain": 829
+        "domain": 836
       }
     },
     "GW": {
       "name_en": "Guinea-Bissau",
       "name_zh": "几内亚比绍",
-      "total_rules": 770,
+      "total_rules": 797,
       "rules": {
-        "domain": 770
+        "domain": 797
       }
     },
     "GY": {
       "name_en": "Guyana",
       "name_zh": "圭亚那",
-      "total_rules": 4248,
+      "total_rules": 3978,
       "rules": {
-        "domain": 4248
+        "domain": 3978
       }
     },
     "HK": {
       "name_en": "Hong Kong",
       "name_zh": "中国香港",
-      "total_rules": 4155,
+      "total_rules": 4164,
       "rules": {
-        "domain": 4155
+        "domain": 4164
       }
     },
     "HM": {
@@ -764,194 +764,194 @@
     "HN": {
       "name_en": "Honduras",
       "name_zh": "洪都拉斯",
-      "total_rules": 4724,
+      "total_rules": 4712,
       "rules": {
-        "domain": 4724
+        "domain": 4712
       }
     },
     "HR": {
       "name_en": "Croatia",
       "name_zh": "克罗地亚",
-      "total_rules": 2997,
+      "total_rules": 2969,
       "rules": {
-        "domain": 2997
+        "domain": 2969
       }
     },
     "HT": {
       "name_en": "Haiti",
       "name_zh": "海地",
-      "total_rules": 4918,
+      "total_rules": 4922,
       "rules": {
-        "domain": 4918
+        "domain": 4922
       }
     },
     "HU": {
       "name_en": "Hungary",
       "name_zh": "匈牙利",
-      "total_rules": 1862,
+      "total_rules": 1836,
       "rules": {
-        "domain": 1862
+        "domain": 1836
       }
     },
     "ID": {
       "name_en": "Indonesia",
       "name_zh": "印度尼西亚",
-      "total_rules": 4501,
+      "total_rules": 4493,
       "rules": {
-        "domain": 4501
+        "domain": 4493
       }
     },
     "IE": {
       "name_en": "Ireland",
       "name_zh": "爱尔兰",
-      "total_rules": 3509,
+      "total_rules": 3489,
       "rules": {
-        "domain": 3509
+        "domain": 3489
       }
     },
     "IL": {
       "name_en": "Israel",
       "name_zh": "以色列",
-      "total_rules": 2706,
+      "total_rules": 2702,
       "rules": {
-        "domain": 2706
+        "domain": 2702
       }
     },
     "IM": {
       "name_en": "Isle of Man",
       "name_zh": "马恩岛",
-      "total_rules": 802,
+      "total_rules": 798,
       "rules": {
-        "domain": 802
+        "domain": 798
       }
     },
     "IN": {
       "name_en": "India",
       "name_zh": "印度",
-      "total_rules": 3842,
+      "total_rules": 3825,
       "rules": {
-        "domain": 3842
+        "domain": 3825
       }
     },
     "IO": {
       "name_en": "British Indian Ocean Territory",
       "name_zh": "英属印度洋领地",
-      "total_rules": 43,
+      "total_rules": 40,
       "rules": {
-        "domain": 43
+        "domain": 40
       }
     },
     "IQ": {
       "name_en": "Iraq",
       "name_zh": "伊拉克",
-      "total_rules": 4833,
+      "total_rules": 4846,
       "rules": {
-        "domain": 4833
+        "domain": 4846
       }
     },
     "IR": {
       "name_en": "Iran",
       "name_zh": "伊朗",
-      "total_rules": 3172,
+      "total_rules": 3186,
       "rules": {
-        "domain": 3172
+        "domain": 3186
       }
     },
     "IS": {
       "name_en": "Iceland",
       "name_zh": "冰岛",
-      "total_rules": 2923,
+      "total_rules": 2977,
       "rules": {
-        "domain": 2923
+        "domain": 2977
       }
     },
     "IT": {
       "name_en": "Italy",
       "name_zh": "意大利",
-      "total_rules": 2605,
+      "total_rules": 2628,
       "rules": {
-        "domain": 2605
+        "domain": 2628
       }
     },
     "JE": {
       "name_en": "Jersey",
       "name_zh": "泽西岛",
-      "total_rules": 788,
+      "total_rules": 786,
       "rules": {
-        "domain": 788
+        "domain": 786
       }
     },
     "JM": {
       "name_en": "Jamaica",
       "name_zh": "牙买加",
-      "total_rules": 4866,
+      "total_rules": 4872,
       "rules": {
-        "domain": 4866
+        "domain": 4872
       }
     },
     "JO": {
       "name_en": "Jordan",
       "name_zh": "约旦",
-      "total_rules": 4735,
+      "total_rules": 4741,
       "rules": {
-        "domain": 4735
+        "domain": 4741
       }
     },
     "JP": {
       "name_en": "Japan",
       "name_zh": "日本",
-      "total_rules": 2452,
+      "total_rules": 2489,
       "rules": {
-        "domain": 2447,
+        "domain": 2484,
         "full": 5
       }
     },
     "KE": {
       "name_en": "Kenya",
       "name_zh": "肯尼亚",
-      "total_rules": 4138,
+      "total_rules": 4151,
       "rules": {
-        "domain": 4138
+        "domain": 4151
       }
     },
     "KG": {
       "name_en": "Kyrgyzstan",
       "name_zh": "吉尔吉斯斯坦",
-      "total_rules": 4387,
+      "total_rules": 4416,
       "rules": {
-        "domain": 4387
+        "domain": 4416
       }
     },
     "KH": {
       "name_en": "Cambodia",
       "name_zh": "柬埔寨",
-      "total_rules": 4860,
+      "total_rules": 4852,
       "rules": {
-        "domain": 4860
+        "domain": 4852
       }
     },
     "KI": {
       "name_en": "Kiribati",
       "name_zh": "基里巴斯",
-      "total_rules": 672,
+      "total_rules": 704,
       "rules": {
-        "domain": 672
+        "domain": 704
       }
     },
     "KM": {
       "name_en": "Comoros",
       "name_zh": "科摩罗",
-      "total_rules": 818,
+      "total_rules": 842,
       "rules": {
-        "domain": 818
+        "domain": 842
       }
     },
     "KN": {
       "name_en": "Saint Kitts and Nevis",
       "name_zh": "圣基茨和尼维斯",
-      "total_rules": 820,
+      "total_rules": 822,
       "rules": {
-        "domain": 820
+        "domain": 822
       }
     },
     "KP": {
@@ -965,377 +965,377 @@
     "KR": {
       "name_en": "South Korea",
       "name_zh": "韩国",
-      "total_rules": 3236,
+      "total_rules": 3167,
       "rules": {
-        "domain": 3236
+        "domain": 3167
       }
     },
     "KW": {
       "name_en": "Kuwait",
       "name_zh": "科威特",
-      "total_rules": 4822,
+      "total_rules": 4809,
       "rules": {
-        "domain": 4822
+        "domain": 4809
       }
     },
     "KY": {
       "name_en": "Cayman Islands",
       "name_zh": "开曼群岛",
-      "total_rules": 751,
+      "total_rules": 752,
       "rules": {
-        "domain": 751
+        "domain": 752
       }
     },
     "KZ": {
       "name_en": "Kazakhstan",
       "name_zh": "哈萨克斯坦",
-      "total_rules": 3661,
+      "total_rules": 3645,
       "rules": {
-        "domain": 3661
+        "domain": 3645
       }
     },
     "LA": {
       "name_en": "Laos",
       "name_zh": "老挝",
-      "total_rules": 4901,
+      "total_rules": 4909,
       "rules": {
-        "domain": 4901
+        "domain": 4909
       }
     },
     "LB": {
       "name_en": "Lebanon",
       "name_zh": "黎巴嫩",
-      "total_rules": 4853,
+      "total_rules": 4845,
       "rules": {
-        "domain": 4853
+        "domain": 4845
       }
     },
     "LC": {
       "name_en": "Saint Lucia",
       "name_zh": "圣卢西亚",
-      "total_rules": 842,
+      "total_rules": 840,
       "rules": {
-        "domain": 842
+        "domain": 840
       }
     },
     "LI": {
       "name_en": "Liechtenstein",
       "name_zh": "列支敦士登",
-      "total_rules": 767,
+      "total_rules": 769,
       "rules": {
-        "domain": 767
+        "domain": 769
       }
     },
     "LK": {
       "name_en": "Sri Lanka",
       "name_zh": "斯里兰卡",
-      "total_rules": 3852,
+      "total_rules": 3853,
       "rules": {
-        "domain": 3852
+        "domain": 3853
       }
     },
     "LR": {
       "name_en": "Liberia",
       "name_zh": "利比里亚",
-      "total_rules": 1037,
+      "total_rules": 845,
       "rules": {
-        "domain": 1037
+        "domain": 845
       }
     },
     "LS": {
       "name_en": "Lesotho",
       "name_zh": "莱索托",
-      "total_rules": 788,
+      "total_rules": 796,
       "rules": {
-        "domain": 788
+        "domain": 796
       }
     },
     "LT": {
       "name_en": "Lithuania",
       "name_zh": "立陶宛",
-      "total_rules": 2389,
+      "total_rules": 2361,
       "rules": {
-        "domain": 2389
+        "domain": 2361
       }
     },
     "LU": {
       "name_en": "Luxembourg",
       "name_zh": "卢森堡",
-      "total_rules": 4073,
+      "total_rules": 4083,
       "rules": {
-        "domain": 4073
+        "domain": 4083
       }
     },
     "LV": {
       "name_en": "Latvia",
       "name_zh": "拉脱维亚",
-      "total_rules": 2929,
+      "total_rules": 2895,
       "rules": {
-        "domain": 2929
+        "domain": 2895
       }
     },
     "LY": {
       "name_en": "Libya",
       "name_zh": "利比亚",
-      "total_rules": 4730,
+      "total_rules": 4733,
       "rules": {
-        "domain": 4730
+        "domain": 4733
       }
     },
     "MA": {
       "name_en": "Morocco",
       "name_zh": "摩洛哥",
-      "total_rules": 4194,
+      "total_rules": 4155,
       "rules": {
-        "domain": 4194
+        "domain": 4155
       }
     },
     "MC": {
       "name_en": "Monaco",
       "name_zh": "摩纳哥",
-      "total_rules": 766,
+      "total_rules": 784,
       "rules": {
-        "domain": 766
+        "domain": 784
       }
     },
     "MD": {
       "name_en": "Moldova",
       "name_zh": "摩尔多瓦",
-      "total_rules": 3641,
+      "total_rules": 3604,
       "rules": {
-        "domain": 3641
+        "domain": 3604
       }
     },
     "ME": {
       "name_en": "Montenegro",
       "name_zh": "黑山",
-      "total_rules": 4149,
+      "total_rules": 4161,
       "rules": {
-        "domain": 4149
+        "domain": 4161
       }
     },
     "MG": {
       "name_en": "Madagascar",
       "name_zh": "马达加斯加",
-      "total_rules": 4756,
+      "total_rules": 4755,
       "rules": {
-        "domain": 4756
+        "domain": 4755
       }
     },
     "MH": {
       "name_en": "Marshall Islands",
       "name_zh": "马绍尔群岛",
-      "total_rules": 230,
+      "total_rules": 243,
       "rules": {
-        "domain": 230
+        "domain": 243
       }
     },
     "MK": {
       "name_en": "North Macedonia",
       "name_zh": "北马其顿",
-      "total_rules": 3596,
+      "total_rules": 3546,
       "rules": {
-        "domain": 3596
+        "domain": 3546
       }
     },
     "ML": {
       "name_en": "Mali",
       "name_zh": "马里",
-      "total_rules": 4923,
+      "total_rules": 4931,
       "rules": {
-        "domain": 4923
+        "domain": 4931
       }
     },
     "MM": {
       "name_en": "Myanmar",
       "name_zh": "缅甸",
-      "total_rules": 4873,
+      "total_rules": 4858,
       "rules": {
-        "domain": 4873
+        "domain": 4858
       }
     },
     "MN": {
       "name_en": "Mongolia",
       "name_zh": "蒙古",
-      "total_rules": 3813,
+      "total_rules": 3788,
       "rules": {
-        "domain": 3813
+        "domain": 3788
       }
     },
     "MO": {
       "name_en": "Macao",
       "name_zh": "中国澳门",
-      "total_rules": 3362,
+      "total_rules": 3139,
       "rules": {
-        "domain": 3362
+        "domain": 3139
       }
     },
     "MP": {
       "name_en": "Northern Mariana Islands",
       "name_zh": "北马里亚纳群岛",
-      "total_rules": 323,
+      "total_rules": 319,
       "rules": {
-        "domain": 323
+        "domain": 319
       }
     },
     "MQ": {
       "name_en": "Martinique",
       "name_zh": "马提尼克",
-      "total_rules": 4963,
+      "total_rules": 4965,
       "rules": {
-        "domain": 4963
+        "domain": 4965
       }
     },
     "MR": {
       "name_en": "Mauritania",
       "name_zh": "毛里塔尼亚",
-      "total_rules": 3033,
+      "total_rules": 3184,
       "rules": {
-        "domain": 3033
+        "domain": 3184
       }
     },
     "MS": {
       "name_en": "Montserrat",
       "name_zh": "蒙特塞拉特",
-      "total_rules": 92,
+      "total_rules": 86,
       "rules": {
-        "domain": 92
+        "domain": 86
       }
     },
     "MT": {
       "name_en": "Malta",
       "name_zh": "马耳他",
-      "total_rules": 4461,
+      "total_rules": 4430,
       "rules": {
-        "domain": 4461
+        "domain": 4430
       }
     },
     "MU": {
       "name_en": "Mauritius",
       "name_zh": "毛里求斯",
-      "total_rules": 4524,
+      "total_rules": 4511,
       "rules": {
-        "domain": 4524
+        "domain": 4511
       }
     },
     "MV": {
       "name_en": "Maldives",
       "name_zh": "马尔代夫",
-      "total_rules": 4673,
+      "total_rules": 4685,
       "rules": {
-        "domain": 4673
+        "domain": 4685
       }
     },
     "MW": {
       "name_en": "Malawi",
       "name_zh": "马拉维",
-      "total_rules": 4817,
+      "total_rules": 4814,
       "rules": {
-        "domain": 4817
+        "domain": 4814
       }
     },
     "MX": {
       "name_en": "Mexico",
       "name_zh": "墨西哥",
-      "total_rules": 3600,
+      "total_rules": 3545,
       "rules": {
-        "domain": 3600
+        "domain": 3545
       }
     },
     "MY": {
       "name_en": "Malaysia",
       "name_zh": "马来西亚",
-      "total_rules": 4174,
+      "total_rules": 4225,
       "rules": {
-        "domain": 4174
+        "domain": 4225
       }
     },
     "MZ": {
       "name_en": "Mozambique",
       "name_zh": "莫桑比克",
-      "total_rules": 4626,
+      "total_rules": 4601,
       "rules": {
-        "domain": 4626
+        "domain": 4601
       }
     },
     "NA": {
       "name_en": "Namibia",
       "name_zh": "纳米比亚",
-      "total_rules": 4696,
+      "total_rules": 4673,
       "rules": {
-        "domain": 4696
+        "domain": 4673
       }
     },
     "NC": {
       "name_en": "New Caledonia",
       "name_zh": "新喀里多尼亚",
-      "total_rules": 644,
+      "total_rules": 622,
       "rules": {
-        "domain": 644
+        "domain": 622
       }
     },
     "NE": {
       "name_en": "Niger",
       "name_zh": "尼日尔",
-      "total_rules": 2730,
+      "total_rules": 2678,
       "rules": {
-        "domain": 2730
+        "domain": 2678
       }
     },
     "NF": {
       "name_en": "Norfolk Island",
       "name_zh": "诺福克岛",
-      "total_rules": 23,
+      "total_rules": 26,
       "rules": {
-        "domain": 23
+        "domain": 26
       }
     },
     "NG": {
       "name_en": "Nigeria",
       "name_zh": "尼日利亚",
-      "total_rules": 4201,
+      "total_rules": 4193,
       "rules": {
-        "domain": 4201
+        "domain": 4193
       }
     },
     "NI": {
       "name_en": "Nicaragua",
       "name_zh": "尼加拉瓜",
-      "total_rules": 4792,
+      "total_rules": 4789,
       "rules": {
-        "domain": 4792
+        "domain": 4789
       }
     },
     "NL": {
       "name_en": "Netherlands",
       "name_zh": "荷兰",
-      "total_rules": 2564,
+      "total_rules": 2552,
       "rules": {
-        "domain": 2564
+        "domain": 2552
       }
     },
     "NO": {
       "name_en": "Norway",
       "name_zh": "挪威",
-      "total_rules": 2620,
+      "total_rules": 2581,
       "rules": {
-        "domain": 2620
+        "domain": 2581
       }
     },
     "NP": {
       "name_en": "Nepal",
       "name_zh": "尼泊尔",
-      "total_rules": 4623,
+      "total_rules": 4614,
       "rules": {
-        "domain": 4623
+        "domain": 4614
       }
     },
     "NR": {
       "name_en": "Nauru",
       "name_zh": "瑙鲁",
-      "total_rules": 168,
+      "total_rules": 171,
       "rules": {
-        "domain": 168
+        "domain": 171
       }
     },
     "NU": {
@@ -1349,41 +1349,41 @@
     "NZ": {
       "name_en": "New Zealand",
       "name_zh": "新西兰",
-      "total_rules": 2884,
+      "total_rules": 2835,
       "rules": {
-        "domain": 2884
+        "domain": 2835
       }
     },
     "OM": {
       "name_en": "Oman",
       "name_zh": "阿曼",
-      "total_rules": 4771,
+      "total_rules": 4779,
       "rules": {
-        "domain": 4771
+        "domain": 4779
       }
     },
     "PA": {
       "name_en": "Panama",
       "name_zh": "巴拿马",
-      "total_rules": 4686,
+      "total_rules": 4681,
       "rules": {
-        "domain": 4686
+        "domain": 4681
       }
     },
     "PE": {
       "name_en": "Peru",
       "name_zh": "秘鲁",
-      "total_rules": 3596,
+      "total_rules": 3547,
       "rules": {
-        "domain": 3596
+        "domain": 3547
       }
     },
     "PF": {
       "name_en": "French Polynesia",
       "name_zh": "法属波利尼西亚",
-      "total_rules": 827,
+      "total_rules": 757,
       "rules": {
-        "domain": 827
+        "domain": 757
       }
     },
     "PG": {
@@ -1397,33 +1397,33 @@
     "PH": {
       "name_en": "Philippines",
       "name_zh": "菲律宾",
-      "total_rules": 4475,
+      "total_rules": 4455,
       "rules": {
-        "domain": 4475
+        "domain": 4455
       }
     },
     "PK": {
       "name_en": "Pakistan",
       "name_zh": "巴基斯坦",
-      "total_rules": 4069,
+      "total_rules": 4081,
       "rules": {
-        "domain": 4069
+        "domain": 4081
       }
     },
     "PL": {
       "name_en": "Poland",
       "name_zh": "波兰",
-      "total_rules": 1999,
+      "total_rules": 2005,
       "rules": {
-        "domain": 1999
+        "domain": 2005
       }
     },
     "PM": {
       "name_en": "Saint Pierre and Miquelon",
       "name_zh": "圣皮埃尔和密克隆",
-      "total_rules": 141,
+      "total_rules": 138,
       "rules": {
-        "domain": 141
+        "domain": 138
       }
     },
     "PN": {
@@ -1437,25 +1437,25 @@
     "PR": {
       "name_en": "Puerto Rico",
       "name_zh": "波多黎各",
-      "total_rules": 4958,
+      "total_rules": 4960,
       "rules": {
-        "domain": 4958
+        "domain": 4960
       }
     },
     "PS": {
       "name_en": "Palestine",
       "name_zh": "巴勒斯坦",
-      "total_rules": 4666,
+      "total_rules": 4657,
       "rules": {
-        "domain": 4666
+        "domain": 4657
       }
     },
     "PT": {
       "name_en": "Portugal",
       "name_zh": "葡萄牙",
-      "total_rules": 3306,
+      "total_rules": 3242,
       "rules": {
-        "domain": 3306
+        "domain": 3242
       }
     },
     "PW": {
@@ -1469,226 +1469,226 @@
     "PY": {
       "name_en": "Paraguay",
       "name_zh": "巴拉圭",
-      "total_rules": 3973,
+      "total_rules": 3961,
       "rules": {
-        "domain": 3973
+        "domain": 3961
       }
     },
     "QA": {
       "name_en": "Qatar",
       "name_zh": "卡塔尔",
-      "total_rules": 4760,
+      "total_rules": 4729,
       "rules": {
-        "domain": 4760
+        "domain": 4729
       }
     },
     "RE": {
       "name_en": "Réunion",
       "name_zh": "留尼汪",
-      "total_rules": 4463,
+      "total_rules": 4458,
       "rules": {
-        "domain": 4463
+        "domain": 4458
       }
     },
     "RO": {
       "name_en": "Romania",
       "name_zh": "罗马尼亚",
-      "total_rules": 2133,
+      "total_rules": 2120,
       "rules": {
-        "domain": 2133
+        "domain": 2120
       }
     },
     "RS": {
       "name_en": "Serbia",
       "name_zh": "塞尔维亚",
-      "total_rules": 3067,
+      "total_rules": 3061,
       "rules": {
-        "domain": 3067
+        "domain": 3061
       }
     },
     "RU": {
       "name_en": "Russia",
       "name_zh": "俄罗斯",
-      "total_rules": 2385,
+      "total_rules": 2381,
       "rules": {
-        "domain": 2385
+        "domain": 2381
       }
     },
     "RW": {
       "name_en": "Rwanda",
       "name_zh": "卢旺达",
-      "total_rules": 4644,
+      "total_rules": 4639,
       "rules": {
-        "domain": 4644
+        "domain": 4639
       }
     },
     "SA": {
       "name_en": "Saudi Arabia",
       "name_zh": "沙特阿拉伯",
-      "total_rules": 4483,
+      "total_rules": 4459,
       "rules": {
-        "domain": 4483
+        "domain": 4459
       }
     },
     "SB": {
       "name_en": "Solomon Islands",
       "name_zh": "所罗门群岛",
-      "total_rules": 811,
+      "total_rules": 827,
       "rules": {
-        "domain": 811
+        "domain": 827
       }
     },
     "SC": {
       "name_en": "Seychelles",
       "name_zh": "塞舌尔",
-      "total_rules": 815,
+      "total_rules": 844,
       "rules": {
-        "domain": 815
+        "domain": 844
       }
     },
     "SD": {
       "name_en": "Sudan",
       "name_zh": "苏丹",
-      "total_rules": 4905,
+      "total_rules": 4906,
       "rules": {
-        "domain": 4905
+        "domain": 4906
       }
     },
     "SE": {
       "name_en": "Sweden",
       "name_zh": "瑞典",
-      "total_rules": 2639,
+      "total_rules": 2647,
       "rules": {
-        "domain": 2632,
+        "domain": 2640,
         "full": 7
       }
     },
     "SG": {
       "name_en": "Singapore",
       "name_zh": "新加坡",
-      "total_rules": 4317,
+      "total_rules": 4285,
       "rules": {
-        "domain": 4317
+        "domain": 4285
       }
     },
     "SH": {
       "name_en": "Saint Helena, Ascension and Tristan da Cunha",
       "name_zh": "圣赫勒拿",
-      "total_rules": 74,
+      "total_rules": 77,
       "rules": {
-        "domain": 74
+        "domain": 77
       }
     },
     "SI": {
       "name_en": "Slovenia",
       "name_zh": "斯洛文尼亚",
-      "total_rules": 2737,
+      "total_rules": 2756,
       "rules": {
-        "domain": 2737
+        "domain": 2756
       }
     },
     "SK": {
       "name_en": "Slovakia",
       "name_zh": "斯洛伐克",
-      "total_rules": 2089,
+      "total_rules": 2109,
       "rules": {
-        "domain": 2089
+        "domain": 2109
       }
     },
     "SL": {
       "name_en": "Sierra Leone",
       "name_zh": "塞拉利昂",
-      "total_rules": 1092,
+      "total_rules": 959,
       "rules": {
-        "domain": 1092
+        "domain": 959
       }
     },
     "SM": {
       "name_en": "San Marino",
       "name_zh": "圣马力诺",
-      "total_rules": 777,
+      "total_rules": 790,
       "rules": {
-        "domain": 777
+        "domain": 790
       }
     },
     "SN": {
       "name_en": "Senegal",
       "name_zh": "塞内加尔",
-      "total_rules": 4725,
+      "total_rules": 4720,
       "rules": {
-        "domain": 4725
+        "domain": 4720
       }
     },
     "SO": {
       "name_en": "Somalia",
       "name_zh": "索马里",
-      "total_rules": 4891,
+      "total_rules": 4879,
       "rules": {
-        "domain": 4891
+        "domain": 4879
       }
     },
     "SR": {
       "name_en": "Suriname",
       "name_zh": "苏里南",
-      "total_rules": 1772,
+      "total_rules": 1626,
       "rules": {
-        "domain": 1772
+        "domain": 1626
       }
     },
     "SS": {
       "name_en": "South Sudan",
       "name_zh": "南苏丹",
-      "total_rules": 823,
+      "total_rules": 832,
       "rules": {
-        "domain": 823
+        "domain": 832
       }
     },
     "ST": {
       "name_en": "São Tomé and Príncipe",
       "name_zh": "圣多美和普林西比",
-      "total_rules": 701,
+      "total_rules": 645,
       "rules": {
-        "domain": 701
+        "domain": 645
       }
     },
     "SV": {
       "name_en": "El Salvador",
       "name_zh": "萨尔瓦多",
-      "total_rules": 4611,
+      "total_rules": 4627,
       "rules": {
-        "domain": 4611
+        "domain": 4627
       }
     },
     "SY": {
       "name_en": "Syria",
       "name_zh": "叙利亚",
-      "total_rules": 4900,
+      "total_rules": 4889,
       "rules": {
-        "domain": 4900
+        "domain": 4889
       }
     },
     "SZ": {
       "name_en": "Eswatini",
       "name_zh": "斯威士兰",
-      "total_rules": 1232,
+      "total_rules": 1096,
       "rules": {
-        "domain": 1232
+        "domain": 1096
       }
     },
     "TC": {
       "name_en": "Turks and Caicos Islands",
       "name_zh": "特克斯和凯科斯群岛",
-      "total_rules": 806,
+      "total_rules": 800,
       "rules": {
-        "domain": 806
+        "domain": 800
       }
     },
     "TD": {
       "name_en": "Chad",
       "name_zh": "乍得",
-      "total_rules": 2755,
+      "total_rules": 2703,
       "rules": {
-        "domain": 2755
+        "domain": 2703
       }
     },
     "TF": {
@@ -1702,25 +1702,25 @@
     "TG": {
       "name_en": "Togo",
       "name_zh": "多哥",
-      "total_rules": 4862,
+      "total_rules": 4842,
       "rules": {
-        "domain": 4862
+        "domain": 4842
       }
     },
     "TH": {
       "name_en": "Thailand",
       "name_zh": "泰国",
-      "total_rules": 4620,
+      "total_rules": 4571,
       "rules": {
-        "domain": 4620
+        "domain": 4571
       }
     },
     "TJ": {
       "name_en": "Tajikistan",
       "name_zh": "塔吉克斯坦",
-      "total_rules": 4601,
+      "total_rules": 4604,
       "rules": {
-        "domain": 4601
+        "domain": 4604
       }
     },
     "TK": {
@@ -1734,115 +1734,115 @@
     "TL": {
       "name_en": "Timor-Leste",
       "name_zh": "东帝汶",
-      "total_rules": 774,
+      "total_rules": 793,
       "rules": {
-        "domain": 774
+        "domain": 793
       }
     },
     "TM": {
       "name_en": "Turkmenistan",
       "name_zh": "土库曼斯坦",
-      "total_rules": 4854,
+      "total_rules": 4837,
       "rules": {
-        "domain": 4854
+        "domain": 4837
       }
     },
     "TN": {
       "name_en": "Tunisia",
       "name_zh": "突尼斯",
-      "total_rules": 4251,
+      "total_rules": 4209,
       "rules": {
-        "domain": 4251
+        "domain": 4209
       }
     },
     "TO": {
       "name_en": "Tonga",
       "name_zh": "汤加",
-      "total_rules": 524,
+      "total_rules": 480,
       "rules": {
-        "domain": 524
+        "domain": 480
       }
     },
     "TR": {
       "name_en": "Turkey",
       "name_zh": "土耳其",
-      "total_rules": 3975,
+      "total_rules": 3945,
       "rules": {
-        "domain": 3975
+        "domain": 3945
       }
     },
     "TT": {
       "name_en": "Trinidad and Tobago",
       "name_zh": "特立尼达和多巴哥",
-      "total_rules": 4871,
+      "total_rules": 4882,
       "rules": {
-        "domain": 4871
+        "domain": 4882
       }
     },
     "TV": {
       "name_en": "Tuvalu",
       "name_zh": "图瓦卢",
-      "total_rules": 110,
+      "total_rules": 123,
       "rules": {
-        "domain": 110
+        "domain": 123
       }
     },
     "TW": {
       "name_en": "Taiwan",
       "name_zh": "中国台湾",
-      "total_rules": 2814,
+      "total_rules": 2788,
       "rules": {
-        "domain": 2814
+        "domain": 2788
       }
     },
     "TZ": {
       "name_en": "Tanzania",
       "name_zh": "坦桑尼亚",
-      "total_rules": 4381,
+      "total_rules": 4362,
       "rules": {
-        "domain": 4381
+        "domain": 4362
       }
     },
     "UA": {
       "name_en": "Ukraine",
       "name_zh": "乌克兰",
-      "total_rules": 2603,
+      "total_rules": 2588,
       "rules": {
-        "domain": 2603
+        "domain": 2588
       }
     },
     "UG": {
       "name_en": "Uganda",
       "name_zh": "乌干达",
-      "total_rules": 4649,
+      "total_rules": 4662,
       "rules": {
-        "domain": 4649
+        "domain": 4662
       }
     },
     "US": {
       "name_en": "United States",
       "name_zh": "美国",
-      "total_rules": 8451,
+      "total_rules": 8537,
       "rules": {
-        "domain": 8357,
-        "full": 84,
+        "domain": 8476,
+        "full": 51,
         "regexp": 10
       }
     },
     "UY": {
       "name_en": "Uruguay",
       "name_zh": "乌拉圭",
-      "total_rules": 3307,
+      "total_rules": 3284,
       "rules": {
-        "domain": 3307
+        "domain": 3284
       }
     },
     "UZ": {
       "name_en": "Uzbekistan",
       "name_zh": "乌兹别克斯坦",
-      "total_rules": 3874,
+      "total_rules": 3869,
       "rules": {
-        "domain": 3874
+        "domain": 3869
       }
     },
     "VA": {
@@ -1864,41 +1864,41 @@
     "VE": {
       "name_en": "Venezuela",
       "name_zh": "委内瑞拉",
-      "total_rules": 4641,
+      "total_rules": 4634,
       "rules": {
-        "domain": 4641
+        "domain": 4634
       }
     },
     "VG": {
       "name_en": "British Virgin Islands",
       "name_zh": "英属维尔京群岛",
-      "total_rules": 576,
+      "total_rules": 847,
       "rules": {
-        "domain": 576
+        "domain": 847
       }
     },
     "VI": {
       "name_en": "United States Virgin Islands",
       "name_zh": "美属维尔京群岛",
-      "total_rules": 810,
+      "total_rules": 830,
       "rules": {
-        "domain": 810
+        "domain": 830
       }
     },
     "VN": {
       "name_en": "Vietnam",
       "name_zh": "越南",
-      "total_rules": 3960,
+      "total_rules": 3994,
       "rules": {
-        "domain": 3960
+        "domain": 3994
       }
     },
     "VU": {
       "name_en": "Vanuatu",
       "name_zh": "瓦努阿图",
-      "total_rules": 796,
+      "total_rules": 814,
       "rules": {
-        "domain": 796
+        "domain": 814
       }
     },
     "WF": {
@@ -1912,49 +1912,49 @@
     "WS": {
       "name_en": "Samoa",
       "name_zh": "萨摩亚",
-      "total_rules": 792,
+      "total_rules": 798,
       "rules": {
-        "domain": 792
+        "domain": 798
       }
     },
     "YE": {
       "name_en": "Yemen",
       "name_zh": "也门",
-      "total_rules": 4946,
+      "total_rules": 4944,
       "rules": {
-        "domain": 4946
+        "domain": 4944
       }
     },
     "YT": {
       "name_en": "Mayotte",
       "name_zh": "马约特",
-      "total_rules": 769,
+      "total_rules": 753,
       "rules": {
-        "domain": 769
+        "domain": 753
       }
     },
     "ZA": {
       "name_en": "South Africa",
       "name_zh": "南非",
-      "total_rules": 3026,
+      "total_rules": 3049,
       "rules": {
-        "domain": 3026
+        "domain": 3049
       }
     },
     "ZM": {
       "name_en": "Zambia",
       "name_zh": "赞比亚",
-      "total_rules": 4740,
+      "total_rules": 4731,
       "rules": {
-        "domain": 4740
+        "domain": 4731
       }
     },
     "ZW": {
       "name_en": "Zimbabwe",
       "name_zh": "津巴布韦",
-      "total_rules": 4550,
+      "total_rules": 4528,
       "rules": {
-        "domain": 4550
+        "domain": 4528
       }
     }
   }

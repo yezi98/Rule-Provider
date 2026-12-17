@@ -1,15 +1,15 @@
 # ============================================================
 # Rule-Provider: SM
 # 圣马力诺（San Marino）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 777 条（域名: 777）
+# 规则统计: 共 790 条（域名: 790）
 # ============================================================
 payload:
-  - DOMAIN-SUFFIX,22s5.com
+  - DOMAIN-SUFFIX,10bestdeals.co
+  - DOMAIN-SUFFIX,1nto.com
   - DOMAIN-SUFFIX,2osb.com
   - DOMAIN-SUFFIX,3bmeteo.com
-  - DOMAIN-SUFFIX,academia.edu
   - DOMAIN-SUFFIX,accordiespartiti.it
   - DOMAIN-SUFFIX,accuweather.com
   - DOMAIN-SUFFIX,action.com
@@ -19,39 +19,36 @@ payload:
   - DOMAIN-SUFFIX,adnkronos.com
   - DOMAIN-SUFFIX,adobe.com
   - DOMAIN-SUFFIX,adsblocks.com
-  - DOMAIN-SUFFIX,affaritaliani.it
   - DOMAIN-SUFFIX,agendaonline.it
   - DOMAIN-SUFFIX,agenziaentrate.gov.it
   - DOMAIN-SUFFIX,agi.it
+  - DOMAIN-SUFFIX,agoda.com
   - DOMAIN-SUFFIX,agrieuro.com
-  - DOMAIN-SUFFIX,agrivivo.it
   - DOMAIN-SUFFIX,agrodolce.it
   - DOMAIN-SUFFIX,airbnb.it
+  - DOMAIN-SUFFIX,airc.it
   - DOMAIN-SUFFIX,alamy.it
   - DOMAIN-SUFFIX,alanwaltz.com
   - DOMAIN-SUFFIX,alibaba.com
   - DOMAIN-SUFFIX,aliexpress.com
+  - DOMAIN-SUFFIX,alimentando.info
   - DOMAIN-SUFFIX,alpitour.it
   - DOMAIN-SUFFIX,altacucina.co
   - DOMAIN-SUFFIX,altarimini.it
   - DOMAIN-SUFFIX,altroconsumo.it
   - DOMAIN-SUFFIX,alvolante.it
-  - DOMAIN-SUFFIX,amaporn.com
   - DOMAIN-SUFFIX,amazon.co.uk
   - DOMAIN-SUFFIX,amazon.com
   - DOMAIN-SUFFIX,amazon.de
   - DOMAIN-SUFFIX,amazon.it
   - DOMAIN-SUFFIX,amica.it
-  - DOMAIN-SUFFIX,analisidifesa.it
   - DOMAIN-SUFFIX,anconatoday.it
   - DOMAIN-SUFFIX,angolotesti.it
-  - DOMAIN-SUFFIX,animeunity.so
   - DOMAIN-SUFFIX,annunci69.it
   - DOMAIN-SUFFIX,ansa.it
+  - DOMAIN-SUFFIX,antealuce.com
   - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,aranzulla.it
-  - DOMAIN-SUFFIX,arcaplanet.it
-  - DOMAIN-SUFFIX,archiproducts.com
   - DOMAIN-SUFFIX,archive.org
   - DOMAIN-SUFFIX,arezzonotizie.it
   - DOMAIN-SUFFIX,arredissima.com
@@ -62,6 +59,7 @@ payload:
   - DOMAIN-SUFFIX,auslromagna.it
   - DOMAIN-SUFFIX,auto-doc.it
   - DOMAIN-SUFFIX,auto.it
+  - DOMAIN-SUFFIX,autoappassionati.it
   - DOMAIN-SUFFIX,autoblog.it
   - DOMAIN-SUFFIX,automobile.it
   - DOMAIN-SUFFIX,automoto.it
@@ -74,38 +72,43 @@ payload:
   - DOMAIN-SUFFIX,autouncle.it
   - DOMAIN-SUFFIX,avvenire.it
   - DOMAIN-SUFFIX,ay267.com
+  - DOMAIN-SUFFIX,aznude.com
+  - DOMAIN-SUFFIX,backmarket.it
   - DOMAIN-SUFFIX,badtaste.it
   - DOMAIN-SUFFIX,bakecaincontrii.com
+  - DOMAIN-SUFFIX,bambulab.com
+  - DOMAIN-SUFFIX,barchetti.it
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bblaa.com
+  - DOMAIN-SUFFIX,beliani.it
   - DOMAIN-SUFFIX,benedettinispa.com
   - DOMAIN-SUFFIX,benessereviaggi.it
-  - DOMAIN-SUFFIX,beqquadro.com
+  - DOMAIN-SUFFIX,benetton.com
   - DOMAIN-SUFFIX,bestmovie.it
+  - DOMAIN-SUFFIX,bestprezzi.it
   - DOMAIN-SUFFIX,bicidastrada.it
   - DOMAIN-SUFFIX,bikeitalia.it
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bit.ly
   - DOMAIN-SUFFIX,bluewin.ch
   - DOMAIN-SUFFIX,bmw.it
+  - DOMAIN-SUFFIX,bologna-airport.it
   - DOMAIN-SUFFIX,bolognatoday.it
   - DOMAIN-SUFFIX,bonellibus.it
+  - DOMAIN-SUFFIX,bonprix.it
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,borsaitaliana.it
   - DOMAIN-SUFFIX,bountyrimini.it
   - DOMAIN-SUFFIX,bricoio.it
   - DOMAIN-SUFFIX,brocardi.it
   - DOMAIN-SUFFIX,brt.it
-  - DOMAIN-SUFFIX,buonasera24.it
   - DOMAIN-SUFFIX,buonissimo.it
   - DOMAIN-SUFFIX,buscostadelsol.com
-  - DOMAIN-SUFFIX,businessonline.it
   - DOMAIN-SUFFIX,byd.com
   - DOMAIN-SUFFIX,calciomercato.com
   - DOMAIN-SUFFIX,calzedonia.com
-  - DOMAIN-SUFFIX,canaledieci.it
-  - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,capcut.com
+  - DOMAIN-SUFFIX,caraffinity.it
   - DOMAIN-SUFFIX,cardmarket.com
   - DOMAIN-SUFFIX,casa.it
   - DOMAIN-SUFFIX,casapappagallo.it
@@ -113,12 +116,13 @@ payload:
   - DOMAIN-SUFFIX,catawiki.com
   - DOMAIN-SUFFIX,cdt.ch
   - DOMAIN-SUFFIX,centroatlante.com
+  - DOMAIN-SUFFIX,centrosupercinema.com
   - DOMAIN-SUFFIX,cesenatoday.it
   - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chess.com
   - DOMAIN-SUFFIX,chiamamicitta.it
+  - DOMAIN-SUFFIX,chicco.it
   - DOMAIN-SUFFIX,chiesacattolica.it
-  - DOMAIN-SUFFIX,chietitoday.it
-  - DOMAIN-SUFFIX,chimagazine.it
   - DOMAIN-SUFFIX,chrono24.it
   - DOMAIN-SUFFIX,cibotoday.it
   - DOMAIN-SUFFIX,ciclamino.it
@@ -129,57 +133,62 @@ payload:
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,cloud.microsoft
   - DOMAIN-SUFFIX,clubalfa.it
+  - DOMAIN-SUFFIX,cnn.com
   - DOMAIN-SUFFIX,coal.it
-  - DOMAIN-SUFFIX,codicefiscale.com
   - DOMAIN-SUFFIX,codicefiscaleonline.com
   - DOMAIN-SUFFIX,colliderporn.com
   - DOMAIN-SUFFIX,comet.it
   - DOMAIN-SUFFIX,comingsoon.it
-  - DOMAIN-SUFFIX,comozero.it
   - DOMAIN-SUFFIX,comune.rimini.it
   - DOMAIN-SUFFIX,conad.it
   - DOMAIN-SUFFIX,cookaround.com
   - DOMAIN-SUFFIX,cookidoo.it
   - DOMAIN-SUFFIX,cookist.it
   - DOMAIN-SUFFIX,cookpad.com
-  - DOMAIN-SUFFIX,coopalleanza3-0.it
   - DOMAIN-SUFFIX,corriere.it
   - DOMAIN-SUFFIX,corriereadriatico.it
+  - DOMAIN-SUFFIX,corrierecesenate.it
   - DOMAIN-SUFFIX,corrieredellosport.it
+  - DOMAIN-SUFFIX,corrieredellumbria.it
   - DOMAIN-SUFFIX,corriereromagna.it
   - DOMAIN-SUFFIX,corsedimoto.com
   - DOMAIN-SUFFIX,cosedicasa.com
   - DOMAIN-SUFFIX,cosmopolitan.com
   - DOMAIN-SUFFIX,crazygames.com
   - DOMAIN-SUFFIX,credit-agricole.it
-  - DOMAIN-SUFFIX,cruciverba-parole-crociate.com
   - DOMAIN-SUFFIX,cucchiaio.it
+  - DOMAIN-SUFFIX,cucinare.it
   - DOMAIN-SUFFIX,cyclingpro.net
+  - DOMAIN-SUFFIX,dacia.it
+  - DOMAIN-SUFFIX,dagospia.com
   - DOMAIN-SUFFIX,dailymotion.com
+  - DOMAIN-SUFFIX,dancesportlive.info
   - DOMAIN-SUFFIX,dazn.com
   - DOMAIN-SUFFIX,dday.it
   - DOMAIN-SUFFIX,decathlon.it
   - DOMAIN-SUFFIX,deejay.it
   - DOMAIN-SUFFIX,deepl.com
   - DOMAIN-SUFFIX,deghi.it
+  - DOMAIN-SUFFIX,deporvillage.it
   - DOMAIN-SUFFIX,dhl.com
   - DOMAIN-SUFFIX,dilei.it
-  - DOMAIN-SUFFIX,dimensionesrl.it
+  - DOMAIN-SUFFIX,diocesisanmarinomontefeltro.it
   - DOMAIN-SUFFIX,diretta.it
   - DOMAIN-SUFFIX,discord.com
   - DOMAIN-SUFFIX,disneyplus.com
   - DOMAIN-SUFFIX,dissapore.com
   - DOMAIN-SUFFIX,dizy.com
   - DOMAIN-SUFFIX,doctolib.it
+  - DOMAIN-SUFFIX,donnamoderna.com
   - DOMAIN-SUFFIX,douglas.it
   - DOMAIN-SUFFIX,doveconviene.it
+  - DOMAIN-SUFFIX,dovesciare.it
   - DOMAIN-SUFFIX,draftdiner.com
+  - DOMAIN-SUFFIX,drawnames.it
   - DOMAIN-SUFFIX,drezzy.it
   - DOMAIN-SUFFIX,drmax.it
   - DOMAIN-SUFFIX,dropbox.com
-  - DOMAIN-SUFFIX,dueruote.it
   - DOMAIN-SUFFIX,dyson.it
-  - DOMAIN-SUFFIX,easyjet.com
   - DOMAIN-SUFFIX,ebay.com
   - DOMAIN-SUFFIX,ebay.it
   - DOMAIN-SUFFIX,edenonoranzefunebri.com
@@ -194,8 +203,8 @@ payload:
   - DOMAIN-SUFFIX,eprice.it
   - DOMAIN-SUFFIX,erome.com
   - DOMAIN-SUFFIX,escort-advisor.net
-  - DOMAIN-SUFFIX,eskytravel.it
   - DOMAIN-SUFFIX,esquire.com
+  - DOMAIN-SUFFIX,estense.com
   - DOMAIN-SUFFIX,esteri.it
   - DOMAIN-SUFFIX,esvalabs.com
   - DOMAIN-SUFFIX,etsy.com
@@ -205,64 +214,65 @@ payload:
   - DOMAIN-SUFFIX,euroterme.com
   - DOMAIN-SUFFIX,everyeye.it
   - DOMAIN-SUFFIX,evohrp.com
-  - DOMAIN-SUFFIX,ewrc-results.com
   - DOMAIN-SUFFIX,expert.it
   - DOMAIN-SUFFIX,facebook.com
   - DOMAIN-SUFFIX,facile.it
   - DOMAIN-SUFFIX,fanpage.it
   - DOMAIN-SUFFIX,fantacalcio.it
   - DOMAIN-SUFFIX,faphouse.com
+  - DOMAIN-SUFFIX,farfetch.com
   - DOMAIN-SUFFIX,farmaciaguacci.it
-  - DOMAIN-SUFFIX,farmacialoreto.it
   - DOMAIN-SUFFIX,farmacosmo.it
   - DOMAIN-SUFFIX,farmasave.it
+  - DOMAIN-SUFFIX,fascicolo-sanitario.it
   - DOMAIN-SUFFIX,fattoincasadabenedetta.it
+  - DOMAIN-SUFFIX,fattureincloud.it
   - DOMAIN-SUFFIX,fcinter1908.it
   - DOMAIN-SUFFIX,febalcasa.com
+  - DOMAIN-SUFFIX,federginnastica.it
   - DOMAIN-SUFFIX,federicisofa.com
+  - DOMAIN-SUFFIX,festivaldelloriente.it
+  - DOMAIN-SUFFIX,feverup.com
   - DOMAIN-SUFFIX,fiat.it
-  - DOMAIN-SUFFIX,ficr.it
-  - DOMAIN-SUFFIX,figc.it
+  - DOMAIN-SUFFIX,fidelityhouse.eu
   - DOMAIN-SUFFIX,figma.com
   - DOMAIN-SUFFIX,filmtv.it
+  - DOMAIN-SUFFIX,finestresullarte.info
   - DOMAIN-SUFFIX,firenzetoday.it
-  - DOMAIN-SUFFIX,flareton.com
+  - DOMAIN-SUFFIX,fiscal-focus.it
+  - DOMAIN-SUFFIX,fitp.it
   - DOMAIN-SUFFIX,flickr.com
-  - DOMAIN-SUFFIX,fnob.it
   - DOMAIN-SUFFIX,focus.it
+  - DOMAIN-SUFFIX,focusjunior.it
   - DOMAIN-SUFFIX,footlocker.it
   - DOMAIN-SUFFIX,forbes.it
   - DOMAIN-SUFFIX,forlitoday.it
   - DOMAIN-SUFFIX,formula1.com
   - DOMAIN-SUFFIX,formula1.it
   - DOMAIN-SUFFIX,formulapassion.it
-  - DOMAIN-SUFFIX,forzaroma.info
   - DOMAIN-SUFFIX,fragrantica.it
-  - DOMAIN-SUFFIX,frasicelebri.it
-  - DOMAIN-SUFFIX,freedot.info
-  - DOMAIN-SUFFIX,frhiys.com
-  - DOMAIN-SUFFIX,friggiadaria.it
-  - DOMAIN-SUFFIX,frontemarerimini.it
+  - DOMAIN-SUFFIX,freeshop.it
   - DOMAIN-SUFFIX,g2nft.com
   - DOMAIN-SUFFIX,gabellini.it
   - DOMAIN-SUFFIX,galbani.it
+  - DOMAIN-SUFFIX,gamberorosso.it
+  - DOMAIN-SUFFIX,gamelife.it
   - DOMAIN-SUFFIX,garmin.com
   - DOMAIN-SUFFIX,gazzetta.it
+  - DOMAIN-SUFFIX,gazzettadiparma.it
+  - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,geminimed.it
   - DOMAIN-SUFFIX,generali.it
   - DOMAIN-SUFFIX,genius.com
-  - DOMAIN-SUFFIX,genovatoday.it
   - DOMAIN-SUFFIX,geopop.it
-  - DOMAIN-SUFFIX,geronimo.news
   - DOMAIN-SUFFIX,getadblock.com
-  - DOMAIN-SUFFIX,getartcraft.com
   - DOMAIN-SUFFIX,gettyimages.it
   - DOMAIN-SUFFIX,getyourguide.com
   - DOMAIN-SUFFIX,giallozafferano.it
   - DOMAIN-SUFFIX,giomettirealestatecinema.it
-  - DOMAIN-SUFFIX,giornaledibrescia.it
   - DOMAIN-SUFFIX,giornalelavoce.it
   - DOMAIN-SUFFIX,giornalesm.com
+  - DOMAIN-SUFFIX,giornalone.it
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,globomoda.com
   - DOMAIN-SUFFIX,gls-group.com
@@ -270,7 +280,7 @@ payload:
   - DOMAIN-SUFFIX,goal.com
   - DOMAIN-SUFFIX,golzu.com
   - DOMAIN-SUFFIX,gommadiretto.it
-  - DOMAIN-SUFFIX,goodtrekking.it
+  - DOMAIN-SUFFIX,gomme-auto.it
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,google.it
   - DOMAIN-SUFFIX,gpone.com
@@ -281,35 +291,36 @@ payload:
   - DOMAIN-SUFFIX,gruppomarcar.it
   - DOMAIN-SUFFIX,grupposandonato.it
   - DOMAIN-SUFFIX,guaitarsm.it
+  - DOMAIN-SUFFIX,guess.com
+  - DOMAIN-SUFFIX,gymbeam.it
+  - DOMAIN-SUFFIX,hai8g.com
   - DOMAIN-SUFFIX,hairwellnessparrucchieri.com
-  - DOMAIN-SUFFIX,hallofseries.com
   - DOMAIN-SUFFIX,harpersbazaar.com
   - DOMAIN-SUFFIX,hdblog.it
   - DOMAIN-SUFFIX,hdmotori.it
+  - DOMAIN-SUFFIX,hi-net.it
   - DOMAIN-SUFFIX,hm.com
   - DOMAIN-SUFFIX,holafly.com
-  - DOMAIN-SUFFIX,honda.it
   - DOMAIN-SUFFIX,hotel-waldrast.com
-  - DOMAIN-SUFFIX,hoteltoscoromagnolo.it
+  - DOMAIN-SUFFIX,hoyavision.com
   - DOMAIN-SUFFIX,hubscuola.it
   - DOMAIN-SUFFIX,huffingtonpost.it
   - DOMAIN-SUFFIX,humanitas.it
   - DOMAIN-SUFFIX,hwupgrade.it
-  - DOMAIN-SUFFIX,hyundai.com
   - DOMAIN-SUFFIX,ibs.it
   - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,idealista.it
   - DOMAIN-SUFFIX,idealo.it
+  - DOMAIN-SUFFIX,ign.com
   - DOMAIN-SUFFIX,ikea.com
   - DOMAIN-SUFFIX,ilcuoreinpentola.it
   - DOMAIN-SUFFIX,ildolomiti.it
+  - DOMAIN-SUFFIX,ilfattoalimentare.it
   - DOMAIN-SUFFIX,ilfattoquotidiano.it
   - DOMAIN-SUFFIX,ilfoglio.it
   - DOMAIN-SUFFIX,ilgazzettino.it
-  - DOMAIN-SUFFIX,ilgiardinodeicolori.it
   - DOMAIN-SUFFIX,ilgiornale.it
   - DOMAIN-SUFFIX,ilgiornaledellarte.com
-  - DOMAIN-SUFFIX,ilgiornaledivicenza.it
   - DOMAIN-SUFFIX,ilgiorno.it
   - DOMAIN-SUFFIX,iliad.it
   - DOMAIN-SUFFIX,ilmanifesto.it
@@ -318,11 +329,11 @@ payload:
   - DOMAIN-SUFFIX,ilmessaggero.it
   - DOMAIN-SUFFIX,ilmeteo.it
   - DOMAIN-SUFFIX,ilmeteo.net
-  - DOMAIN-SUFFIX,ilnapolista.it
   - DOMAIN-SUFFIX,ilovepdf.com
-  - DOMAIN-SUFFIX,ilpiccolo.it
+  - DOMAIN-SUFFIX,ilpianello.it
   - DOMAIN-SUFFIX,ilpost.it
   - DOMAIN-SUFFIX,ilrestodelcarlino.it
+  - DOMAIN-SUFFIX,ilsalvagente.it
   - DOMAIN-SUFFIX,ilsecoloxix.it
   - DOMAIN-SUFFIX,ilsole24ore.com
   - DOMAIN-SUFFIX,ilsussidiario.net
@@ -333,28 +344,25 @@ payload:
   - DOMAIN-SUFFIX,immobiliare.it
   - DOMAIN-SUFFIX,immobiliarematteini.com
   - DOMAIN-SUFFIX,immobiliaresammarinese.com
+  - DOMAIN-SUFFIX,incontriamoci.xxx
   - DOMAIN-SUFFIX,indabox.it
   - DOMAIN-SUFFIX,indeed.com
-  - DOMAIN-SUFFIX,infodifesa.it
+  - DOMAIN-SUFFIX,infocert.it
   - DOMAIN-SUFFIX,inmoto.it
   - DOMAIN-SUFFIX,inpost.it
   - DOMAIN-SUFFIX,inps.it
+  - DOMAIN-SUFFIX,insalutenews.it
   - DOMAIN-SUFFIX,insella.it
   - DOMAIN-SUFFIX,insideevs.it
   - DOMAIN-SUFFIX,instagram.com
   - DOMAIN-SUFFIX,instant-gaming.com
   - DOMAIN-SUFFIX,inter.it
-  - DOMAIN-SUFFIX,interactivebrokers.co.uk
   - DOMAIN-SUFFIX,internazionale.it
   - DOMAIN-SUFFIX,interno.gov.it
   - DOMAIN-SUFFIX,intimissimi.com
-  - DOMAIN-SUFFIX,intrend.it
   - DOMAIN-SUFFIX,investing.com
   - DOMAIN-SUFFIX,iodonna.it
-  - DOMAIN-SUFFIX,isisstoninoguerra.edu.it
-  - DOMAIN-SUFFIX,istockphoto.com
   - DOMAIN-SUFFIX,istruzione.it
-  - DOMAIN-SUFFIX,italiavola.com
   - DOMAIN-SUFFIX,italotreno.com
   - DOMAIN-SUFFIX,italpassion.fr
   - DOMAIN-SUFFIX,itpornit.com
@@ -364,33 +372,27 @@ payload:
   - DOMAIN-SUFFIX,justwatch.com
   - DOMAIN-SUFFIX,juventus.com
   - DOMAIN-SUFFIX,jw.org
-  - DOMAIN-SUFFIX,keblog.it
+  - DOMAIN-SUFFIX,kasanova.com
   - DOMAIN-SUFFIX,kenamobile.it
   - DOMAIN-SUFFIX,keristo.cloud
-  - DOMAIN-SUFFIX,komoot.com
+  - DOMAIN-SUFFIX,kleptogioielli.com
   - DOMAIN-SUFFIX,kreosoft.com
   - DOMAIN-SUFFIX,la7.it
-  - DOMAIN-SUFFIX,labucaristorante.com
-  - DOMAIN-SUFFIX,lacnews24.it
+  - DOMAIN-SUFFIX,la7play.it
   - DOMAIN-SUFFIX,lacucinaitaliana.it
   - DOMAIN-SUFFIX,ladige.it
   - DOMAIN-SUFFIX,lafeltrinelli.it
-  - DOMAIN-SUFFIX,lagazzettadelmezzogiorno.it
   - DOMAIN-SUFFIX,lanazione.it
   - DOMAIN-SUFFIX,lanuovasardegna.it
-  - DOMAIN-SUFFIX,lapiazzarimini.it
+  - DOMAIN-SUFFIX,lapresse.it
   - DOMAIN-SUFFIX,laprovinciacr.it
   - DOMAIN-SUFFIX,larena.it
   - DOMAIN-SUFFIX,lasicilia.it
   - DOMAIN-SUFFIX,lastampa.it
-  - DOMAIN-SUFFIX,lavocedicesenatico.it
   - DOMAIN-SUFFIX,leakgallery.com
   - DOMAIN-SUFFIX,lebefane.it
-  - DOMAIN-SUFFIX,leccotoday.it
   - DOMAIN-SUFFIX,lefrecce.it
   - DOMAIN-SUFFIX,legami.com
-  - DOMAIN-SUFFIX,legaseriea.it
-  - DOMAIN-SUFFIX,leggimenu.it
   - DOMAIN-SUFFIX,leggo.it
   - DOMAIN-SUFFIX,lego.com
   - DOMAIN-SUFFIX,lepida.it
@@ -406,50 +408,52 @@ payload:
   - DOMAIN-SUFFIX,linktr.ee
   - DOMAIN-SUFFIX,live-tennis.eu
   - DOMAIN-SUFFIX,live.com
-  - DOMAIN-SUFFIX,livetennis.it
   - DOMAIN-SUFFIX,liveticket.it
   - DOMAIN-SUFFIX,livingcesenatico.it
-  - DOMAIN-SUFFIX,lonelyplanetitalia.it
-  - DOMAIN-SUFFIX,luccaindiretta.it
-  - DOMAIN-SUFFIX,luugy.com
   - DOMAIN-SUFFIX,luxuryimmobiliare.com
   - DOMAIN-SUFFIX,lynkco.com
   - DOMAIN-SUFFIX,machineseeker.it
   - DOMAIN-SUFFIX,macrolibrarsi.it
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,maisonsdumonde.com
-  - DOMAIN-SUFFIX,malpensa24.it
+  - DOMAIN-SUFFIX,makerworld.com
+  - DOMAIN-SUFFIX,manasushi.it
+  - DOMAIN-SUFFIX,mango.com
   - DOMAIN-SUFFIX,manomano.it
   - DOMAIN-SUFFIX,maremmaoggi.net
   - DOMAIN-SUFFIX,marieclaire.it
   - DOMAIN-SUFFIX,marlu.it
   - DOMAIN-SUFFIX,masomeno.it
-  - DOMAIN-SUFFIX,matrimonio.com
-  - DOMAIN-SUFFIX,mattinopadova.it
   - DOMAIN-SUFFIX,mdspa.it
+  - DOMAIN-SUFFIX,meafarma.it
   - DOMAIN-SUFFIX,mediaset.it
   - DOMAIN-SUFFIX,mediaworld.it
   - DOMAIN-SUFFIX,megaescort.info
   - DOMAIN-SUFFIX,melablog.it
   - DOMAIN-SUFFIX,menshealth.com
+  - DOMAIN-SUFFIX,mercatinomusicale.com
   - DOMAIN-SUFFIX,messaggeroveneto.it
+  - DOMAIN-SUFFIX,messinatoday.it
+  - DOMAIN-SUFFIX,meta.com
   - DOMAIN-SUFFIX,meteo.it
   - DOMAIN-SUFFIX,meteoam.it
+  - DOMAIN-SUFFIX,meteoblue.com
   - DOMAIN-SUFFIX,meteoeradar.it
   - DOMAIN-SUFFIX,meteolive.it
   - DOMAIN-SUFFIX,meteoweb.eu
   - DOMAIN-SUFFIX,mi.com
   - DOMAIN-SUFFIX,microsoft.com
+  - DOMAIN-SUFFIX,migros.ch
   - DOMAIN-SUFFIX,milanocittastato.it
   - DOMAIN-SUFFIX,milanofinanza.it
   - DOMAIN-SUFFIX,milanotoday.it
   - DOMAIN-SUFFIX,miodottore.it
-  - DOMAIN-SUFFIX,mirabilandia.it
   - DOMAIN-SUFFIX,misya.info
-  - DOMAIN-SUFFIX,mitsubishi-motors.it
+  - DOMAIN-SUFFIX,mit.edu
   - DOMAIN-SUFFIX,mks98.com
+  - DOMAIN-SUFFIX,modenatoday.it
+  - DOMAIN-SUFFIX,moltofood.it
   - DOMAIN-SUFFIX,mondadoristore.it
-  - DOMAIN-SUFFIX,mondobalneare.com
   - DOMAIN-SUFFIX,mondoconv.it
   - DOMAIN-SUFFIX,mondosanita.it
   - DOMAIN-SUFFIX,montagna.tv
@@ -460,18 +464,23 @@ payload:
   - DOMAIN-SUFFIX,motorbox.com
   - DOMAIN-SUFFIX,motorionline.com
   - DOMAIN-SUFFIX,motorsport.com
+  - DOMAIN-SUFFIX,motosprint.it
   - DOMAIN-SUFFIX,movieplayer.it
-  - DOMAIN-SUFFIX,mowmag.com
   - DOMAIN-SUFFIX,msdmanuals.com
   - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,multiplayer.it
+  - DOMAIN-SUFFIX,musicca.com
+  - DOMAIN-SUFFIX,musixmatch.com
   - DOMAIN-SUFFIX,my-personaltrainer.it
   - DOMAIN-SUFFIX,mybrt.it
   - DOMAIN-SUFFIX,mymovies.it
+  - DOMAIN-SUFFIX,mysushicorner.it
   - DOMAIN-SUFFIX,napolitoday.it
   - DOMAIN-SUFFIX,natangelo.it
   - DOMAIN-SUFFIX,necrologi-italia.it
   - DOMAIN-SUFFIX,nencinisport.it
+  - DOMAIN-SUFFIX,neosair.com
+  - DOMAIN-SUFFIX,nerfpalooza.com
   - DOMAIN-SUFFIX,nespresso.com
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,netsgroup.com
@@ -480,10 +489,12 @@ payload:
   - DOMAIN-SUFFIX,newsrimini.it
   - DOMAIN-SUFFIX,nexi.it
   - DOMAIN-SUFFIX,nexigroup.com
+  - DOMAIN-SUFFIX,nieddittas.it
   - DOMAIN-SUFFIX,nike.com
-  - DOMAIN-SUFFIX,noodlemagazine.com
-  - DOMAIN-SUFFIX,nostrofiglio.it
+  - DOMAIN-SUFFIX,nintendo.com
+  - DOMAIN-SUFFIX,norauto.it
   - DOMAIN-SUFFIX,notino.it
+  - DOMAIN-SUFFIX,notiziediprato.it
   - DOMAIN-SUFFIX,notube.link
   - DOMAIN-SUFFIX,nove.tv
   - DOMAIN-SUFFIX,nowtv.it
@@ -492,42 +503,48 @@ payload:
   - DOMAIN-SUFFIX,oasport.it
   - DOMAIN-SUFFIX,obi-italia.it
   - DOMAIN-SUFFIX,office.com
-  - DOMAIN-SUFFIX,office365.com
   - DOMAIN-SUFFIX,oggi.it
   - DOMAIN-SUFFIX,ohga.it
-  - DOMAIN-SUFFIX,olio-extra-vergine.it
   - DOMAIN-SUFFIX,olivonews.it
+  - DOMAIN-SUFFIX,olympics.com
+  - DOMAIN-SUFFIX,ondarock.it
   - DOMAIN-SUFFIX,online-reservations.com
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,open.online
-  - DOMAIN-SUFFIX,oraridiapertura24.it
-  - DOMAIN-SUFFIX,orizzontescuola.it
   - DOMAIN-SUFFIX,orlandosm.com
   - DOMAIN-SUFFIX,ostedelcastello.it
+  - DOMAIN-SUFFIX,osteriadagiulio.com
   - DOMAIN-SUFFIX,oup.com
+  - DOMAIN-SUFFIX,ovs.it
   - DOMAIN-SUFFIX,oxfordlearnersbookshelf.com
-  - DOMAIN-SUFFIX,padovaoggi.it
   - DOMAIN-SUFFIX,paesionline.it
   - DOMAIN-SUFFIX,paginebianche.it
   - DOMAIN-SUFFIX,paginegialle.it
   - DOMAIN-SUFFIX,pandora.net
+  - DOMAIN-SUFFIX,paneangeli.it
   - DOMAIN-SUFFIX,panorama.it
   - DOMAIN-SUFFIX,paraduresort.com
+  - DOMAIN-SUFFIX,parcelsapp.com
   - DOMAIN-SUFFIX,parmatoday.it
   - DOMAIN-SUFFIX,passioneastronomia.it
+  - DOMAIN-SUFFIX,paulshardwoodfloor.com
   - DOMAIN-SUFFIX,paypal.com
+  - DOMAIN-SUFFIX,pensarecasa.it
   - DOMAIN-SUFFIX,perugiatoday.it
   - DOMAIN-SUFFIX,petitchef.it
+  - DOMAIN-SUFFIX,photosi.com
+  - DOMAIN-SUFFIX,piatti.menu
+  - DOMAIN-SUFFIX,piccoletrasgressioni.it
   - DOMAIN-SUFFIX,pillolastore.com
   - DOMAIN-SUFFIX,pinalli.it
   - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,piratinviaggio.it
   - DOMAIN-SUFFIX,piume.it
   - DOMAIN-SUFFIX,piuricette.it
+  - DOMAIN-SUFFIX,playstation.com
   - DOMAIN-SUFFIX,plumbingdrainexperts.com
   - DOMAIN-SUFFIX,pointsme.it
   - DOMAIN-SUFFIX,poki.com
-  - DOMAIN-SUFFIX,polesine24.it
   - DOMAIN-SUFFIX,poliziadistato.it
   - DOMAIN-SUFFIX,porn300.com
   - DOMAIN-SUFFIX,pornhub.com
@@ -536,7 +553,6 @@ payload:
   - DOMAIN-SUFFIX,prealpina.it
   - DOMAIN-SUFFIX,primark.com
   - DOMAIN-SUFFIX,primevideo.com
-  - DOMAIN-SUFFIX,primocanale.it
   - DOMAIN-SUFFIX,primochef.it
   - DOMAIN-SUFFIX,propermovingla.com
   - DOMAIN-SUFFIX,qdpnews.it
@@ -549,41 +565,43 @@ payload:
   - DOMAIN-SUFFIX,rai.it
   - DOMAIN-SUFFIX,rainews.it
   - DOMAIN-SUFFIX,raiplay.it
-  - DOMAIN-SUFFIX,rally-maps.com
-  - DOMAIN-SUFFIX,rallylegend.com
   - DOMAIN-SUFFIX,rallylink.it
-  - DOMAIN-SUFFIX,rallyssimo.it
+  - DOMAIN-SUFFIX,ralphlauren.it
   - DOMAIN-SUFFIX,rambertigroup.it
-  - DOMAIN-SUFFIX,ravennanotizie.it
   - DOMAIN-SUFFIX,ravennatoday.it
   - DOMAIN-SUFFIX,rds.it
-  - DOMAIN-SUFFIX,realtime.it
   - DOMAIN-SUFFIX,redcare.it
   - DOMAIN-SUFFIX,reddit.com
-  - DOMAIN-SUFFIX,reportaziende.it
-  - DOMAIN-SUFFIX,reportergourmet.com
   - DOMAIN-SUFFIX,repubblica.it
   - DOMAIN-SUFFIX,restaurantguru.it
   - DOMAIN-SUFFIX,reverso.net
+  - DOMAIN-SUFFIX,rework-labs.com
+  - DOMAIN-SUFFIX,rgmcommerciale.it
   - DOMAIN-SUFFIX,ricetta.it
-  - DOMAIN-SUFFIX,ricetteintv.com
+  - DOMAIN-SUFFIX,ricettario-bimby.it
+  - DOMAIN-SUFFIX,ricettedalmondo.it
   - DOMAIN-SUFFIX,ricetteperbimby.it
   - DOMAIN-SUFFIX,ridracoli.it
   - DOMAIN-SUFFIX,riminiairport.com
   - DOMAIN-SUFFIX,riminitoday.it
   - DOMAIN-SUFFIX,riminiturismo.it
   - DOMAIN-SUFFIX,risparmiocasa.com
+  - DOMAIN-SUFFIX,ristorantedelcontesanleo.com
   - DOMAIN-SUFFIX,ristorantedijin.com
   - DOMAIN-SUFFIX,rivistastudio.com
   - DOMAIN-SUFFIX,roblox.com
+  - DOMAIN-SUFFIX,roburstrutture.it
+  - DOMAIN-SUFFIX,rockstargames.com
   - DOMAIN-SUFFIX,rollingstone.it
+  - DOMAIN-SUFFIX,romagnacque.it
   - DOMAIN-SUFFIX,romagnasport.com
   - DOMAIN-SUFFIX,romatoday.it
   - DOMAIN-SUFFIX,rome2rio.com
   - DOMAIN-SUFFIX,rsi.ch
+  - DOMAIN-SUFFIX,runlovers.it
   - DOMAIN-SUFFIX,rxnvg.com
   - DOMAIN-SUFFIX,ryanair.com
-  - DOMAIN-SUFFIX,sagreinromagna.it
+  - DOMAIN-SUFFIX,s4mdsp.com
   - DOMAIN-SUFFIX,salepepe.it
   - DOMAIN-SUFFIX,salugea.com
   - DOMAIN-SUFFIX,samsung.com
@@ -593,14 +611,16 @@ payload:
   - DOMAIN-SUFFIX,sanmarinosite.com
   - DOMAIN-SUFFIX,santagostino.it
   - DOMAIN-SUFFIX,scribd.com
-  - DOMAIN-SUFFIX,scuderiasanmarino.com
   - DOMAIN-SUFFIX,secoloditalia.it
   - DOMAIN-SUFFIX,secretroma.com
   - DOMAIN-SUFFIX,sephora.it
+  - DOMAIN-SUFFIX,sergiofabbri.com
+  - DOMAIN-SUFFIX,sexdot.top
   - DOMAIN-SUFFIX,sgrlucegas.com
   - DOMAIN-SUFFIX,shein.com
   - DOMAIN-SUFFIX,shenyun.com
   - DOMAIN-SUFFIX,shop.app
+  - DOMAIN-SUFFIX,shop.com
   - DOMAIN-SUFFIX,shopify.com
   - DOMAIN-SUFFIX,shuttleitalyairport.it
   - DOMAIN-SUFFIX,simple.life
@@ -613,16 +633,17 @@ payload:
   - DOMAIN-SUFFIX,skylinewebcams.com
   - DOMAIN-SUFFIX,skyscanner.it
   - DOMAIN-SUFFIX,sm
+  - DOMAIN-SUFFIX,smartbox.com
   - DOMAIN-SUFFIX,smartworld.it
   - DOMAIN-SUFFIX,soccorsostradalerimini.it
   - DOMAIN-SUFFIX,sofascore.com
+  - DOMAIN-SUFFIX,solaredge.com
   - DOMAIN-SUFFIX,soldionline.it
   - DOMAIN-SUFFIX,solopornoitaliani.xxx
   - DOMAIN-SUFFIX,soniaperonaci.it
   - DOMAIN-SUFFIX,sorrisi.com
   - DOMAIN-SUFFIX,sosfanta.com
   - DOMAIN-SUFFIX,spaggiari.eu
-  - DOMAIN-SUFFIX,spalletticolonnadipaliano.com
   - DOMAIN-SUFFIX,spaziogames.it
   - DOMAIN-SUFFIX,speedtest.net
   - DOMAIN-SUFFIX,sportoutdoor24.it
@@ -632,20 +653,19 @@ payload:
   - DOMAIN-SUFFIX,startromagna.it
   - DOMAIN-SUFFIX,staseraintv.com
   - DOMAIN-SUFFIX,staylive.io
+  - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-SUFFIX,steampowered.com
-  - DOMAIN-SUFFIX,stellantis.com
-  - DOMAIN-SUFFIX,stilecasasanmarino.com
   - DOMAIN-SUFFIX,stileo.it
   - DOMAIN-SUFFIX,storicang.it
-  - DOMAIN-SUFFIX,streaming-community.biz
-  - DOMAIN-SUFFIX,streaming-community.coffee
-  - DOMAIN-SUFFIX,streaming-community.farm
-  - DOMAIN-SUFFIX,streamingcommunityz.build
-  - DOMAIN-SUFFIX,streamingcommunityz.day
-  - DOMAIN-SUFFIX,streamingcommunityz.rip
-  - DOMAIN-SUFFIX,streamingcommunityz.shiksha
+  - DOMAIN-SUFFIX,stradivarius.com
+  - DOMAIN-SUFFIX,streaming-community.toys
+  - DOMAIN-SUFFIX,streamingcommunityz.boo
+  - DOMAIN-SUFFIX,streamingcommunityz.dad
+  - DOMAIN-SUFFIX,streamingcommunityz.mov
+  - DOMAIN-SUFFIX,streamingcommunityz.nexus
+  - DOMAIN-SUFFIX,strettoweb.com
   - DOMAIN-SUFFIX,stripchat.com
-  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stroilioro.com
   - DOMAIN-SUFFIX,studenti.it
   - DOMAIN-SUFFIX,studiolegaledigrazia.it
   - DOMAIN-SUFFIX,subito.it
@@ -659,29 +679,33 @@ payload:
   - DOMAIN-SUFFIX,tavolartegusto.it
   - DOMAIN-SUFFIX,teamsystem.com
   - DOMAIN-SUFFIX,teatro.it
+  - DOMAIN-SUFFIX,teatrogalli.it
   - DOMAIN-SUFFIX,teatronaturale.it
-  - DOMAIN-SUFFIX,tecnicadellascuola.it
+  - DOMAIN-SUFFIX,techblog.page
   - DOMAIN-SUFFIX,tecnocasa.it
   - DOMAIN-SUFFIX,tecnomat.it
   - DOMAIN-SUFFIX,telepass.com
   - DOMAIN-SUFFIX,tellows.it
+  - DOMAIN-SUFFIX,tempoitalia.it
   - DOMAIN-SUFFIX,temu.com
+  - DOMAIN-SUFFIX,tennistv.com
   - DOMAIN-SUFFIX,terranovastyle.com
   - DOMAIN-SUFFIX,tesla.com
   - DOMAIN-SUFFIX,tezenis.com
   - DOMAIN-SUFFIX,thefork.it
+  - DOMAIN-SUFFIX,theguardian.com
   - DOMAIN-SUFFIX,theporndude.com
   - DOMAIN-SUFFIX,theregentsanmarino.com
-  - DOMAIN-SUFFIX,therunningclub.it
   - DOMAIN-SUFFIX,thetrainline.com
   - DOMAIN-SUFFIX,thewom.it
   - DOMAIN-SUFFIX,thomann.it
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,ticketone.it
-  - DOMAIN-SUFFIX,ticketsms.it
+  - DOMAIN-SUFFIX,ticonsiglio.com
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tim.it
   - DOMAIN-SUFFIX,tio.ch
+  - DOMAIN-SUFFIX,tissyou.com
   - DOMAIN-SUFFIX,titani.tv
   - DOMAIN-SUFFIX,tivu.tv
   - DOMAIN-SUFFIX,tnaflix.com
@@ -691,12 +715,11 @@ payload:
   - DOMAIN-SUFFIX,topfarmacia.it
   - DOMAIN-SUFFIX,torinocronaca.it
   - DOMAIN-SUFFIX,torinotoday.it
-  - DOMAIN-SUFFIX,totalcleaner.com
+  - DOMAIN-SUFFIX,tourmusicfest.it
   - DOMAIN-SUFFIX,toyota.it
   - DOMAIN-SUFFIX,toyscenter.it
   - DOMAIN-SUFFIX,transfermarkt.it
   - DOMAIN-SUFFIX,treccani.it
-  - DOMAIN-SUFFIX,trekking.it
   - DOMAIN-SUFFIX,trenitalia.com
   - DOMAIN-SUFFIX,trevisotoday.it
   - DOMAIN-SUFFIX,tripadvisor.com
@@ -706,21 +729,20 @@ payload:
   - DOMAIN-SUFFIX,trovaprezzi.it
   - DOMAIN-SUFFIX,trueriders.it
   - DOMAIN-SUFFIX,trustitalia.it
-  - DOMAIN-SUFFIX,ttgexpo.it
+  - DOMAIN-SUFFIX,trustpilot.com
   - DOMAIN-SUFFIX,tuorlorosso.it
   - DOMAIN-SUFFIX,turistipercaso.it
   - DOMAIN-SUFFIX,tuttipneumatici365.it
   - DOMAIN-SUFFIX,tuttoandroid.net
-  - DOMAIN-SUFFIX,tuttobiciweb.it
   - DOMAIN-SUFFIX,tuttocampo.it
   - DOMAIN-SUFFIX,tuttocitta.it
   - DOMAIN-SUFFIX,tuttofarma.it
-  - DOMAIN-SUFFIX,tuttogreen.it
   - DOMAIN-SUFFIX,tuttomercatoweb.com
   - DOMAIN-SUFFIX,tuttosport.com
-  - DOMAIN-SUFFIX,tuttotech.net
+  - DOMAIN-SUFFIX,tv2000.it
   - DOMAIN-SUFFIX,tv8.it
   - DOMAIN-SUFFIX,twitch.tv
+  - DOMAIN-SUFFIX,ubitennis.com
   - DOMAIN-SUFFIX,ucicinemas.it
   - DOMAIN-SUFFIX,uefa.com
   - DOMAIN-SUFFIX,ufficiocamerale.it
@@ -728,49 +750,40 @@ payload:
   - DOMAIN-SUFFIX,unibo.it
   - DOMAIN-SUFFIX,unieuro.it
   - DOMAIN-SUFFIX,unionemonregalese.it
-  - DOMAIN-SUFFIX,unionesarda.it
   - DOMAIN-SUFFIX,unipol.it
   - DOMAIN-SUFFIX,uniurb.it
   - DOMAIN-SUFFIX,upges.com
   - DOMAIN-SUFFIX,ups.com
   - DOMAIN-SUFFIX,valorinormali.com
   - DOMAIN-SUFFIX,vanityfair.it
-  - DOMAIN-SUFFIX,varesenews.it
   - DOMAIN-SUFFIX,vaticannews.va
-  - DOMAIN-SUFFIX,veronasera.it
-  - DOMAIN-SUFFIX,verticalbooking.com
-  - DOMAIN-SUFFIX,verucchio.rn.it
+  - DOMAIN-SUFFIX,vestiairecollective.com
   - DOMAIN-SUFFIX,vevor.it
   - DOMAIN-SUFFIX,viaggiatreno.it
   - DOMAIN-SUFFIX,viamichelin.it
-  - DOMAIN-SUFFIX,vietnam.vn
   - DOMAIN-SUFFIX,vimeo.com
   - DOMAIN-SUFFIX,vinted.it
   - DOMAIN-SUFFIX,virgilio.it
   - DOMAIN-SUFFIX,visitsanmarino.com
   - DOMAIN-SUFFIX,vitacasalese.it
-  - DOMAIN-SUFFIX,vitaromagna.it
-  - DOMAIN-SUFFIX,vivaticket.com
   - DOMAIN-SUFFIX,voglioporno.com
   - DOMAIN-SUFFIX,vogue.it
-  - DOMAIN-SUFFIX,volagratis.com
   - DOMAIN-SUFFIX,volkswagen-veicolicommerciali.it
   - DOMAIN-SUFFIX,volkswagen.it
   - DOMAIN-SUFFIX,vwreggini.it
   - DOMAIN-SUFFIX,weather.com
   - DOMAIN-SUFFIX,webboh.it
+  - DOMAIN-SUFFIX,westwing.it
   - DOMAIN-SUFFIX,wetransfer.com
   - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,wikiloc.com
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,wired.it
   - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,wittytv.it
-  - DOMAIN-SUFFIX,wizzair.com
   - DOMAIN-SUFFIX,wordwall.net
+  - DOMAIN-SUFFIX,wy903.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,xgroovy.com
-  - DOMAIN-SUFFIX,xhaccess.com
   - DOMAIN-SUFFIX,xhamster.com
   - DOMAIN-SUFFIX,xnxx.com
   - DOMAIN-SUFFIX,xvideos.com

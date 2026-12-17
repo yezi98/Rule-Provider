@@ -1,110 +1,107 @@
 # ============================================================
 # Rule-Provider: IR
 # 伊朗（Iran）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 3172 条（域名: 3172）
+# 规则统计: 共 3186 条（域名: 3186）
 # ============================================================
 payload:
-  - DOMAIN-SUFFIX,021sex.net
   - DOMAIN-SUFFIX,021vape2.com
+  - DOMAIN-SUFFIX,09128010692.com
   - DOMAIN-SUFFIX,1024tera.com
   - DOMAIN-SUFFIX,11zon.com
+  - DOMAIN-SUFFIX,123kif.com
   - DOMAIN-SUFFIX,1337x.to
-  - DOMAIN-SUFFIX,13o.net
+  - DOMAIN-SUFFIX,18mh.net
   - DOMAIN-SUFFIX,19kala.com
-  - DOMAIN-SUFFIX,1fabet.vip
   - DOMAIN-SUFFIX,1h0l00.com
+  - DOMAIN-SUFFIX,1in8b.life
   - DOMAIN-SUFFIX,1mohtava.com
-  - DOMAIN-SUFFIX,1tether.com
+  - DOMAIN-SUFFIX,1pezeshk.com
   - DOMAIN-SUFFIX,20baft.com
-  - DOMAIN-SUFFIX,20sho.online
   - DOMAIN-SUFFIX,20tadris.com
+  - DOMAIN-SUFFIX,247seekshub.com
   - DOMAIN-SUFFIX,24live.com
+  - DOMAIN-SUFFIX,24videos.space
   - DOMAIN-SUFFIX,24xxx.men
   - DOMAIN-SUFFIX,24xxxx.win
-  - DOMAIN-SUFFIX,255md.com
   - DOMAIN-SUFFIX,2beeg.me
   - DOMAIN-SUFFIX,2nabsh.com
   - DOMAIN-SUFFIX,30pay.me
   - DOMAIN-SUFFIX,33pol.net
   - DOMAIN-SUFFIX,39haraj.com
-  - DOMAIN-SUFFIX,3axis.co
   - DOMAIN-SUFFIX,3click.com
   - DOMAIN-SUFFIX,3d4dl.com
   - DOMAIN-SUFFIX,3dporndude.com
   - DOMAIN-SUFFIX,3gaam.com
-  - DOMAIN-SUFFIX,3sootsport.com
   - DOMAIN-SUFFIX,4dokmeh.com
-  - DOMAIN-SUFFIX,4tube.com
-  - DOMAIN-SUFFIX,4tunaporn.com
-  - DOMAIN-SUFFIX,4uvize.com
   - DOMAIN-SUFFIX,4zarb.com
-  - DOMAIN-SUFFIX,51cg1.com
   - DOMAIN-SUFFIX,61yes.com
+  - DOMAIN-SUFFIX,69shuba.com
   - DOMAIN-SUFFIX,69shuba.tw
   - DOMAIN-SUFFIX,6comix.com
+  - DOMAIN-SUFFIX,6opo.com
   - DOMAIN-SUFFIX,7hyy.com
   - DOMAIN-SUFFIX,7learn.com
-  - DOMAIN-SUFFIX,7seksoeb.com
+  - DOMAIN-SUFFIX,7mmtv.sx
   - DOMAIN-SUFFIX,7sobh.com
   - DOMAIN-SUFFIX,8marchshop.com
-  - DOMAIN-SUFFIX,91cg1.com
   - DOMAIN-SUFFIX,91porn.com
-  - DOMAIN-SUFFIX,91porna.com
   - DOMAIN-SUFFIX,9mod.com
   - DOMAIN-SUFFIX,a4baz.com
-  - DOMAIN-SUFFIX,a7inn1.com
-  - DOMAIN-SUFFIX,aa.com.tr
-  - DOMAIN-SUFFIX,aabdw.com
+  - DOMAIN-SUFFIX,aabsalco.com
+  - DOMAIN-SUFFIX,aaxxgames.com
   - DOMAIN-SUFFIX,aban.net
   - DOMAIN-SUFFIX,abasmanesh.com
   - DOMAIN-SUFFIX,abazi.net
   - DOMAIN-SUFFIX,abbdsm.com
   - DOMAIN-SUFFIX,abbtt.xyz
+  - DOMAIN-SUFFIX,abdulazim.com
+  - DOMAIN-SUFFIX,abebony.com
   - DOMAIN-SUFFIX,abfahormozgan.com
+  - DOMAIN-SUFFIX,abhfx.com
   - DOMAIN-SUFFIX,abianpharmed.com
   - DOMAIN-SUFFIX,abidipharma.com
-  - DOMAIN-SUFFIX,abjav.com
-  - DOMAIN-SUFFIX,ablesbian.com
-  - DOMAIN-SUFFIX,abmilf.com
-  - DOMAIN-SUFFIX,about.google
+  - DOMAIN-SUFFIX,ablibrary.net
+  - DOMAIN-SUFFIX,abna24.com
   - DOMAIN-SUFFIX,abrishamart.com
   - DOMAIN-SUFFIX,abtahishop.com
+  - DOMAIN-SUFFIX,abxxx.com
+  - DOMAIN-SUFFIX,abxxx.me
   - DOMAIN-SUFFIX,abzarline.com
+  - DOMAIN-SUFFIX,abzarmart.com
   - DOMAIN-SUFFIX,abzarwp.com
-  - DOMAIN-SUFFIX,academia.edu
-  - DOMAIN-SUFFIX,academygheychitalla.com
-  - DOMAIN-SUFFIX,academypuzzle.com
+  - DOMAIN-SUFFIX,academymarvel.com
+  - DOMAIN-SUFFIX,academyofcivil.com
+  - DOMAIN-SUFFIX,academywave.com
   - DOMAIN-SUFFIX,accessoryghanbari.com
-  - DOMAIN-SUFFIX,accountor.ac
   - DOMAIN-SUFFIX,accuweather.com
+  - DOMAIN-SUFFIX,acgxmh.com
   - DOMAIN-SUFFIX,achareh.co
   - DOMAIN-SUFFIX,aco-battery.com
-  - DOMAIN-SUFFIX,adinemarket.com
+  - DOMAIN-SUFFIX,adamakstore.com
+  - DOMAIN-SUFFIX,adbtc.top
+  - DOMAIN-SUFFIX,adidas.ae
+  - DOMAIN-SUFFIX,adidas.com.tr
+  - DOMAIN-SUFFIX,adinehbook.com
   - DOMAIN-SUFFIX,adisnikesadra.com
+  - DOMAIN-SUFFIX,adlantrading.com
   - DOMAIN-SUFFIX,adobe.com
-  - DOMAIN-SUFFIX,adoptrabinseh.com
   - DOMAIN-SUFFIX,adorateb.com
   - DOMAIN-SUFFIX,adult-tv-channels.com
   - DOMAIN-SUFFIX,afarinesh.org
   - DOMAIN-SUFFIX,afgcoin.net
-  - DOMAIN-SUFFIX,afkarnews.com
   - DOMAIN-SUFFIX,afra-market.com
   - DOMAIN-SUFFIX,afrafile.com
-  - DOMAIN-SUFFIX,afrak.com
-  - DOMAIN-SUFFIX,aframezone.com
   - DOMAIN-SUFFIX,aftabmusic.com
   - DOMAIN-SUFFIX,aftabrayaneh.com
   - DOMAIN-SUFFIX,agah.com
   - DOMAIN-SUFFIX,agahclinic.com
-  - DOMAIN-SUFFIX,agego.com
   - DOMAIN-SUFFIX,ageniz.com
+  - DOMAIN-SUFFIX,aghayesangi.com
   - DOMAIN-SUFFIX,aghayetarh.com
   - DOMAIN-SUFFIX,aghazno12.com
-  - DOMAIN-SUFFIX,aghazno5.com
   - DOMAIN-SUFFIX,aghsati.com
-  - DOMAIN-SUFFIX,agkins.com
   - DOMAIN-SUFFIX,ahaang.com
   - DOMAIN-SUFFIX,ahanonline.com
   - DOMAIN-SUFFIX,ahanpakhsh.com
@@ -113,108 +110,112 @@ payload:
   - DOMAIN-SUFFIX,ahwaktv.net
   - DOMAIN-SUFFIX,ahxtube.com
   - DOMAIN-SUFFIX,aidashopp.com
+  - DOMAIN-SUFFIX,ainazstrainings.com
   - DOMAIN-SUFFIX,ajilchinuts.com
+  - DOMAIN-SUFFIX,ajiledalat.com
   - DOMAIN-SUFFIX,akankala.com
-  - DOMAIN-SUFFIX,akhavancenter.com
   - DOMAIN-SUFFIX,akhavanhome.com
-  - DOMAIN-SUFFIX,akhbarjahan.news
   - DOMAIN-SUFFIX,akhlaghi-dress.com
   - DOMAIN-SUFFIX,akinator.com
-  - DOMAIN-SUFFIX,akomod.com
+  - DOMAIN-SUFFIX,akovape4.com
   - DOMAIN-SUFFIX,aksexy.com
-  - DOMAIN-SUFFIX,alaatv.com
   - DOMAIN-SUFFIX,alagarconne-boutik.com
   - DOMAIN-SUFFIX,alamto.com
   - DOMAIN-SUFFIX,alanchand.com
-  - DOMAIN-SUFFIX,alarabiya.net
-  - DOMAIN-SUFFIX,albertlaboratory.com
+  - DOMAIN-SUFFIX,alandinvest.com
   - DOMAIN-SUFFIX,alborzhospital.com
+  - DOMAIN-SUFFIX,albumoftheyear.org
+  - DOMAIN-SUFFIX,aldypay.com
   - DOMAIN-SUFFIX,alefbalib.com
-  - DOMAIN-SUFFIX,alefbatour.com
-  - DOMAIN-SUFFIX,alefmoshaver.com
-  - DOMAIN-SUFFIX,alicesw.com
-  - DOMAIN-SUFFIX,aliexpressir.com
+  - DOMAIN-SUFFIX,alfabag.co
+  - DOMAIN-SUFFIX,aliazadgallery.com
+  - DOMAIN-SUFFIX,aliexpress.com
   - DOMAIN-SUFFIX,aligebra.com
   - DOMAIN-SUFFIX,alimirsadeghi.com
+  - DOMAIN-SUFFIX,alirezaasll.com
+  - DOMAIN-SUFFIX,alirezakhazaei.vip
+  - DOMAIN-SUFFIX,alirezamehrabi.com
   - DOMAIN-SUFFIX,alirezashafei.com
-  - DOMAIN-SUFFIX,aliversache.com
   - DOMAIN-SUFFIX,aljazeera.com
+  - DOMAIN-SUFFIX,aljazeera.net
   - DOMAIN-SUFFIX,allclassic.porn
-  - DOMAIN-SUFFIX,allowflash.com
+  - DOMAIN-SUFFIX,allgabar.com
+  - DOMAIN-SUFFIX,allthefallen.moe
+  - DOMAIN-SUFFIX,almaany.com
   - DOMAIN-SUFFIX,almaex.net
   - DOMAIN-SUFFIX,almagallery2019.com
   - DOMAIN-SUFFIX,almanistore.com
   - DOMAIN-SUFFIX,almascover.com
   - DOMAIN-SUFFIX,alocom.co
+  - DOMAIN-SUFFIX,aloghesti.com
   - DOMAIN-SUFFIX,alogoosht.com
+  - DOMAIN-SUFFIX,alooattari.com
   - DOMAIN-SUFFIX,aloocake.com
+  - DOMAIN-SUFFIX,aloonak.com
   - DOMAIN-SUFFIX,alopeyk.com
   - DOMAIN-SUFFIX,alpakatoni.com
+  - DOMAIN-SUFFIX,alpariforexfa.org
+  - DOMAIN-SUFFIX,alphamarkets.shop
   - DOMAIN-SUFFIX,alton-home.com
-  - DOMAIN-SUFFIX,alvandstock.com
+  - DOMAIN-SUFFIX,alvahy.com
   - DOMAIN-SUFFIX,alvanmarket.com
   - DOMAIN-SUFFIX,amadast.com
   - DOMAIN-SUFFIX,amadpart.com
   - DOMAIN-SUFFIX,amatagallery.com
-  - DOMAIN-SUFFIX,amazon.ca
+  - DOMAIN-SUFFIX,amazon.ae
   - DOMAIN-SUFFIX,amazon.com
+  - DOMAIN-SUFFIX,amazon.com.tr
+  - DOMAIN-SUFFIX,amazon.fr
   - DOMAIN-SUFFIX,amazon.in
+  - DOMAIN-SUFFIX,amazon.it
+  - DOMAIN-SUFFIX,amenin.co
   - DOMAIN-SUFFIX,aminigold.com
-  - DOMAIN-SUFFIX,aminnuts.com
-  - DOMAIN-SUFFIX,amirdookht.com
+  - DOMAIN-SUFFIX,aminshelf.com
+  - DOMAIN-SUFFIX,amirhomeappliances.com
+  - DOMAIN-SUFFIX,amirstone.com
   - DOMAIN-SUFFIX,amlakmosavi.com
-  - DOMAIN-SUFFIX,amoozeshcenter.com
   - DOMAIN-SUFFIX,amoozeshmelli.com
-  - DOMAIN-SUFFIX,amozeshyar.info
   - DOMAIN-SUFFIX,an1.com
+  - DOMAIN-SUFFIX,ana-clinic.com
+  - DOMAIN-SUFFIX,anadolupersian.com
   - DOMAIN-SUFFIX,anal.media
-  - DOMAIN-SUFFIX,analdin.xxx
   - DOMAIN-SUFFIX,analgalore.com
-  - DOMAIN-SUFFIX,ananas-collectionn.com
+  - DOMAIN-SUFFIX,ananas-collection.com
   - DOMAIN-SUFFIX,anbarnaft.com
   - DOMAIN-SUFFIX,andisheh-sabz.com
-  - DOMAIN-SUFFIX,andisheh.co
-  - DOMAIN-SUFFIX,andre.shop
-  - DOMAIN-SUFFIX,android.com
   - DOMAIN-SUFFIX,androidapplications.store
   - DOMAIN-SUFFIX,androidgozar.com
   - DOMAIN-SUFFIX,androidha.com
-  - DOMAIN-SUFFIX,anf-news.com
-  - DOMAIN-SUFFIX,angelaunderwear.com
+  - DOMAIN-SUFFIX,angeliran.com
   - DOMAIN-SUFFIX,animegate.net
   - DOMAIN-SUFFIX,animeheaven.me
+  - DOMAIN-SUFFIX,animental.net
   - DOMAIN-SUFFIX,animex.pro
-  - DOMAIN-SUFFIX,animezon.co
+  - DOMAIN-SUFFIX,aniplus.my
   - DOMAIN-SUFFIX,anjammidam.com
   - DOMAIN-SUFFIX,anonstories.org
   - DOMAIN-SUFFIX,anthropic.com
-  - DOMAIN-SUFFIX,anwap.media
-  - DOMAIN-SUFFIX,anyporn.com
+  - DOMAIN-SUFFIX,antikkala.com
+  - DOMAIN-SUFFIX,anyazma.com
   - DOMAIN-SUFFIX,aparat.com
   - DOMAIN-SUFFIX,aparatkids.com
-  - DOMAIN-SUFFIX,apg2026.org
-  - DOMAIN-SUFFIX,apkpure.com
+  - DOMAIN-SUFFIX,apasmile.com
+  - DOMAIN-SUFFIX,apkaward.com
   - DOMAIN-SUFFIX,apkpure.net
   - DOMAIN-SUFFIX,apkvision.org
-  - DOMAIN-SUFFIX,appimod.net
   - DOMAIN-SUFFIX,apple.com
-  - DOMAIN-SUFFIX,appnama.com
-  - DOMAIN-SUFFIX,aprang.net
   - DOMAIN-SUFFIX,aptoide.com
   - DOMAIN-SUFFIX,arabgy.com
-  - DOMAIN-SUFFIX,arabsex1.com
   - DOMAIN-SUFFIX,arabshentai.com
   - DOMAIN-SUFFIX,arabtnt.com
   - DOMAIN-SUFFIX,arabxn.com
+  - DOMAIN-SUFFIX,arad-hospital.com
+  - DOMAIN-SUFFIX,aradava.com
   - DOMAIN-SUFFIX,aradbranding.me
   - DOMAIN-SUFFIX,aradokht.net
-  - DOMAIN-SUFFIX,aradsport.net
-  - DOMAIN-SUFFIX,aradsys.com
-  - DOMAIN-SUFFIX,aralia-co.com
-  - DOMAIN-SUFFIX,arameshyar.com
+  - DOMAIN-SUFFIX,aralshimi.com
+  - DOMAIN-SUFFIX,aramehgallery.com
   - DOMAIN-SUFFIX,aramia.me
-  - DOMAIN-SUFFIX,araminmod.com
-  - DOMAIN-SUFFIX,arammiss.com
   - DOMAIN-SUFFIX,arandtour.com
   - DOMAIN-SUFFIX,aras-market.com
   - DOMAIN-SUFFIX,arasyab.com
@@ -223,11 +224,14 @@ payload:
   - DOMAIN-SUFFIX,archiveofourown.org
   - DOMAIN-SUFFIX,ardabilmusic.com
   - DOMAIN-SUFFIX,area51.porn
+  - DOMAIN-SUFFIX,aref.online
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,arenascan.com
+  - DOMAIN-SUFFIX,arga-mag.com
   - DOMAIN-SUFFIX,arghavanfx.com
-  - DOMAIN-SUFFIX,argshoping.com
+  - DOMAIN-SUFFIX,argovpn.com
   - DOMAIN-SUFFIX,ariabehkarco.com
+  - DOMAIN-SUFFIX,ariaebox.com
   - DOMAIN-SUFFIX,arianyadak.com
   - DOMAIN-SUFFIX,ariatender.net
   - DOMAIN-SUFFIX,ariazarrin.com
@@ -236,22 +240,23 @@ payload:
   - DOMAIN-SUFFIX,armanins.com
   - DOMAIN-SUFFIX,armatikshop.com
   - DOMAIN-SUFFIX,arminlab.com
+  - DOMAIN-SUFFIX,arnishoes.com
+  - DOMAIN-SUFFIX,arooseirani.com
   - DOMAIN-SUFFIX,arsesbeauty.com
-  - DOMAIN-SUFFIX,arshiyan365.com
-  - DOMAIN-SUFFIX,arshiyaniha.com
-  - DOMAIN-SUFFIX,arteshesorkh.com
   - DOMAIN-SUFFIX,artisankala.com
+  - DOMAIN-SUFFIX,artman.world
   - DOMAIN-SUFFIX,arxiv.org
-  - DOMAIN-SUFFIX,aryanaposh.com
-  - DOMAIN-SUFFIX,aryion.com
-  - DOMAIN-SUFFIX,arzancell.com
+  - DOMAIN-SUFFIX,aryanaset.com
+  - DOMAIN-SUFFIX,aryateb.com
+  - DOMAIN-SUFFIX,aryatehran.com
   - DOMAIN-SUFFIX,arzanpanel-iran.com
   - DOMAIN-SUFFIX,arzdigital.com
+  - DOMAIN-SUFFIX,arzilink.com
   - DOMAIN-SUFFIX,arzplus.net
   - DOMAIN-SUFFIX,asalmezonn.com
   - DOMAIN-SUFFIX,asamkala.com
   - DOMAIN-SUFFIX,asanazmayesh.com
-  - DOMAIN-SUFFIX,asangsm.com
+  - DOMAIN-SUFFIX,asanism.com
   - DOMAIN-SUFFIX,asanpardakht.com
   - DOMAIN-SUFFIX,asanroshd.top
   - DOMAIN-SUFFIX,asansabt.com
@@ -260,87 +265,88 @@ payload:
   - DOMAIN-SUFFIX,asbdavani.org
   - DOMAIN-SUFFIX,asbe-bokhar.com
   - DOMAIN-SUFFIX,asbuiltedu.com
-  - DOMAIN-SUFFIX,asemanamc.com
   - DOMAIN-SUFFIX,asemanbike.com
   - DOMAIN-SUFFIX,asghari-shop.com
+  - DOMAIN-SUFFIX,asha-agri.com
   - DOMAIN-SUFFIX,ashasabt.com
-  - DOMAIN-SUFFIX,ashemaletube.me
+  - DOMAIN-SUFFIX,ashpazkhaneha.com
+  - DOMAIN-SUFFIX,ashpazoon.com
   - DOMAIN-SUFFIX,askariehospital.com
   - DOMAIN-SUFFIX,asletabriz.com
   - DOMAIN-SUFFIX,asnafshahr.com
-  - DOMAIN-SUFFIX,asrekhodro.com
   - DOMAIN-SUFFIX,asrenokhbegan.com
   - DOMAIN-SUFFIX,asriran.com
   - DOMAIN-SUFFIX,astalavr.com
   - DOMAIN-SUFFIX,asteenmezon.com
+  - DOMAIN-SUFFIX,astra-ai.co
   - DOMAIN-SUFFIX,astro.com
   - DOMAIN-SUFFIX,asus.com
+  - DOMAIN-SUFFIX,asusiran.com
+  - DOMAIN-SUFFIX,atabat.org
+  - DOMAIN-SUFFIX,atarapp.com
   - DOMAIN-SUFFIX,atawich.com
   - DOMAIN-SUFFIX,aternos.org
-  - DOMAIN-SUFFIX,atieandish.com
   - DOMAIN-SUFFIX,atisport.com
   - DOMAIN-SUFFIX,atiyehdesign.com
-  - DOMAIN-SUFFIX,atlaspress.news
-  - DOMAIN-SUFFIX,atomicmail.io
-  - DOMAIN-SUFFIX,atptour.com
-  - DOMAIN-SUFFIX,atrbeheshti.com
+  - DOMAIN-SUFFIX,atrseyedjavad.com
   - DOMAIN-SUFFIX,attariesfahan.com
+  - DOMAIN-SUFFIX,attarkhone.com
+  - DOMAIN-SUFFIX,attaryalibaba.com
   - DOMAIN-SUFFIX,atv.com.tr
   - DOMAIN-SUFFIX,atyaznig.com
   - DOMAIN-SUFFIX,auntmia.com
-  - DOMAIN-SUFFIX,author.today
-  - DOMAIN-SUFFIX,autokhosravani.com
+  - DOMAIN-SUFFIX,autopourakbari.com
   - DOMAIN-SUFFIX,ava-music.com
+  - DOMAIN-SUFFIX,avabook.com
+  - DOMAIN-SUFFIX,avalform.com
   - DOMAIN-SUFFIX,avalmusic.org
   - DOMAIN-SUFFIX,avandprinter.com
+  - DOMAIN-SUFFIX,avapress.com
   - DOMAIN-SUFFIX,avasaraw.top
   - DOMAIN-SUFFIX,avayeaval.com
-  - DOMAIN-SUFFIX,avayetowheed.com
-  - DOMAIN-SUFFIX,avije.org
   - DOMAIN-SUFFIX,avijeboutique.com
   - DOMAIN-SUFFIX,aviny.com
   - DOMAIN-SUFFIX,avisagallery.com
   - DOMAIN-SUFFIX,avito.ru
   - DOMAIN-SUFFIX,avizoone.com
   - DOMAIN-SUFFIX,axon.me
-  - DOMAIN-SUFFIX,axprint.com
   - DOMAIN-SUFFIX,ay267.com
-  - DOMAIN-SUFFIX,ayandehsazfund.com
   - DOMAIN-SUFFIX,aydym.com
   - DOMAIN-SUFFIX,aylo.com
+  - DOMAIN-SUFFIX,ayoubshop.com
   - DOMAIN-SUFFIX,aysoocollection.com
   - DOMAIN-SUFFIX,azadisq.com
+  - DOMAIN-SUFFIX,azinmusic.com
   - DOMAIN-SUFFIX,azinsanat.com
-  - DOMAIN-SUFFIX,azki.academy
   - DOMAIN-SUFFIX,azki.com
-  - DOMAIN-SUFFIX,azkiagent.com
+  - DOMAIN-SUFFIX,azkiseller.com
   - DOMAIN-SUFFIX,azkivam.com
+  - DOMAIN-SUFFIX,azmen.com
   - DOMAIN-SUFFIX,azno.space
   - DOMAIN-SUFFIX,aznude.com
   - DOMAIN-SUFFIX,b-amooz.com
   - DOMAIN-SUFFIX,baambank.com
   - DOMAIN-SUFFIX,baamboozle.com
-  - DOMAIN-SUFFIX,baazmoon.com
+  - DOMAIN-SUFFIX,bababet.pro
+  - DOMAIN-SUFFIX,babakpen.com
   - DOMAIN-SUFFIX,babaomdeh.com
   - DOMAIN-SUFFIX,babasharj.com
-  - DOMAIN-SUFFIX,babe4.com
-  - DOMAIN-SUFFIX,babyfarzan.com
-  - DOMAIN-SUFFIX,babyone1.com
   - DOMAIN-SUFFIX,babysalar.com
   - DOMAIN-SUFFIX,babyshikshop.com
+  - DOMAIN-SUFFIX,bad.news
   - DOMAIN-SUFFIX,badankhooba.com
-  - DOMAIN-SUFFIX,badbadakshop.com
   - DOMAIN-SUFFIX,badomjip.com
   - DOMAIN-SUFFIX,badrooz.com
   - DOMAIN-SUFFIX,baghbazar.com
   - DOMAIN-SUFFIX,bagherzadi.com
   - DOMAIN-SUFFIX,bahadad.com
+  - DOMAIN-SUFFIX,bahamshop.com
   - DOMAIN-SUFFIX,baharatmovie.com
   - DOMAIN-SUFFIX,baharatmovie.org
-  - DOMAIN-SUFFIX,baidu.com
+  - DOMAIN-SUFFIX,baharmusics.com
   - DOMAIN-SUFFIX,bale.ai
+  - DOMAIN-SUFFIX,balender.com
   - DOMAIN-SUFFIX,ballistica.net
-  - DOMAIN-SUFFIX,ballondor.com
   - DOMAIN-SUFFIX,balonsanat.com
   - DOMAIN-SUFFIX,balootshoping.com
   - DOMAIN-SUFFIX,bam30.com
@@ -348,62 +354,55 @@ payload:
   - DOMAIN-SUFFIX,bamilopay.com
   - DOMAIN-SUFFIX,banehgallery.com
   - DOMAIN-SUFFIX,bang.com
-  - DOMAIN-SUFFIX,bangbrosnetwork.com
   - DOMAIN-SUFFIX,banimode.com
+  - DOMAIN-SUFFIX,banino.co
   - DOMAIN-SUFFIX,bank-keshavarzi.com
   - DOMAIN-SUFFIX,bankebazi.com
   - DOMAIN-SUFFIX,bankemokamel.com
   - DOMAIN-SUFFIX,bankestekhdam.com
+  - DOMAIN-SUFFIX,bankmovie.top
   - DOMAIN-SUFFIX,banksepah.net
+  - DOMAIN-SUFFIX,banktalar.com
   - DOMAIN-SUFFIX,banoosharif.com
   - DOMAIN-SUFFIX,baradland.com
-  - DOMAIN-SUFFIX,barbaraleather.com
   - DOMAIN-SUFFIX,barcanews.org
-  - DOMAIN-SUFFIX,barchart.com
+  - DOMAIN-SUFFIX,barez.org
   - DOMAIN-SUFFIX,bargheman.com
   - DOMAIN-SUFFIX,barghsan.com
-  - DOMAIN-SUFFIX,barijessence.com
+  - DOMAIN-SUFFIX,barijan.com
   - DOMAIN-SUFFIX,basalam.com
+  - DOMAIN-SUFFIX,basepic.com
   - DOMAIN-SUFFIX,bashgah.com
-  - DOMAIN-SUFFIX,basitkala.com
   - DOMAIN-SUFFIX,batcave.biz
-  - DOMAIN-SUFFIX,batistuta.eu
   - DOMAIN-SUFFIX,batofix.com
   - DOMAIN-SUFFIX,batterys.org
   - DOMAIN-SUFFIX,baxmovie.com
   - DOMAIN-SUFFIX,bazareghofl.com
-  - DOMAIN-SUFFIX,bazargam.com
+  - DOMAIN-SUFFIX,bazargah.com
+  - DOMAIN-SUFFIX,bazarganisib.com
   - DOMAIN-SUFFIX,bazargerd.top
-  - DOMAIN-SUFFIX,bazarnano.com
   - DOMAIN-SUFFIX,bazarshoosh.com
   - DOMAIN-SUFFIX,bazdeh.org
-  - DOMAIN-SUFFIX,bazicenter.com
+  - DOMAIN-SUFFIX,bazidone.com
   - DOMAIN-SUFFIX,baziness.com
   - DOMAIN-SUFFIX,baziplanet.com
-  - DOMAIN-SUFFIX,bazmineh.com
   - DOMAIN-SUFFIX,bbc.com
   - DOMAIN-SUFFIX,bbk-iran.com
   - DOMAIN-SUFFIX,bc.game
   - DOMAIN-SUFFIX,bcgame.li
   - DOMAIN-SUFFIX,bdsmstreak.com
-  - DOMAIN-SUFFIX,beacons.ai
   - DOMAIN-SUFFIX,beastping.com
   - DOMAIN-SUFFIX,beatestan.com
-  - DOMAIN-SUFFIX,beautikadeh.com
   - DOMAIN-SUFFIX,beautybaby3.com
   - DOMAIN-SUFFIX,beautykolbeh.com
-  - DOMAIN-SUFFIX,beautystarshop.com
   - DOMAIN-SUFFIX,bebinim.me
-  - DOMAIN-SUFFIX,beboo.ru
   - DOMAIN-SUFFIX,beeg.com
   - DOMAIN-SUFFIX,beeg.onl
   - DOMAIN-SUFFIX,beeg.porn
   - DOMAIN-SUFFIX,beeglivesex.com
   - DOMAIN-SUFFIX,beelody.net
   - DOMAIN-SUFFIX,beepmusic.org
-  - DOMAIN-SUFFIX,behboodmashaghel.com
-  - DOMAIN-SUFFIX,behboudco.com
-  - DOMAIN-SUFFIX,behdashtiha.com
+  - DOMAIN-SUFFIX,beheshtian.com
   - DOMAIN-SUFFIX,behestandarou.com
   - DOMAIN-SUFFIX,behfamkala.com
   - DOMAIN-SUFFIX,behinatr.com
@@ -413,31 +412,32 @@ payload:
   - DOMAIN-SUFFIX,behnegar.top
   - DOMAIN-SUFFIX,behroozco.com
   - DOMAIN-SUFFIX,behsimastore.com
-  - DOMAIN-SUFFIX,behtaraneh.com
   - DOMAIN-SUFFIX,behtarinhamsara.com
   - DOMAIN-SUFFIX,behtarino.com
   - DOMAIN-SUFFIX,behzisti.net
-  - DOMAIN-SUFFIX,beinsports.com
-  - DOMAIN-SUFFIX,bekhun.com
   - DOMAIN-SUFFIX,beklioil.com
   - DOMAIN-SUFFIX,bellebaby.shop
   - DOMAIN-SUFFIX,belonz.com
   - DOMAIN-SUFFIX,bemyhole.com
   - DOMAIN-SUFFIX,beness.co
   - DOMAIN-SUFFIX,beni-jeen.com
+  - DOMAIN-SUFFIX,benicocollection.com
+  - DOMAIN-SUFFIX,bennubook.com
   - DOMAIN-SUFFIX,benzinesuper.com
+  - DOMAIN-SUFFIX,beraito.com
   - DOMAIN-SUFFIX,berrybet.com
   - DOMAIN-SUFFIX,bertina.us
   - DOMAIN-SUFFIX,besazobechin.com
-  - DOMAIN-SUFFIX,beshnomusic.com
   - DOMAIN-SUFFIX,besplatnipornofilm.com
   - DOMAIN-SUFFIX,bestialitysextaboo.net
+  - DOMAIN-SUFFIX,bestnub.shop
   - DOMAIN-SUFFIX,bet-fido.com
   - DOMAIN-SUFFIX,betacup.net
   - DOMAIN-SUFFIX,betball90.games
   - DOMAIN-SUFFIX,betcart.com
   - DOMAIN-SUFFIX,betfa.com
   - DOMAIN-SUFFIX,betforward.com
+  - DOMAIN-SUFFIX,betinja.bet
   - DOMAIN-SUFFIX,betkhane.org
   - DOMAIN-SUFFIX,betland90.com
   - DOMAIN-SUFFIX,betmajic.co
@@ -445,937 +445,960 @@ payload:
   - DOMAIN-SUFFIX,betsapi.com
   - DOMAIN-SUFFIX,bettime90.com
   - DOMAIN-SUFFIX,bettime90.org
-  - DOMAIN-SUFFIX,betwana.com
-  - DOMAIN-SUFFIX,betway.co.bw
   - DOMAIN-SUFFIX,betway.co.za
+  - DOMAIN-SUFFIX,bew2459m.com
   - DOMAIN-SUFFIX,bewarespray.com
   - DOMAIN-SUFFIX,beytoote.com
   - DOMAIN-SUFFIX,biabet.website
   - DOMAIN-SUFFIX,biamoz.com
   - DOMAIN-SUFFIX,bid.cars
   - DOMAIN-SUFFIX,bidbarg.net
-  - DOMAIN-SUFFIX,bigbag.co
-  - DOMAIN-SUFFIX,bigbangpage.com
-  - DOMAIN-SUFFIX,bigsize110.com
+  - DOMAIN-SUFFIX,bigfuck.tv
   - DOMAIN-SUFFIX,bigsizeasli.com
-  - DOMAIN-SUFFIX,bikyland.com
+  - DOMAIN-SUFFIX,bikoplus.com
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,bilibili.tv
   - DOMAIN-SUFFIX,bime-tapsi.com
   - DOMAIN-SUFFIX,bimebazar.com
   - DOMAIN-SUFFIX,bimeh.com
-  - DOMAIN-SUFFIX,bimehasia.com
+  - DOMAIN-SUFFIX,bimeh.link
   - DOMAIN-SUFFIX,bimehma.com
-  - DOMAIN-SUFFIX,binance.com
+  - DOMAIN-SUFFIX,bimekhaneh.com
+  - DOMAIN-SUFFIX,bimesho.com
   - DOMAIN-SUFFIX,bing.com
   - DOMAIN-SUFFIX,bingowebapp.com
   - DOMAIN-SUFFIX,bio4co.com
   - DOMAIN-SUFFIX,bioony.com
-  - DOMAIN-SUFFIX,bish1.vip
-  - DOMAIN-SUFFIX,bit.ly
+  - DOMAIN-SUFFIX,bir-music.com
+  - DOMAIN-SUFFIX,bishtarazyek.com
   - DOMAIN-SUFFIX,bita24.com
   - DOMAIN-SUFFIX,bitexroom.com
-  - DOMAIN-SUFFIX,bitrun.info
+  - DOMAIN-SUFFIX,bitmit.co
   - DOMAIN-SUFFIX,bitycle.com
   - DOMAIN-SUFFIX,biukexchange.com
   - DOMAIN-SUFFIX,bizdanal.org
-  - DOMAIN-SUFFIX,blackporn.tube
+  - DOMAIN-SUFFIX,blacked.com
   - DOMAIN-SUFFIX,blancaashop.com
-  - DOMAIN-SUFFIX,blog.google
-  - DOMAIN-SUFFIX,blogbugs.org
+  - DOMAIN-SUFFIX,blanketbonito.com
   - DOMAIN-SUFFIX,blogfa.com
   - DOMAIN-SUFFIX,blogfamusic.com
   - DOMAIN-SUFFIX,blogsky.com
   - DOMAIN-SUFFIX,bloxfruitsvalues.com
+  - DOMAIN-SUFFIX,blsspainglobal.com
   - DOMAIN-SUFFIX,blubank.com
-  - DOMAIN-SUFFIX,blutshirt.com
-  - DOMAIN-SUFFIX,bnbpick.io
+  - DOMAIN-SUFFIX,bluesystem.me
   - DOMAIN-SUFFIX,boardgamearena.com
-  - DOMAIN-SUFFIX,bodyspinner.co
   - DOMAIN-SUFFIX,boghrat.com
-  - DOMAIN-SUFFIX,bolboljan.co
-  - DOMAIN-SUFFIX,bollywood1.org
+  - DOMAIN-SUFFIX,bolganoo.net
   - DOMAIN-SUFFIX,bon-bast.com
   - DOMAIN-SUFFIX,bonak.market
+  - DOMAIN-SUFFIX,bonellashop.com
   - DOMAIN-SUFFIX,bongacams.com
   - DOMAIN-SUFFIX,bonyadiha.com
   - DOMAIN-SUFFIX,bonyadonline.com
-  - DOMAIN-SUFFIX,bonyadvokala.com
-  - DOMAIN-SUFFIX,boobsdate.com
+  - DOMAIN-SUFFIX,boobmax.com
   - DOMAIN-SUFFIX,boobse.com
+  - DOMAIN-SUFFIX,boodje.com
   - DOMAIN-SUFFIX,booking.com
   - DOMAIN-SUFFIX,bookkand.com
   - DOMAIN-SUFFIX,bookmark.xxx
-  - DOMAIN-SUFFIX,boomobana.com
+  - DOMAIN-SUFFIX,boolooz.com
   - DOMAIN-SUFFIX,booranjobs.com
-  - DOMAIN-SUFFIX,bordmall.com
   - DOMAIN-SUFFIX,borobegard.com
-  - DOMAIN-SUFFIX,borujerdhome.co
-  - DOMAIN-SUFFIX,bourseyar.top
+  - DOMAIN-SUFFIX,botinok.porn
   - DOMAIN-SUFFIX,boursy.com
   - DOMAIN-SUFFIX,boxofficemojo.com
+  - DOMAIN-SUFFIX,boyamor.com
   - DOMAIN-SUFFIX,boyfriend.tv
   - DOMAIN-SUFFIX,boyfriendtv.com
   - DOMAIN-SUFFIX,boyfriendtv3.com
   - DOMAIN-SUFFIX,boyspornpics.com
   - DOMAIN-SUFFIX,boysxclusive.com
-  - DOMAIN-SUFFIX,bpb-panel.workers.dev
-  - DOMAIN-SUFFIX,bpboot.com
+  - DOMAIN-SUFFIX,bozorgidress.com
   - DOMAIN-SUFFIX,bpexch.io
-  - DOMAIN-SUFFIX,bpexch.live
   - DOMAIN-SUFFIX,bpexch.org
-  - DOMAIN-SUFFIX,bpexch.xyz
   - DOMAIN-SUFFIX,bqsex.com
-  - DOMAIN-SUFFIX,braceletbook.com
+  - DOMAIN-SUFFIX,brainly.in
   - DOMAIN-SUFFIX,brainyscholar.com
   - DOMAIN-SUFFIX,brandetoo.com
   - DOMAIN-SUFFIX,brandgalery.com
   - DOMAIN-SUFFIX,brave.com
+  - DOMAIN-SUFFIX,bravoporn.com
   - DOMAIN-SUFFIX,britannica.com
   - DOMAIN-SUFFIX,britishcouncil.org
-  - DOMAIN-SUFFIX,bultannews.com
-  - DOMAIN-SUFFIX,businesscoursessn.today
+  - DOMAIN-SUFFIX,browserleaks.com
+  - DOMAIN-SUFFIX,btspot777.com
+  - DOMAIN-SUFFIX,burlagallery.com
   - DOMAIN-SUFFIX,butanco.com
+  - DOMAIN-SUFFIX,butane-karaj.com
   - DOMAIN-SUFFIX,butaneportal.com
   - DOMAIN-SUFFIX,buynowstores.com
   - DOMAIN-SUFFIX,bysex.click
   - DOMAIN-SUFFIX,bysexnew.name
   - DOMAIN-SUFFIX,c-talk.co
+  - DOMAIN-SUFFIX,cableiran.com
+  - DOMAIN-SUFFIX,cadizshoes.com
+  - DOMAIN-SUFFIX,cafegarditehran.com
+  - DOMAIN-SUFFIX,cafegoldoon.com
+  - DOMAIN-SUFFIX,cafewriters.xyz
   - DOMAIN-SUFFIX,cafimafi.com
-  - DOMAIN-SUFFIX,cakesproutstencil.com
   - DOMAIN-SUFFIX,calculator.net
   - DOMAIN-SUFFIX,calindairy.com
+  - DOMAIN-SUFFIX,callofduty.com
+  - DOMAIN-SUFFIX,callofdutymobile.com
   - DOMAIN-SUFFIX,cam4.com
-  - DOMAIN-SUFFIX,camhub.cc
-  - DOMAIN-SUFFIX,camwhores.tv
+  - DOMAIN-SUFFIX,camikala.com
   - DOMAIN-SUFFIX,cando.ac
-  - DOMAIN-SUFFIX,candy.ai
   - DOMAIN-SUFFIX,canlitv.me
   - DOMAIN-SUFFIX,capcut.com
   - DOMAIN-SUFFIX,capitalxtend-irn.com
   - DOMAIN-SUFFIX,caraservice.co
-  - DOMAIN-SUFFIX,cargah.com
+  - DOMAIN-SUFFIX,cardgames.io
   - DOMAIN-SUFFIX,cargeek.live
   - DOMAIN-SUFFIX,carlottimens.com
   - DOMAIN-SUFFIX,carnoma.com
   - DOMAIN-SUFFIX,cartoonporn.pro
+  - DOMAIN-SUFFIX,cartoonporn.to
+  - DOMAIN-SUFFIX,case-battle.tax
   - DOMAIN-SUFFIX,casio.com
   - DOMAIN-SUFFIX,caspianrice.com
   - DOMAIN-SUFFIX,castbox.fm
   - DOMAIN-SUFFIX,cavalimod.com
   - DOMAIN-SUFFIX,cbr.com
-  - DOMAIN-SUFFIX,ccigartehran.com
   - DOMAIN-SUFFIX,celebjihad.com
   - DOMAIN-SUFFIX,celebsroulette.com
-  - DOMAIN-SUFFIX,chadormalusc.com
-  - DOMAIN-SUFFIX,championat.com
+  - DOMAIN-SUFFIX,cgtrade.com
+  - DOMAIN-SUFFIX,chabokan.net
+  - DOMAIN-SUFFIX,chamedaniran.com
   - DOMAIN-SUFFIX,changefa.net
   - DOMAIN-SUFFIX,chaparnet.com
   - DOMAIN-SUFFIX,chapmarkets.com
   - DOMAIN-SUFFIX,chapmatin.com
   - DOMAIN-SUFFIX,charismagallery.com
   - DOMAIN-SUFFIX,charkhan.com
-  - DOMAIN-SUFFIX,charkhoyadak.com
+  - DOMAIN-SUFFIX,charmara.shop
   - DOMAIN-SUFFIX,charsoonet.com
   - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chatmate.tv
   - DOMAIN-SUFFIX,chatovod.com
   - DOMAIN-SUFFIX,chavosh.org
   - DOMAIN-SUFFIX,chechilas.com
   - DOMAIN-SUFFIX,checkfresh.com
+  - DOMAIN-SUFFIX,checkporn.cc
   - DOMAIN-SUFFIX,checkupsalamat.com
   - DOMAIN-SUFFIX,cheragh.com
   - DOMAIN-SUFFIX,chess.com
+  - DOMAIN-SUFFIX,chester.run
   - DOMAIN-SUFFIX,chezcathy.com
+  - DOMAIN-SUFFIX,chi1chi.shop
   - DOMAIN-SUFFIX,chibepoosham.com
+  - DOMAIN-SUFFIX,chicken-hatch.com
   - DOMAIN-SUFFIX,chinesepornhot.com
   - DOMAIN-SUFFIX,chit-collection.com
   - DOMAIN-SUFFIX,chitsazan.online
-  - DOMAIN-SUFFIX,choicervoicer.games
-  - DOMAIN-SUFFIX,choothub.com
   - DOMAIN-SUFFIX,chosic.com
   - DOMAIN-SUFFIX,choubkade.com
-  - DOMAIN-SUFFIX,chunkbase.com
-  - DOMAIN-SUFFIX,cigarrtehran.com
-  - DOMAIN-SUFFIX,cinemafreak5.top
+  - DOMAIN-SUFFIX,chywo.com
+  - DOMAIN-SUFFIX,cimalight.co
+  - DOMAIN-SUFFIX,cinema-tika.com
   - DOMAIN-SUFFIX,cinematicket.org
+  - DOMAIN-SUFFIX,cippoint.com
   - DOMAIN-SUFFIX,citizeniran.com
   - DOMAIN-SUFFIX,civilica.com
-  - DOMAIN-SUFFIX,classema.com
   - DOMAIN-SUFFIX,classino.com
-  - DOMAIN-SUFFIX,classplus.academy
+  - DOMAIN-SUFFIX,classyshirt.com
+  - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
-  - DOMAIN-SUFFIX,clever.co.com
   - DOMAIN-SUFFIX,clickadu.net
   - DOMAIN-SUFFIX,clinicbrain.com
-  - DOMAIN-SUFFIX,clinicdarman.com
+  - DOMAIN-SUFFIX,clinicnajafi.com
   - DOMAIN-SUFFIX,clinicnoormotahari.com
   - DOMAIN-SUFFIX,cliniczanan.com
   - DOMAIN-SUFFIX,clips4sale.com
   - DOMAIN-SUFFIX,cloudbate.com
   - DOMAIN-SUFFIX,cloudconvert.com
   - DOMAIN-SUFFIX,cloudflare.com
-  - DOMAIN-SUFFIX,cloudharbor.org
   - DOMAIN-SUFFIX,cncyab.com
   - DOMAIN-SUFFIX,cnet.com
-  - DOMAIN-SUFFIX,cnoti.me
-  - DOMAIN-SUFFIX,cobalt.tools
   - DOMAIN-SUFFIX,cocotala.net
-  - DOMAIN-SUFFIX,coinadster.com
+  - DOMAIN-SUFFIX,coingecko.com
   - DOMAIN-SUFFIX,coinglass.com
   - DOMAIN-SUFFIX,coinli.net
+  - DOMAIN-SUFFIX,coinmarketcap.com
   - DOMAIN-SUFFIX,colliderporn.com
-  - DOMAIN-SUFFIX,colorado.edu
+  - DOMAIN-SUFFIX,combatcapitalmarkets.com
+  - DOMAIN-SUFFIX,comicland.org
   - DOMAIN-SUFFIX,comicnon.com
   - DOMAIN-SUFFIX,congress60.org
   - DOMAIN-SUFFIX,continentalhospitals.com
   - DOMAIN-SUFFIX,cooch.tv
   - DOMAIN-SUFFIX,cookpad.com
-  - DOMAIN-SUFFIX,cool18.com
   - DOMAIN-SUFFIX,coomerfans.com
   - DOMAIN-SUFFIX,copilot.com
+  - DOMAIN-SUFFIX,corrodedriveroverfed.com
   - DOMAIN-SUFFIX,cosarpharm.com
   - DOMAIN-SUFFIX,cp.bot
   - DOMAIN-SUFFIX,cpubenchmark.net
+  - DOMAIN-SUFFIX,crazyporn.xxx
   - DOMAIN-SUFFIX,credino.net
+  - DOMAIN-SUFFIX,cricinfo.com
   - DOMAIN-SUFFIX,crmamlak.app
   - DOMAIN-SUFFIX,crn77.com
+  - DOMAIN-SUFFIX,cryptometer.io
   - DOMAIN-SUFFIX,cryptonegar.com
-  - DOMAIN-SUFFIX,csgoskins.gg
-  - DOMAIN-SUFFIX,ctejarat.com
   - DOMAIN-SUFFIX,cums.net
   - DOMAIN-SUFFIX,curlyproshot.com
-  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cutetube.online
   - DOMAIN-SUFFIX,cvbuilder.me
   - DOMAIN-SUFFIX,daal.co
   - DOMAIN-SUFFIX,dabiryab.com
   - DOMAIN-SUFFIX,dadafarin.com
   - DOMAIN-SUFFIX,dadbazar.com
   - DOMAIN-SUFFIX,dadenegar.top
-  - DOMAIN-SUFFIX,dadsoo.com
+  - DOMAIN-SUFFIX,dadhesab.com
+  - DOMAIN-SUFFIX,dadpaya.com
+  - DOMAIN-SUFFIX,dadrose.com
+  - DOMAIN-SUFFIX,daewoomarket.com
   - DOMAIN-SUFFIX,dafont.com
   - DOMAIN-SUFFIX,daftardastak.com
+  - DOMAIN-SUFFIX,dalfak.com
+  - DOMAIN-SUFFIX,dalyfeds.com
+  - DOMAIN-SUFFIX,damatajhiz.com
   - DOMAIN-SUFFIX,damirco.com
   - DOMAIN-SUFFIX,damkala.com
   - DOMAIN-SUFFIX,damplips.com
-  - DOMAIN-SUFFIX,danaban.net
   - DOMAIN-SUFFIX,danayan.broker
   - DOMAIN-SUFFIX,dancebet.io
-  - DOMAIN-SUFFIX,dancito23.shop
   - DOMAIN-SUFFIX,dandanet.com
+  - DOMAIN-SUFFIX,dandymode.com
   - DOMAIN-SUFFIX,daneshfarm.com
-  - DOMAIN-SUFFIX,daneshjooyar.com
   - DOMAIN-SUFFIX,daneshkar.net
   - DOMAIN-SUFFIX,daneshland.com
   - DOMAIN-SUFFIX,daneshpaz.top
-  - DOMAIN-SUFFIX,danielleeiran.com
+  - DOMAIN-SUFFIX,daneshyari.com
   - DOMAIN-SUFFIX,danyaar.com
-  - DOMAIN-SUFFIX,darakud.com
   - DOMAIN-SUFFIX,daramet.com
+  - DOMAIN-SUFFIX,darayadak.com
+  - DOMAIN-SUFFIX,dargahileather.com
   - DOMAIN-SUFFIX,darkgamess.com
   - DOMAIN-SUFFIX,darknessporn.com
   - DOMAIN-SUFFIX,darmaneto.com
   - DOMAIN-SUFFIX,darmankade.com
   - DOMAIN-SUFFIX,darmankala.com
   - DOMAIN-SUFFIX,darnoshop.com
-  - DOMAIN-SUFFIX,darochi.com
   - DOMAIN-SUFFIX,darokhanechi.com
-  - DOMAIN-SUFFIX,daromaroo.com
   - DOMAIN-SUFFIX,daroo.center
+  - DOMAIN-SUFFIX,darooboom.com
+  - DOMAIN-SUFFIX,daroog.com
   - DOMAIN-SUFFIX,daroohelp.com
   - DOMAIN-SUFFIX,daroohome.com
   - DOMAIN-SUFFIX,darookhaneonline.com
-  - DOMAIN-SUFFIX,daroolife.com
   - DOMAIN-SUFFIX,daroopost.com
+  - DOMAIN-SUFFIX,darschi.com
   - DOMAIN-SUFFIX,darsoone.com
   - DOMAIN-SUFFIX,darukade.com
   - DOMAIN-SUFFIX,darutamin.com
-  - DOMAIN-SUFFIX,darvishmusic.com
   - DOMAIN-SUFFIX,daryagold.com
   - DOMAIN-SUFFIX,dast2book.com
-  - DOMAIN-SUFFIX,data18.com
-  - DOMAIN-SUFFIX,datesforyou.net
+  - DOMAIN-SUFFIX,dastaneman.com
   - DOMAIN-SUFFIX,datisnetwork.com
   - DOMAIN-SUFFIX,davacity.com
   - DOMAIN-SUFFIX,davapeyk.com
-  - DOMAIN-SUFFIX,davarmelody.com
-  - DOMAIN-SUFFIX,davatkade.com
   - DOMAIN-SUFFIX,dayamooz.com
+  - DOMAIN-SUFFIX,dayanshop.com
   - DOMAIN-SUFFIX,dayanzarf.com
-  - DOMAIN-SUFFIX,ddogrm.com
   - DOMAIN-SUFFIX,deckshop.pro
   - DOMAIN-SUFFIX,decochid.com
+  - DOMAIN-SUFFIX,decon-st-john.com
   - DOMAIN-SUFFIX,deekjdsg-9q87vb3p.org
   - DOMAIN-SUFFIX,deepseek.com
   - DOMAIN-SUFFIX,deezer.com
-  - DOMAIN-SUFFIX,defendonlineprivacy.com
+  - DOMAIN-SUFFIX,defacto.com.tr
   - DOMAIN-SUFFIX,dehkadehprotein.com
   - DOMAIN-SUFFIX,dehkhodaedu.com
-  - DOMAIN-SUFFIX,delamaris.de
+  - DOMAIN-SUFFIX,delaram-hospital.com
+  - DOMAIN-SUFFIX,delavaa.com
   - DOMAIN-SUFFIX,delbar.top
   - DOMAIN-SUFFIX,delgarm.com
-  - DOMAIN-SUFFIX,delsamusic.com
-  - DOMAIN-SUFFIX,delta-executor.com
+  - DOMAIN-SUFFIX,delino.com
   - DOMAIN-SUFFIX,deluxeglamour.com
-  - DOMAIN-SUFFIX,denizetc.com
-  - DOMAIN-SUFFIX,deniztowel.com
   - DOMAIN-SUFFIX,derama.tv
   - DOMAIN-SUFFIX,desikamababa.com
+  - DOMAIN-SUFFIX,desktophut.com
   - DOMAIN-SUFFIX,destinyporn.com
+  - DOMAIN-SUFFIX,dextools.io
   - DOMAIN-SUFFIX,dgshahr.com
+  - DOMAIN-SUFFIX,diakosoren.com
   - DOMAIN-SUFFIX,diamond-land.org
+  - DOMAIN-SUFFIX,diamondmeson.com
   - DOMAIN-SUFFIX,dibakids.com
   - DOMAIN-SUFFIX,dibasmusic.com
+  - DOMAIN-SUFFIX,dicato.net
+  - DOMAIN-SUFFIX,didar24.com
   - DOMAIN-SUFFIX,didarejan.com
-  - DOMAIN-SUFFIX,didnegar.com
   - DOMAIN-SUFFIX,didogram.com
-  - DOMAIN-SUFFIX,didpress.com
   - DOMAIN-SUFFIX,dieselyaran.com
   - DOMAIN-SUFFIX,digen.ai
   - DOMAIN-SUFFIX,digiato.com
   - DOMAIN-SUFFIX,digiattar.com
   - DOMAIN-SUFFIX,digibaft.com
   - DOMAIN-SUFFIX,digibookshahr.com
-  - DOMAIN-SUFFIX,digidaroo.org
-  - DOMAIN-SUFFIX,digidavat.com
   - DOMAIN-SUFFIX,digidollar.org
   - DOMAIN-SUFFIX,digikala.com
   - DOMAIN-SUFFIX,digikalajet.com
-  - DOMAIN-SUFFIX,digimark-ai.com
   - DOMAIN-SUFFIX,digimoviez.com
-  - DOMAIN-SUFFIX,diginoy.com
-  - DOMAIN-SUFFIX,digipezeshk.com
   - DOMAIN-SUFFIX,digipharma.org
+  - DOMAIN-SUFFIX,digipouya.com
+  - DOMAIN-SUFFIX,digisaul.com
   - DOMAIN-SUFFIX,digishimi.com
   - DOMAIN-SUFFIX,digivam.app
+  - DOMAIN-SUFFIX,digiwatchgallery.com
   - DOMAIN-SUFFIX,digizargar.com
   - DOMAIN-SUFFIX,dikgames.com
-  - DOMAIN-SUFFIX,dingcenter.com
-  - DOMAIN-SUFFIX,dirtydoglinks.com
+  - DOMAIN-SUFFIX,diskwala.com
   - DOMAIN-SUFFIX,divabon.com
-  - DOMAIN-SUFFIX,divar.news
   - DOMAIN-SUFFIX,divxland.org
+  - DOMAIN-SUFFIX,dizoland.com
   - DOMAIN-SUFFIX,djketab.com
-  - DOMAIN-SUFFIX,dlfox.com
-  - DOMAIN-SUFFIX,dnevnik.ru
+  - DOMAIN-SUFFIX,dlpsgame.com
+  - DOMAIN-SUFFIX,dlremix.com
+  - DOMAIN-SUFFIX,dlsite.com
   - DOMAIN-SUFFIX,doa786.com
   - DOMAIN-SUFFIX,doashafa.com
-  - DOMAIN-SUFFIX,doctorabad.com
+  - DOMAIN-SUFFIX,dobeikuchulu.com
+  - DOMAIN-SUFFIX,doctor-ardebil.com
   - DOMAIN-SUFFIX,doctorbaghban.com
   - DOMAIN-SUFFIX,doctoreto.com
   - DOMAIN-SUFFIX,doctorkhosravi.com
   - DOMAIN-SUFFIX,doctorneshimangah.com
-  - DOMAIN-SUFFIX,doctorshahrestani.com
+  - DOMAIN-SUFFIX,doctorsanj.com
   - DOMAIN-SUFFIX,dogepick.io
   - DOMAIN-SUFFIX,dokhanmarket4.com
-  - DOMAIN-SUFFIX,dokhanseven12.com
+  - DOMAIN-SUFFIX,dola.com
   - DOMAIN-SUFFIX,dollerx.com
   - DOMAIN-SUFFIX,dongtaiwang.com
+  - DOMAIN-SUFFIX,donoghte.com
+  - DOMAIN-SUFFIX,donsibet.com
   - DOMAIN-SUFFIX,donya-e-eqtesad.com
-  - DOMAIN-SUFFIX,donyayekhodro.com
+  - DOMAIN-SUFFIX,donyayemokamel.com
   - DOMAIN-SUFFIX,donyayeserial-new1.top
-  - DOMAIN-SUFFIX,dopalbox.com
-  - DOMAIN-SUFFIX,doprax.com
+  - DOMAIN-SUFFIX,doostihaa.com
+  - DOMAIN-SUFFIX,dopabit.com
   - DOMAIN-SUFFIX,dorar-aliraq.net
   - DOMAIN-SUFFIX,doratico.com
   - DOMAIN-SUFFIX,dornaplus.github.io
+  - DOMAIN-SUFFIX,dornasharifi.com
+  - DOMAIN-SUFFIX,dornatv.com
   - DOMAIN-SUFFIX,dotabuff.com
+  - DOMAIN-SUFFIX,dotomarket1.com
+  - DOMAIN-SUFFIX,dotomarkets.com
   - DOMAIN-SUFFIX,doukhtbartar.com
-  - DOMAIN-SUFFIX,dourkhiz.com
   - DOMAIN-SUFFIX,doushizeh.com
-  - DOMAIN-SUFFIX,downloadha.com
+  - DOMAIN-SUFFIX,dovaj.com
+  - DOMAIN-SUFFIX,downloadfiilm.co
   - DOMAIN-SUFFIX,downsub.com
+  - DOMAIN-SUFFIX,dpex.co
   - DOMAIN-SUFFIX,dr-baghaei.com
   - DOMAIN-SUFFIX,dr-ghavami.com
-  - DOMAIN-SUFFIX,dr-javanmard.com
   - DOMAIN-SUFFIX,dr-nassermalekpour.com
   - DOMAIN-SUFFIX,dr-rezanaderi.com
   - DOMAIN-SUFFIX,dr-roshani.com
-  - DOMAIN-SUFFIX,drbazii.com
-  - DOMAIN-SUFFIX,drdanyali.com
+  - DOMAIN-SUFFIX,dralirezakhadivi.com
   - DOMAIN-SUFFIX,drdarvishpour.com
   - DOMAIN-SUFFIX,drdelshadfoundation.com
-  - DOMAIN-SUFFIX,dream-singles.com
-  - DOMAIN-SUFFIX,dreamstime.com
+  - DOMAIN-SUFFIX,drentezari.com
   - DOMAIN-SUFFIX,drfarazmand.com
-  - DOMAIN-SUFFIX,drfarnazmohamedi.com
   - DOMAIN-SUFFIX,drfarzadclinic.com
+  - DOMAIN-SUFFIX,drfit.club
+  - DOMAIN-SUFFIX,drfori.com
   - DOMAIN-SUFFIX,drforogh.com
-  - DOMAIN-SUFFIX,drhajiha.com
   - DOMAIN-SUFFIX,drhast.com
   - DOMAIN-SUFFIX,drhosseinziaei.com
   - DOMAIN-SUFFIX,drhsnajafi.com
   - DOMAIN-SUFFIX,dribbble.com
-  - DOMAIN-SUFFIX,drkouhi.clinic
   - DOMAIN-SUFFIX,drmahdighazi.com
+  - DOMAIN-SUFFIX,drmakh.com
   - DOMAIN-SUFFIX,drman.net
   - DOMAIN-SUFFIX,drmarashizadeh.com
   - DOMAIN-SUFFIX,drmehrban.com
-  - DOMAIN-SUFFIX,drmezaj.com
+  - DOMAIN-SUFFIX,drmehrnushamiri.com
   - DOMAIN-SUFFIX,drmirsadeghi.com
   - DOMAIN-SUFFIX,drmmansoori.com
   - DOMAIN-SUFFIX,drmotori.com
   - DOMAIN-SUFFIX,drnamdari.com
   - DOMAIN-SUFFIX,droidtutors.com
+  - DOMAIN-SUFFIX,drom.ru
+  - DOMAIN-SUFFIX,drrafati.com
   - DOMAIN-SUFFIX,drrowghani.com
   - DOMAIN-SUFFIX,drsaeedi.com
-  - DOMAIN-SUFFIX,drsarabehravan.com
+  - DOMAIN-SUFFIX,drsaina.com
+  - DOMAIN-SUFFIX,drsarvi.com
+  - DOMAIN-SUFFIX,drsharifi-lab.com
   - DOMAIN-SUFFIX,dryadaki.com
-  - DOMAIN-SUFFIX,dryazdianpharmacy.com
   - DOMAIN-SUFFIX,dubicars.com
   - DOMAIN-SUFFIX,dubizzle.com
-  - DOMAIN-SUFFIX,duck.ai
-  - DOMAIN-SUFFIX,dumpor.io
+  - DOMAIN-SUFFIX,duckduckgo.com
   - DOMAIN-SUFFIX,dw.com
+  - DOMAIN-SUFFIX,dzen.ru
   - DOMAIN-SUFFIX,e-estekhdam.com
   - DOMAIN-SUFFIX,e-hentai.org
   - DOMAIN-SUFFIX,ea.com
-  - DOMAIN-SUFFIX,eastcool.com
   - DOMAIN-SUFFIX,easyhomescreen.com
   - DOMAIN-SUFFIX,eatcells.com
   - DOMAIN-SUFFIX,eatemadkala.com
+  - DOMAIN-SUFFIX,eazarbar.org
   - DOMAIN-SUFFIX,ebay.co.uk
   - DOMAIN-SUFFIX,ebiano.com
   - DOMAIN-SUFFIX,ebidar.com
+  - DOMAIN-SUFFIX,ecco.com
   - DOMAIN-SUFFIX,echomusic.app
-  - DOMAIN-SUFFIX,echstyle.com
   - DOMAIN-SUFFIX,ecokhavand.com
-  - DOMAIN-SUFFIX,edbazar.com
-  - DOMAIN-SUFFIX,edgivodelivo.com
   - DOMAIN-SUFFIX,edisonkala.com
+  - DOMAIN-SUFFIX,educaplay.com
+  - DOMAIN-SUFFIX,ef90.xyz
   - DOMAIN-SUFFIX,eghamat24.com
-  - DOMAIN-SUFFIX,eghlimeh.com
   - DOMAIN-SUFFIX,eghtesadnews.com
   - DOMAIN-SUFFIX,eghtesadonline.com
-  - DOMAIN-SUFFIX,egysex6.com
+  - DOMAIN-SUFFIX,eghtesadran.com
   - DOMAIN-SUFFIX,ehbina.com
-  - DOMAIN-SUFFIX,ehsishoes.com
   - DOMAIN-SUFFIX,eitaa.com
-  - DOMAIN-SUFFIX,ekeepa.co
-  - DOMAIN-SUFFIX,elaroz.com
-  - DOMAIN-SUFFIX,eldorado.gg
-  - DOMAIN-SUFFIX,elevenlabs.io
   - DOMAIN-SUFFIX,elgoog.im
+  - DOMAIN-SUFFIX,elhamirani.com
   - DOMAIN-SUFFIX,elicaelectric.com
-  - DOMAIN-SUFFIX,elinorboutique.com
   - DOMAIN-SUFFIX,elipoosh.com
-  - DOMAIN-SUFFIX,elita-cosmetic.com
   - DOMAIN-SUFFIX,elizehshop.com
   - DOMAIN-SUFFIX,elsevier.com
-  - DOMAIN-SUFFIX,elswan.com
-  - DOMAIN-SUFFIX,elvinabag.com
-  - DOMAIN-SUFFIX,emamiclinic.com
   - DOMAIN-SUFFIX,emamraoof.com
   - DOMAIN-SUFFIX,emiliie.com
   - DOMAIN-SUFFIX,emofid.com
-  - DOMAIN-SUFFIX,emojicombos.com
   - DOMAIN-SUFFIX,emojidb.org
   - DOMAIN-SUFFIX,empratour.com
-  - DOMAIN-SUFFIX,en-thunderscans.com
+  - DOMAIN-SUFFIX,emrewards.world
+  - DOMAIN-SUFFIX,emroozahan.com
+  - DOMAIN-SUFFIX,emroozkojaberim.com
   - DOMAIN-SUFFIX,endline912.com
+  - DOMAIN-SUFFIX,endmood.com
+  - DOMAIN-SUFFIX,enekaasshop.com
   - DOMAIN-SUFFIX,energysportstore.com
   - DOMAIN-SUFFIX,enkeshaf.com
-  - DOMAIN-SUFFIX,ensabz.com
-  - DOMAIN-SUFFIX,entekhabcenter.com
-  - DOMAIN-SUFFIX,entekhabclick.com
-  - DOMAIN-SUFFIX,entekhabeman.com
-  - DOMAIN-SUFFIX,entekhabgroup.com
-  - DOMAIN-SUFFIX,entekhabreshte.com
-  - DOMAIN-SUFFIX,entekhabrooz.com
-  - DOMAIN-SUFFIX,entrywarden.com
+  - DOMAIN-SUFFIX,eonvpn.com
   - DOMAIN-SUFFIX,epersianhotel.com
   - DOMAIN-SUFFIX,epicgames.com
+  - DOMAIN-SUFFIX,eplanetbrokers.com
+  - DOMAIN-SUFFIX,eplanetbrokers.net
   - DOMAIN-SUFFIX,eporner.com
-  - DOMAIN-SUFFIX,erepublik.com
-  - DOMAIN-SUFFIX,erfancyclet.com
   - DOMAIN-SUFFIX,erfanhalghehacademy.com
-  - DOMAIN-SUFFIX,ericmode.com
+  - DOMAIN-SUFFIX,erfanwatch.com
   - DOMAIN-SUFFIX,erome.com
   - DOMAIN-SUFFIX,erome.tv
+  - DOMAIN-SUFFIX,eroprofile.com
   - DOMAIN-SUFFIX,erosberry.com
-  - DOMAIN-SUFFIX,erothots.co
   - DOMAIN-SUFFIX,eroticbeauties.net
-  - DOMAIN-SUFFIX,errante.net
+  - DOMAIN-SUFFIX,erotikfilme.fun
   - DOMAIN-SUFFIX,ershaco.com
   - DOMAIN-SUFFIX,esfahanahan.com
+  - DOMAIN-SUFFIX,eshgheabadi.com
+  - DOMAIN-SUFFIX,eshgheabadi.org
   - DOMAIN-SUFFIX,eshraghbook.com
+  - DOMAIN-SUFFIX,estelam24.com
   - DOMAIN-SUFFIX,estelamonline.net
-  - DOMAIN-SUFFIX,etemadonline.com
-  - DOMAIN-SUFFIX,etemadyadak.com
+  - DOMAIN-SUFFIX,estelamplus.net
+  - DOMAIN-SUFFIX,etebarkala.com
   - DOMAIN-SUFFIX,etfbaz.com
-  - DOMAIN-SUFFIX,euronews.com
+  - DOMAIN-SUFFIX,evarashop.com
   - DOMAIN-SUFFIX,evexxx.com
   - DOMAIN-SUFFIX,evogenir.com
-  - DOMAIN-SUFFIX,ex4ir.net
   - DOMAIN-SUFFIX,example.com
-  - DOMAIN-SUFFIX,excoino.com
-  - DOMAIN-SUFFIX,exeporn.net
   - DOMAIN-SUFFIX,exhentai.org
-  - DOMAIN-SUFFIX,exhibitionmakers.com
   - DOMAIN-SUFFIX,exiraz.com
   - DOMAIN-SUFFIX,exirbroker.com
   - DOMAIN-SUFFIX,exircenterclinic.com
-  - DOMAIN-SUFFIX,expertsphp.com
+  - DOMAIN-SUFFIX,exonyx.com
   - DOMAIN-SUFFIX,exporntoons.net
-  - DOMAIN-SUFFIX,extreme-walls.com
+  - DOMAIN-SUFFIX,expressvpn.com
   - DOMAIN-SUFFIX,ezgif.com
   - DOMAIN-SUFFIX,ezy.company
-  - DOMAIN-SUFFIX,f-droid.org
-  - DOMAIN-SUFFIX,f1iran.com
-  - DOMAIN-SUFFIX,f295.com
   - DOMAIN-SUFFIX,f2mb.top
   - DOMAIN-SUFFIX,f2mede.top
   - DOMAIN-SUFFIX,f2medi.top
-  - DOMAIN-SUFFIX,f2mflix.top
   - DOMAIN-SUFFIX,f2mgo.top
   - DOMAIN-SUFFIX,f2mhd.top
+  - DOMAIN-SUFFIX,f2mp.top
+  - DOMAIN-SUFFIX,f2mplay.top
   - DOMAIN-SUFFIX,f2mtv.top
   - DOMAIN-SUFFIX,f2mx.top
+  - DOMAIN-SUFFIX,faalhoosh.com
   - DOMAIN-SUFFIX,faaltarin.com
-  - DOMAIN-SUFFIX,fabswingers.com
   - DOMAIN-SUFFIX,facebook.com
-  - DOMAIN-SUFFIX,faceit.com
-  - DOMAIN-SUFFIX,fadiashop.com
+  - DOMAIN-SUFFIX,facecheck.id
+  - DOMAIN-SUFFIX,facesearch.net
   - DOMAIN-SUFFIX,fafait.net
   - DOMAIN-SUFFIX,falehafez.org
   - DOMAIN-SUFFIX,falnic.com
+  - DOMAIN-SUFFIX,famcocorp.com
   - DOMAIN-SUFFIX,familyporner.com
+  - DOMAIN-SUFFIX,familypornhd.com
   - DOMAIN-SUFFIX,fanfiction.net
+  - DOMAIN-SUFFIX,fantasymezon.shop
   - DOMAIN-SUFFIX,fap-nation.com
-  - DOMAIN-SUFFIX,fapello.com
   - DOMAIN-SUFFIX,faphouse.com
+  - DOMAIN-SUFFIX,faplane.com
   - DOMAIN-SUFFIX,fapnut.net
   - DOMAIN-SUFFIX,farabimedlab.com
-  - DOMAIN-SUFFIX,farachart.com
+  - DOMAIN-SUFFIX,faraboom.co
   - DOMAIN-SUFFIX,faradars.org
-  - DOMAIN-SUFFIX,faramember.com
   - DOMAIN-SUFFIX,faramoallem.com
   - DOMAIN-SUFFIX,fararu.com
   - DOMAIN-SUFFIX,faraz.io
   - DOMAIN-SUFFIX,fardabin.top
+  - DOMAIN-SUFFIX,fardacoin.com
   - DOMAIN-SUFFIX,fardadgroup.com
   - DOMAIN-SUFFIX,fardayeeghtesad.com
-  - DOMAIN-SUFFIX,fardisfilm.com
   - DOMAIN-SUFFIX,fardislab.com
   - DOMAIN-SUFFIX,farhad-exchange.com
-  - DOMAIN-SUFFIX,farhadai.com
-  - DOMAIN-SUFFIX,farimaneh.com
   - DOMAIN-SUFFIX,farjadgroup.com
+  - DOMAIN-SUFFIX,farredaneshlab.com
   - DOMAIN-SUFFIX,farsad.net
-  - DOMAIN-SUFFIX,farsiplex.com
+  - DOMAIN-SUFFIX,farsbar.org
+  - DOMAIN-SUFFIX,farshchin.com
   - DOMAIN-SUFFIX,farsroid.com
-  - DOMAIN-SUFFIX,farvardinhoney.com
-  - DOMAIN-SUFFIX,farzanmarandi.com
   - DOMAIN-SUFFIX,fast.com
   - DOMAIN-SUFFIX,fastdic.com
   - DOMAIN-SUFFIX,fastdl.app
+  - DOMAIN-SUFFIX,faucetpay.io
   - DOMAIN-SUFFIX,favstor.com
-  - DOMAIN-SUFFIX,fawanews.sc
-  - DOMAIN-SUFFIX,fazeliacademy.com
   - DOMAIN-SUFFIX,fc-perspolis.com
   - DOMAIN-SUFFIX,fdating.com
   - DOMAIN-SUFFIX,fdown.net
+  - DOMAIN-SUFFIX,feedtofap.com
   - DOMAIN-SUFFIX,femdomvc.com
   - DOMAIN-SUFFIX,fenjoonstore.com
+  - DOMAIN-SUFFIX,fereshtesafaei.com
+  - DOMAIN-SUFFIX,ferfere.com
   - DOMAIN-SUFFIX,fflivegame.com
   - DOMAIN-SUFFIX,fhchannel.com
-  - DOMAIN-SUFFIX,fidaarayeshi.com
   - DOMAIN-SUFFIX,fidaroil.com
   - DOMAIN-SUFFIX,fide.com
+  - DOMAIN-SUFFIX,fidilio.com
+  - DOMAIN-SUFFIX,fifa90.org
+  - DOMAIN-SUFFIX,figma.com
   - DOMAIN-SUFFIX,fikfap.com
+  - DOMAIN-SUFFIX,filecoster.com
+  - DOMAIN-SUFFIX,fileink.com
   - DOMAIN-SUFFIX,filemoon.org
   - DOMAIN-SUFFIX,filimo.com
   - DOMAIN-SUFFIX,filimo.school
+  - DOMAIN-SUFFIX,film2mv.top
   - DOMAIN-SUFFIX,film2my.top
-  - DOMAIN-SUFFIX,filmazon.host
   - DOMAIN-SUFFIX,filmfreeway.com
   - DOMAIN-SUFFIX,filmnudes.com
   - DOMAIN-SUFFIX,filmyar.net
+  - DOMAIN-SUFFIX,find247hub.com
   - DOMAIN-SUFFIX,findfastdate.com
+  - DOMAIN-SUFFIX,fiorella-shop.com
   - DOMAIN-SUFFIX,firefox.com
+  - DOMAIN-SUFFIX,fireops.io
   - DOMAIN-SUFFIX,firouzeh.com
+  - DOMAIN-SUFFIX,firouzeh.gallery
   - DOMAIN-SUFFIX,fitgirl-repacks.site
   - DOMAIN-SUFFIX,fitshowsport.com
   - DOMAIN-SUFFIX,fj-ios.com
   - DOMAIN-SUFFIX,flashkhor.com
   - DOMAIN-SUFFIX,flashscore.co.uk
   - DOMAIN-SUFFIX,flashscore.com
-  - DOMAIN-SUFFIX,flashscore.info
-  - DOMAIN-SUFFIX,flaticon.com
+  - DOMAIN-SUFFIX,floor796.com
+  - DOMAIN-SUFFIX,flycricket.io
+  - DOMAIN-SUFFIX,flynow24.com
   - DOMAIN-SUFFIX,flzios.com
-  - DOMAIN-SUFFIX,fndk.cloud
-  - DOMAIN-SUFFIX,fndkai.com
-  - DOMAIN-SUFFIX,foodfaast.com
+  - DOMAIN-SUFFIX,fngml.com
+  - DOMAIN-SUFFIX,followergir.com
   - DOMAIN-SUFFIX,foodkeys.com
-  - DOMAIN-SUFFIX,foodmaz.com
-  - DOMAIN-SUFFIX,fooladiranian.com
   - DOMAIN-SUFFIX,footba11.co
+  - DOMAIN-SUFFIX,football-tehran.com
   - DOMAIN-SUFFIX,footballi.net
   - DOMAIN-SUFFIX,footstockings.com
+  - DOMAIN-SUFFIX,forcedcinema.net
+  - DOMAIN-SUFFIX,foreca.com
   - DOMAIN-SUFFIX,forexfactory.com
   - DOMAIN-SUFFIX,formafzar.com
-  - DOMAIN-SUFFIX,foxnxx.com
   - DOMAIN-SUFFIX,fpo.xxx
+  - DOMAIN-SUFFIX,freakyhomemade.com
   - DOMAIN-SUFFIX,free-bonk.com
-  - DOMAIN-SUFFIX,free.ai
+  - DOMAIN-SUFFIX,freeadultcomix.com
   - DOMAIN-SUFFIX,freeconvert.com
-  - DOMAIN-SUFFIX,freedot.info
-  - DOMAIN-SUFFIX,freelitecoin.online
   - DOMAIN-SUFFIX,freemeteo.com
   - DOMAIN-SUFFIX,freeones.com
   - DOMAIN-SUFFIX,freepornfreesex.com
   - DOMAIN-SUFFIX,freepornvideo.sex
+  - DOMAIN-SUFFIX,freepropfirm.com
   - DOMAIN-SUFFIX,freesat.co
+  - DOMAIN-SUFFIX,freshsexvideos.com
+  - DOMAIN-SUFFIX,frhiys.com
   - DOMAIN-SUFFIX,fromcinema.com
   - DOMAIN-SUFFIX,ftb2.xyz
   - DOMAIN-SUFFIX,fuckmoral.com
   - DOMAIN-SUFFIX,fujav.com
   - DOMAIN-SUFFIX,fullito.com
-  - DOMAIN-SUFFIX,fullpornxxx.net
   - DOMAIN-SUFFIX,fullvideos.to
   - DOMAIN-SUFFIX,fullvideosporn.com
   - DOMAIN-SUFFIX,funbet24.com
   - DOMAIN-SUFFIX,fundednext.com
+  - DOMAIN-SUFFIX,fundex24.com
   - DOMAIN-SUFFIX,funhaven.xyz
   - DOMAIN-SUFFIX,fuq.com
-  - DOMAIN-SUFFIX,fuqqt.com
   - DOMAIN-SUFFIX,furaffinity.net
+  - DOMAIN-SUFFIX,fut.gg
   - DOMAIN-SUFFIX,futaigratis.com
   - DOMAIN-SUFFIX,futbol11.com
-  - DOMAIN-SUFFIX,fxmetagold.com
-  - DOMAIN-SUFFIX,fxpornhd.com
   - DOMAIN-SUFFIX,fyptt.to
-  - DOMAIN-SUFFIX,g-runmotor.com
-  - DOMAIN-SUFFIX,gadgetnews.net
-  - DOMAIN-SUFFIX,gahvarak.com
   - DOMAIN-SUFFIX,gaijin.net
   - DOMAIN-SUFFIX,galaxyartio.com
-  - DOMAIN-SUFFIX,gallery-delaram.com
   - DOMAIN-SUFFIX,gallerykhorshid2.com
-  - DOMAIN-SUFFIX,gallerysoroush.com
-  - DOMAIN-SUFFIX,gamaloop.com
-  - DOMAIN-SUFFIX,gamario.com
-  - DOMAIN-SUFFIX,gamas20.com
+  - DOMAIN-SUFFIX,gallerynaderi.com
+  - DOMAIN-SUFFIX,gamafars.com
+  - DOMAIN-SUFFIX,gamebanana.com
   - DOMAIN-SUFFIX,gamedub.net
   - DOMAIN-SUFFIX,gameeroid.com
   - DOMAIN-SUFFIX,gamefa.com
+  - DOMAIN-SUFFIX,gamejolt.com
   - DOMAIN-SUFFIX,gamekillerapp.com
-  - DOMAIN-SUFFIX,gamespot.com
+  - DOMAIN-SUFFIX,gamespotrasht.com
   - DOMAIN-SUFFIX,gamesub.net
-  - DOMAIN-SUFFIX,gandishop.com
   - DOMAIN-SUFFIX,gandomi95.com
-  - DOMAIN-SUFFIX,ganje.net
+  - DOMAIN-SUFFIX,gangshirt.com
+  - DOMAIN-SUFFIX,ganjinegallery.com
   - DOMAIN-SUFFIX,ganjnama.com
   - DOMAIN-SUFFIX,ganjoor.net
   - DOMAIN-SUFFIX,gap.im
-  - DOMAIN-SUFFIX,gap3xy.com
   - DOMAIN-SUFFIX,gapgpt.app
-  - DOMAIN-SUFFIX,gayporn.com
   - DOMAIN-SUFFIX,gayporno.fm
   - DOMAIN-SUFFIX,gayteam.club
   - DOMAIN-SUFFIX,gbaz.me
+  - DOMAIN-SUFFIX,gbtmarket.com
   - DOMAIN-SUFFIX,gdz-raketa.ru
+  - DOMAIN-SUFFIX,gdz.ru
   - DOMAIN-SUFFIX,geckoterminal.com
-  - DOMAIN-SUFFIX,gedecomix.com
   - DOMAIN-SUFFIX,gemini.google
+  - DOMAIN-SUFFIX,generalsmode.com
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,gerdo.pro
-  - DOMAIN-SUFFIX,gerdookade.com
   - DOMAIN-SUFFIX,gesage.org
-  - DOMAIN-SUFFIX,getgas.world
   - DOMAIN-SUFFIX,getmodsapk.com
-  - DOMAIN-SUFFIX,getxh.live
-  - DOMAIN-SUFFIX,ghabnaab.com
+  - DOMAIN-SUFFIX,getzoop.com
+  - DOMAIN-SUFFIX,geygetpro.com
   - DOMAIN-SUFFIX,ghabzino.com
-  - DOMAIN-SUFFIX,ghaemiyeh.com
+  - DOMAIN-SUFFIX,ghadyani.org
+  - DOMAIN-SUFFIX,ghalamchi.co
   - DOMAIN-SUFFIX,ghatreh.com
   - DOMAIN-SUFFIX,ghazalak.com
   - DOMAIN-SUFFIX,ghesticlub.com
-  - DOMAIN-SUFFIX,gholhak-lab.net
-  - DOMAIN-SUFFIX,ghorany.com
-  - DOMAIN-SUFFIX,ghorbaghe.com
-  - DOMAIN-SUFFIX,giahine.com
+  - DOMAIN-SUFFIX,ghestio.com
+  - DOMAIN-SUFFIX,ghestivar.com
+  - DOMAIN-SUFFIX,gheymat.live
+  - DOMAIN-SUFFIX,gholombe16.com
+  - DOMAIN-SUFFIX,gifkart.com
   - DOMAIN-SUFFIX,gig.services
-  - DOMAIN-SUFFIX,gil-mode.com
   - DOMAIN-SUFFIX,gilanito.com
-  - DOMAIN-SUFFIX,girlswithmuscle.com
+  - DOMAIN-SUFFIX,gilegolll.com
+  - DOMAIN-SUFFIX,gilobama.com
+  - DOMAIN-SUFFIX,gingerdating.app
+  - DOMAIN-SUFFIX,gishasport.com
+  - DOMAIN-SUFFIX,gismeteo.ru
   - DOMAIN-SUFFIX,gisomusic.com
-  - DOMAIN-SUFFIX,gitarmuzic.com
+  - DOMAIN-SUFFIX,gisooscarf.com
   - DOMAIN-SUFFIX,github.com
-  - DOMAIN-SUFFIX,glosbe.com
-  - DOMAIN-SUFFIX,gogunlocked.com
+  - DOMAIN-SUFFIX,gitlab.com
+  - DOMAIN-SUFFIX,glazingretentionupcoming.com
+  - DOMAIN-SUFFIX,gocharting.com
+  - DOMAIN-SUFFIX,gofile.io
+  - DOMAIN-SUFFIX,gogoldis.com
   - DOMAIN-SUFFIX,goharedirin.com
-  - DOMAIN-SUFFIX,goharsaz.top
   - DOMAIN-SUFFIX,gol.gift
+  - DOMAIN-SUFFIX,golafshan.shop
   - DOMAIN-SUFFIX,golbama.com
+  - DOMAIN-SUFFIX,golbaran.top
   - DOMAIN-SUFFIX,golchindlg76.site
-  - DOMAIN-SUFFIX,goldenmode2.com
+  - DOMAIN-SUFFIX,goldij.com
   - DOMAIN-SUFFIX,goldtag.net
-  - DOMAIN-SUFFIX,golemoon.com
   - DOMAIN-SUFFIX,golerishop.com
   - DOMAIN-SUFFIX,golhaprogram.com
+  - DOMAIN-SUFFIX,golimood.com
   - DOMAIN-SUFFIX,golrang.com
   - DOMAIN-SUFFIX,golsetan.com
   - DOMAIN-SUFFIX,golshad.top
   - DOMAIN-SUFFIX,golvito.com
-  - DOMAIN-SUFFIX,golzar.info
   - DOMAIN-SUFFIX,golzu.com
+  - DOMAIN-SUFFIX,google.ae
   - DOMAIN-SUFFIX,google.com
-  - DOMAIN-SUFFIX,gooyali.com
-  - DOMAIN-SUFFIX,gooyeshinstitute.com
   - DOMAIN-SUFFIX,goranikurdi.com
-  - DOMAIN-SUFFIX,gorecenter.com
+  - DOMAIN-SUFFIX,gosafir.com
+  - DOMAIN-SUFFIX,govahi.online
+  - DOMAIN-SUFFIX,gptyar.com
+  - DOMAIN-SUFFIX,grainporn.com
+  - DOMAIN-SUFFIX,grandbet.club
   - DOMAIN-SUFFIX,greeen-ping.com
   - DOMAIN-SUFFIX,gsharifi.com
-  - DOMAIN-SUFFIX,gugulibook.com
-  - DOMAIN-SUFFIX,gv-cn.com
-  - DOMAIN-SUFFIX,gzingkala.com
+  - DOMAIN-SUFFIX,gsia.gov.af
+  - DOMAIN-SUFFIX,gunsmonitor.com
   - DOMAIN-SUFFIX,haalperfumes.com
   - DOMAIN-SUFFIX,haamimsnekers.com
-  - DOMAIN-SUFFIX,hadafplus.app
+  - DOMAIN-SUFFIX,habashinuts.com
+  - DOMAIN-SUFFIX,hadiseghorbat.com
   - DOMAIN-SUFFIX,hadith.net
   - DOMAIN-SUFFIX,hadithashk.com
-  - DOMAIN-SUFFIX,haghvaran.com
-  - DOMAIN-SUFFIX,hajkaramigold.com
+  - DOMAIN-SUFFIX,hakanmode.com
   - DOMAIN-SUFFIX,hakimbanoo.com
-  - DOMAIN-SUFFIX,hamahang.shop
   - DOMAIN-SUFFIX,hamavayetaraneh.com
+  - DOMAIN-SUFFIX,hamechizdan.com
   - DOMAIN-SUFFIX,hamgamdars.com
   - DOMAIN-SUFFIX,hamhamebotik.com
-  - DOMAIN-SUFFIX,hamidamanishop.com
-  - DOMAIN-SUFFIX,hamimohajer.com
   - DOMAIN-SUFFIX,hamkadeh.com
-  - DOMAIN-SUFFIX,hamkelasi.co
   - DOMAIN-SUFFIX,hampalastik.com
   - DOMAIN-SUFFIX,hamrah-mechanic.com
+  - DOMAIN-SUFFIX,hamrah-teb.com
   - DOMAIN-SUFFIX,hamrah.academy
-  - DOMAIN-SUFFIX,hamrahgold.com
   - DOMAIN-SUFFIX,hamrahsaz.top
-  - DOMAIN-SUFFIX,hamrahtel.com
   - DOMAIN-SUFFIX,hamsadeha.com
   - DOMAIN-SUFFIX,hamtamovie.vu
   - DOMAIN-SUFFIX,hamyar.co
   - DOMAIN-SUFFIX,hamyar.me
   - DOMAIN-SUFFIX,hamyar.net
   - DOMAIN-SUFFIX,hamyargps.com
-  - DOMAIN-SUFFIX,hamyarmod.net
   - DOMAIN-SUFFIX,hamyarnazer.com
   - DOMAIN-SUFFIX,handmadev.com
+  - DOMAIN-SUFFIX,hanime1.me
+  - DOMAIN-SUFFIX,hanimeone.me
   - DOMAIN-SUFFIX,hanimusic.net
   - DOMAIN-SUFFIX,haoyueke.cn
+  - DOMAIN-SUFFIX,happ.su
   - DOMAIN-SUFFIX,happy-porn.com
   - DOMAIN-SUFFIX,harfeakhar.com
-  - DOMAIN-SUFFIX,harfeakhr.org
   - DOMAIN-SUFFIX,harfetaze.com
-  - DOMAIN-SUFFIX,hashemiansilver.com
-  - DOMAIN-SUFFIX,hashtciigar.com
-  - DOMAIN-SUFFIX,hashtpa.ai
-  - DOMAIN-SUFFIX,hashtsigar.com
   - DOMAIN-SUFFIX,hatmipg.com
   - DOMAIN-SUFFIX,hattrick.bet
   - DOMAIN-SUFFIX,hawzah.net
   - DOMAIN-SUFFIX,hazar10.com
+  - DOMAIN-SUFFIX,hazaran.com
   - DOMAIN-SUFFIX,hcioe.org
-  - DOMAIN-SUFFIX,hdaneshjoo.com
+  - DOMAIN-SUFFIX,hdporncomics.org
   - DOMAIN-SUFFIX,hdpornfree.xxx
   - DOMAIN-SUFFIX,hdroom.xxx
   - DOMAIN-SUFFIX,hdsex.org
-  - DOMAIN-SUFFIX,hejabvalasr.com
+  - DOMAIN-SUFFIX,healthydaru.com
+  - DOMAIN-SUFFIX,heathuntter.com
+  - DOMAIN-SUFFIX,hebe.gold
   - DOMAIN-SUFFIX,hekmatgi.com
   - DOMAIN-SUFFIX,hentaiforce.net
+  - DOMAIN-SUFFIX,hentaigasm.com
   - DOMAIN-SUFFIX,hentaihaven.xxx
+  - DOMAIN-SUFFIX,hentaikoche.com
   - DOMAIN-SUFFIX,hentaikun.com
   - DOMAIN-SUFFIX,hentaislayer.net
   - DOMAIN-SUFFIX,herlife.app
   - DOMAIN-SUFFIX,hermeslearn.com
   - DOMAIN-SUFFIX,herminal.com
-  - DOMAIN-SUFFIX,hermoshop.com
   - DOMAIN-SUFFIX,heroero.com
   - DOMAIN-SUFFIX,hesabfa.com
   - DOMAIN-SUFFIX,hesabischool.com
   - DOMAIN-SUFFIX,hesabno.com
   - DOMAIN-SUFFIX,hesabtube.com
   - DOMAIN-SUFFIX,hexdl.com
+  - DOMAIN-SUFFIX,heyvafamily.com
   - DOMAIN-SUFFIX,heyvagroup.com
   - DOMAIN-SUFFIX,heyvalaw.com
   - DOMAIN-SUFFIX,hezarbet.com
-  - DOMAIN-SUFFIX,hezarbingo.com
   - DOMAIN-SUFFIX,hiba.style
   - DOMAIN-SUFFIX,hibook.co
-  - DOMAIN-SUFFIX,higgsfield.ai
   - DOMAIN-SUFFIX,hikvision.center
   - DOMAIN-SUFFIX,hilandbeauty.com
   - DOMAIN-SUFFIX,himalia.co
   - DOMAIN-SUFFIX,hkashani.com
+  - DOMAIN-SUFFIX,hlib.cc
   - DOMAIN-SUFFIX,hm.com
+  - DOMAIN-SUFFIX,hmgstyle.com
   - DOMAIN-SUFFIX,hodhod.com
   - DOMAIN-SUFFIX,hodhodli.com
+  - DOMAIN-SUFFIX,hodhodms.com
   - DOMAIN-SUFFIX,hog.tv
   - DOMAIN-SUFFIX,hoghogh.ai
   - DOMAIN-SUFFIX,hogvids.com
   - DOMAIN-SUFFIX,hojrehshoushtari.com
   - DOMAIN-SUFFIX,holdgently.com
   - DOMAIN-SUFFIX,holiday-tricot.com
-  - DOMAIN-SUFFIX,holoo-amp.com
   - DOMAIN-SUFFIX,holoo13.com
   - DOMAIN-SUFFIX,homeservize.com
+  - DOMAIN-SUFFIX,homestylee.com
   - DOMAIN-SUFFIX,hommershop.com
-  - DOMAIN-SUFFIX,honarfardi.com
+  - DOMAIN-SUFFIX,honar-pars.com
+  - DOMAIN-SUFFIX,honarbazaar.com
   - DOMAIN-SUFFIX,honarmandshopping.com
-  - DOMAIN-SUFFIX,honaryab.top
   - DOMAIN-SUFFIX,hoodehcards.com
-  - DOMAIN-SUFFIX,hoosha.com
+  - DOMAIN-SUFFIX,hoorgold.com
   - DOMAIN-SUFFIX,hooshang.ai
   - DOMAIN-SUFFIX,hooshmine.com
   - DOMAIN-SUFFIX,hormozgan-ceo.com
+  - DOMAIN-SUFFIX,hornybank.com
+  - DOMAIN-SUFFIX,hornystudents.com
   - DOMAIN-SUFFIX,hospitaltehran.com
-  - DOMAIN-SUFFIX,hostdl.com
+  - DOMAIN-SUFFIX,hostdl.co
   - DOMAIN-SUFFIX,hot-sex-tube.com
   - DOMAIN-SUFFIX,hotbet.org
+  - DOMAIN-SUFFIX,hotbet.vip
   - DOMAIN-SUFFIX,hotbetdonya.org
+  - DOMAIN-SUFFIX,hotebonytube.com
   - DOMAIN-SUFFIX,hoteldebitcard.com
-  - DOMAIN-SUFFIX,houshland.com
   - DOMAIN-SUFFIX,howletetis.com
+  - DOMAIN-SUFFIX,howraz.com
   - DOMAIN-SUFFIX,hozehkh.com
+  - DOMAIN-SUFFIX,hpkala.com
+  - DOMAIN-SUFFIX,hpyfeds.com
   - DOMAIN-SUFFIX,hq-sex-tube.com
   - DOMAIN-SUFFIX,hqporner.com
   - DOMAIN-SUFFIX,hqpornero.com
-  - DOMAIN-SUFFIX,hswuo.fun
-  - DOMAIN-SUFFIX,hugesextv.com
+  - DOMAIN-SUFFIX,hsalry.com
+  - DOMAIN-SUFFIX,hsex.men
+  - DOMAIN-SUFFIX,html5funzone.com
+  - DOMAIN-SUFFIX,huangguoai.com
   - DOMAIN-SUFFIX,humtto-caspian.com
-  - DOMAIN-SUFFIX,humttoland.com
+  - DOMAIN-SUFFIX,humttocenter.com
+  - DOMAIN-SUFFIX,humttoiranmall.com
+  - DOMAIN-SUFFIX,humttokaraj.com
+  - DOMAIN-SUFFIX,humttostore.com
   - DOMAIN-SUFFIX,huyamba.name
-  - DOMAIN-SUFFIX,hvmovie.com
   - DOMAIN-SUFFIX,hyperfamili.com
   - DOMAIN-SUFFIX,hyperkaa.com
   - DOMAIN-SUFFIX,hyperkalaswan.com
-  - DOMAIN-SUFFIX,hypermahestan.com
+  - DOMAIN-SUFFIX,hyperkhanegi.com
+  - DOMAIN-SUFFIX,hyperladan.com
   - DOMAIN-SUFFIX,hyperspadana.com
+  - DOMAIN-SUFFIX,hyperstariran.com
   - DOMAIN-SUFFIX,hypnotube.com
   - DOMAIN-SUFFIX,hzrbetvip.com
   - DOMAIN-SUFFIX,hzrbetvp.com
   - DOMAIN-SUFFIX,iafd.com
-  - DOMAIN-SUFFIX,iblaackshop.com
   - DOMAIN-SUFFIX,ibolak.com
   - DOMAIN-SUFFIX,icadacademy.com
   - DOMAIN-SUFFIX,icbar.org
-  - DOMAIN-SUFFIX,icebet.vip
-  - DOMAIN-SUFFIX,icegay.tv
   - DOMAIN-SUFFIX,iceporn.com
-  - DOMAIN-SUFFIX,ichancy100.com
-  - DOMAIN-SUFFIX,ichancy300.com
+  - DOMAIN-SUFFIX,ichancy.com
   - DOMAIN-SUFFIX,ickala.com
   - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,ictcar.com
-  - DOMAIN-SUFFIX,idealween.digital
   - DOMAIN-SUFFIX,idekav.top
-  - DOMAIN-SUFFIX,idrlabs.com
+  - DOMAIN-SUFFIX,idnovin.com
+  - DOMAIN-SUFFIX,ifatechno.com
   - DOMAIN-SUFFIX,ifilo.net
   - DOMAIN-SUFFIX,ijavhd.com
-  - DOMAIN-SUFFIX,ikaatoni.com
   - DOMAIN-SUFFIX,ikcu.com
+  - DOMAIN-SUFFIX,iketab.com
   - DOMAIN-SUFFIX,ilikecomix.com
+  - DOMAIN-SUFFIX,iloveimg.com
+  - DOMAIN-SUFFIX,ilozi.com
   - DOMAIN-SUFFIX,imagefap.com
   - DOMAIN-SUFFIX,imamrezaqom.com
   - DOMAIN-SUFFIX,imanoor.com
+  - DOMAIN-SUFFIX,imantakhfif.com
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,impo.app
   - DOMAIN-SUFFIX,inchand.com
   - DOMAIN-SUFFIX,incodesmile.com
-  - DOMAIN-SUFFIX,independentpersian.com
-  - DOMAIN-SUFFIX,indonesiaporn.monster
   - DOMAIN-SUFFIX,indown.io
   - DOMAIN-SUFFIX,ineed.porn
   - DOMAIN-SUFFIX,inflact.com
   - DOMAIN-SUFFIX,infosaba.com
   - DOMAIN-SUFFIX,injacoin.com
-  - DOMAIN-SUFFIX,injast.city
-  - DOMAIN-SUFFIX,insf.org
+  - DOMAIN-SUFFIX,inporn.vip
+  - DOMAIN-SUFFIX,insecam.org
   - DOMAIN-SUFFIX,insta-stories-viewer.com
   - DOMAIN-SUFFIX,instagram.com
-  - DOMAIN-SUFFIX,instamod.app
   - DOMAIN-SUFFIX,interpals.net
+  - DOMAIN-SUFFIX,interracial.com
+  - DOMAIN-SUFFIX,intitr.net
+  - DOMAIN-SUFFIX,investing.com
   - DOMAIN-SUFFIX,ipleak.net
-  - DOMAIN-SUFFIX,ipooshstore.com
   - DOMAIN-SUFFIX,ipshu.com
-  - DOMAIN-SUFFIX,ipsw.me
   - DOMAIN-SUFFIX,ipuss.tv
+  - DOMAIN-SUFFIX,iqair.com
   - DOMAIN-SUFFIX,ir
+  - DOMAIN-SUFFIX,ir-mo.cfd
+  - DOMAIN-SUFFIX,ir-translate.com
+  - DOMAIN-SUFFIX,ir2fjfj4j.com
+  - DOMAIN-SUFFIX,ir4dhg6di.com
+  - DOMAIN-SUFFIX,ir5gjgfy9k.com
+  - DOMAIN-SUFFIX,iraanbaba.com
   - DOMAIN-SUFFIX,iran-europe.net
   - DOMAIN-SUFFIX,iran-onex.com
   - DOMAIN-SUFFIX,iran-tarot.com
   - DOMAIN-SUFFIX,iran-tejarat.com
-  - DOMAIN-SUFFIX,iranantiq.com
   - DOMAIN-SUFFIX,iranassistance.com
   - DOMAIN-SUFFIX,iranbroker.net
   - DOMAIN-SUFFIX,irancar.care
-  - DOMAIN-SUFFIX,irancellsim.shop
   - DOMAIN-SUFFIX,irancookshop.com
   - DOMAIN-SUFFIX,irancrisisline.org
   - DOMAIN-SUFFIX,irancyclet.com
   - DOMAIN-SUFFIX,iranderakht.com
   - DOMAIN-SUFFIX,iranecar.com
+  - DOMAIN-SUFFIX,iraneconomist.com
   - DOMAIN-SUFFIX,iranelectric.com
+  - DOMAIN-SUFFIX,iranex.cc
   - DOMAIN-SUFFIX,iranfair.com
-  - DOMAIN-SUFFIX,iranfilmi.site
+  - DOMAIN-SUFFIX,iranfencing.org
   - DOMAIN-SUFFIX,iranhamayesh.org
   - DOMAIN-SUFFIX,iranhost.com
+  - DOMAIN-SUFFIX,iranian-style.com
   - DOMAIN-SUFFIX,iranianuk.com
   - DOMAIN-SUFFIX,iranich.com
   - DOMAIN-SUFFIX,iranigem.com
   - DOMAIN-SUFFIX,iranintl.com
   - DOMAIN-SUFFIX,iranmedclub.com
   - DOMAIN-SUFFIX,iranmehrgold.com
-  - DOMAIN-SUFFIX,iranmgs.com
-  - DOMAIN-SUFFIX,iranmine.net
+  - DOMAIN-SUFFIX,iranmobile.org
+  - DOMAIN-SUFFIX,iranmodares.com
   - DOMAIN-SUFFIX,iranmojo.com
-  - DOMAIN-SUFFIX,iranmov.top
   - DOMAIN-SUFFIX,irannezhad.com
-  - DOMAIN-SUFFIX,iranoiljob.com
   - DOMAIN-SUFFIX,iranorthoped.com
   - DOMAIN-SUFFIX,iranous.com
   - DOMAIN-SUFFIX,iranpainclinic.com
+  - DOMAIN-SUFFIX,iranpcp.com
   - DOMAIN-SUFFIX,iranpotk.com
   - DOMAIN-SUFFIX,iranradiator.co
-  - DOMAIN-SUFFIX,iransaatt.com
-  - DOMAIN-SUFFIX,iransampler.com
   - DOMAIN-SUFFIX,iranserver.com
   - DOMAIN-SUFFIX,iranshemsh.com
+  - DOMAIN-SUFFIX,iranskmei.com
   - DOMAIN-SUFFIX,iranstatis.com
-  - DOMAIN-SUFFIX,iranswimmers.com
+  - DOMAIN-SUFFIX,iransunlight.com
   - DOMAIN-SUFFIX,irantahrir.shop
   - DOMAIN-SUFFIX,irantahsil.org
+  - DOMAIN-SUFFIX,iranthinktanks.com
   - DOMAIN-SUFFIX,irantic.com
   - DOMAIN-SUFFIX,iranwire.com
   - DOMAIN-SUFFIX,iranzayeat.com
   - DOMAIN-SUFFIX,irbet365.com
-  - DOMAIN-SUFFIX,irbroker2.com
   - DOMAIN-SUFFIX,irclub.net
-  - DOMAIN-SUFFIX,irecommend.ru
-  - DOMAIN-SUFFIX,ireetm.com
   - DOMAIN-SUFFIX,irfarabi.com
   - DOMAIN-SUFFIX,iricclinic.com
   - DOMAIN-SUFFIX,irimc.org
+  - DOMAIN-SUFFIX,irlanguage.com
+  - DOMAIN-SUFFIX,irost.org
+  - DOMAIN-SUFFIX,irtoman.com
   - DOMAIN-SUFFIX,irtrader.net
-  - DOMAIN-SUFFIX,isarclinic.com
+  - DOMAIN-SUFFIX,isatisplus.com
   - DOMAIN-SUFFIX,isfahanbar.org
   - DOMAIN-SUFFIX,isfahanhealthcarecity.com
   - DOMAIN-SUFFIX,isfwg.com
-  - DOMAIN-SUFFIX,islamquest.net
   - DOMAIN-SUFFIX,istasazeh-co.com
-  - DOMAIN-SUFFIX,istockphoto.com
+  - DOMAIN-SUFFIX,iswnews.com
+  - DOMAIN-SUFFIX,itellapp.com
   - DOMAIN-SUFFIX,itfarzanegan.com
   - DOMAIN-SUFFIX,itoll.com
+  - DOMAIN-SUFFIX,its-crypto.com
   - DOMAIN-SUFFIX,ivazplus.com
-  - DOMAIN-SUFFIX,ivira.ai
+  - DOMAIN-SUFFIX,iwara.tv
   - DOMAIN-SUFFIX,ixdzs.tw
   - DOMAIN-SUFFIX,ixxx.com
   - DOMAIN-SUFFIX,jabama.com
-  - DOMAIN-SUFFIX,jadoogaran.org
   - DOMAIN-SUFFIX,jafaripub.com
-  - DOMAIN-SUFFIX,jahadigroup.com
   - DOMAIN-SUFFIX,jahanbazar.com
-  - DOMAIN-SUFFIX,jahanfarsh.com
-  - DOMAIN-SUFFIX,jahanmud.com
   - DOMAIN-SUFFIX,jajiga.com
   - DOMAIN-SUFFIX,jamaran.news
   - DOMAIN-SUFFIX,jamejamgold.com
@@ -1387,110 +1410,118 @@ payload:
   - DOMAIN-SUFFIX,javadjewelry.com
   - DOMAIN-SUFFIX,javaherian-gallery.com
   - DOMAIN-SUFFIX,javaheribina.com
-  - DOMAIN-SUFFIX,javanan.org
   - DOMAIN-SUFFIX,javangame.com
-  - DOMAIN-SUFFIX,javbus.com
   - DOMAIN-SUFFIX,javdock.com
+  - DOMAIN-SUFFIX,javideos.com
+  - DOMAIN-SUFFIX,javidmontazeran.com
   - DOMAIN-SUFFIX,javlibrary.com
-  - DOMAIN-SUFFIX,javmyanmar.com
+  - DOMAIN-SUFFIX,javrate.com
   - DOMAIN-SUFFIX,javtiful.com
   - DOMAIN-SUFFIX,jeanlandins.com
-  - DOMAIN-SUFFIX,jedaal.tv
+  - DOMAIN-SUFFIX,jeebstore.com
   - DOMAIN-SUFFIX,jeetel.com
   - DOMAIN-SUFFIX,jenab-music.com
-  - DOMAIN-SUFFIX,jenikashop.com
-  - DOMAIN-SUFFIX,jerk24.com
   - DOMAIN-SUFFIX,jerkmate.com
-  - DOMAIN-SUFFIX,jetphotos.com
+  - DOMAIN-SUFFIX,jesarat.com
+  - DOMAIN-SUFFIX,jet8.buzz
+  - DOMAIN-SUFFIX,jetbetfa.com
   - DOMAIN-SUFFIX,jetwin90.com
   - DOMAIN-SUFFIX,jeysport.com
   - DOMAIN-SUFFIX,jhiva.com
   - DOMAIN-SUFFIX,jibjet.com
   - DOMAIN-SUFFIX,jimspeed.com
   - DOMAIN-SUFFIX,jin724.com
-  - DOMAIN-SUFFIX,jingasar.com
+  - DOMAIN-SUFFIX,jiosaavn.com
   - DOMAIN-SUFFIX,jizzbunker.com
-  - DOMAIN-SUFFIX,jizzbunker.net
+  - DOMAIN-SUFFIX,jjgirls.com
   - DOMAIN-SUFFIX,joftshish.me
   - DOMAIN-SUFFIX,jomhornews.com
   - DOMAIN-SUFFIX,jooiakar.com
-  - DOMAIN-SUFFIX,joorland.com
-  - DOMAIN-SUFFIX,jooyeshgar.com
   - DOMAIN-SUFFIX,joporn.name
-  - DOMAIN-SUFFIX,joporn.tube
-  - DOMAIN-SUFFIX,josexhd.top
+  - DOMAIN-SUFFIX,jorvajore.com
+  - DOMAIN-SUFFIX,josexvid.top
   - DOMAIN-SUFFIX,josporn.net
   - DOMAIN-SUFFIX,josporn.red
-  - DOMAIN-SUFFIX,joysporn.io
+  - DOMAIN-SUFFIX,joysporn.com
   - DOMAIN-SUFFIX,jozyari.com
+  - DOMAIN-SUFFIX,jpa1981.com
+  - DOMAIN-SUFFIX,jpcomplex.com
   - DOMAIN-SUFFIX,jubice.com
-  - DOMAIN-SUFFIX,juegotragaperras.com
+  - DOMAIN-SUFFIX,juia.org
+  - DOMAIN-SUFFIX,juicytrans.com
+  - DOMAIN-SUFFIX,juicyvid.com
   - DOMAIN-SUFFIX,juniora.org
   - DOMAIN-SUFFIX,jup9.com
-  - DOMAIN-SUFFIX,jusonsmart.com
+  - DOMAIN-SUFFIX,justporn.com
   - DOMAIN-SUFFIX,justporn.vip
   - DOMAIN-SUFFIX,justthegays.com
   - DOMAIN-SUFFIX,juxia.com
-  - DOMAIN-SUFFIX,jwplyr.com
-  - DOMAIN-SUFFIX,k2iran.com
-  - DOMAIN-SUFFIX,kadobooom.com
+  - DOMAIN-SUFFIX,k-shop.co
   - DOMAIN-SUFFIX,kadro.co
-  - DOMAIN-SUFFIX,kafsheas.com
   - DOMAIN-SUFFIX,kafshmohammad.com
-  - DOMAIN-SUFFIX,kaggle.com
+  - DOMAIN-SUFFIX,kajshop.com
   - DOMAIN-SUFFIX,kalabkala.com
   - DOMAIN-SUFFIX,kalasanati.com
-  - DOMAIN-SUFFIX,kalavand.top
+  - DOMAIN-SUFFIX,kalastock.com
   - DOMAIN-SUFFIX,kalleh.com
   - DOMAIN-SUFFIX,kallehpro.com
-  - DOMAIN-SUFFIX,kamareels2.com
   - DOMAIN-SUFFIX,kamargardan.com
   - DOMAIN-SUFFIX,kamrang.com
-  - DOMAIN-SUFFIX,kamvataghavi.com
-  - DOMAIN-SUFFIX,kanald.com.tr
-  - DOMAIN-SUFFIX,kanoon.shop
+  - DOMAIN-SUFFIX,kanav.ad
+  - DOMAIN-SUFFIX,kandoocn.com
+  - DOMAIN-SUFFIX,kannadapornvideos.com
+  - DOMAIN-SUFFIX,kanoon-ali1.com
+  - DOMAIN-SUFFIX,kanooneman.com
   - DOMAIN-SUFFIX,karaketab.com
   - DOMAIN-SUFFIX,karavar.top
   - DOMAIN-SUFFIX,karazma.co
+  - DOMAIN-SUFFIX,kardix.com
   - DOMAIN-SUFFIX,karenakademie.com
+  - DOMAIN-SUFFIX,karencrowd.com
+  - DOMAIN-SUFFIX,kargadanmovie.com
   - DOMAIN-SUFFIX,kargar24.com
-  - DOMAIN-SUFFIX,karimiconfectionery.com
   - DOMAIN-SUFFIX,karlancer.com
+  - DOMAIN-SUFFIX,karmatus.com
   - DOMAIN-SUFFIX,karsanj.net
   - DOMAIN-SUFFIX,karshenasiyar.com
+  - DOMAIN-SUFFIX,kartaban.com
   - DOMAIN-SUFFIX,karzar.net
+  - DOMAIN-SUFFIX,kashaninuts.com
   - DOMAIN-SUFFIX,kashoob.com
-  - DOMAIN-SUFFIX,katooni-katooni.com
+  - DOMAIN-SUFFIX,kasracharm.com
+  - DOMAIN-SUFFIX,katonicheck.com
+  - DOMAIN-SUFFIX,katonikhan.com
+  - DOMAIN-SUFFIX,katoonisofia.com
   - DOMAIN-SUFFIX,kavenegar.com
   - DOMAIN-SUFFIX,kavirmag.com
   - DOMAIN-SUFFIX,kavirmotor.com
   - DOMAIN-SUFFIX,kcex.com
-  - DOMAIN-SUFFIX,kenzoshoesbag.com
+  - DOMAIN-SUFFIX,kelasa.vc
+  - DOMAIN-SUFFIX,kemono.cr
+  - DOMAIN-SUFFIX,kermanshahgasht.com
   - DOMAIN-SUFFIX,keshavarzbashi.com
   - DOMAIN-SUFFIX,keshavarzinuts.com
-  - DOMAIN-SUFFIX,ketaabino.com
   - DOMAIN-SUFFIX,ketabane.org
+  - DOMAIN-SUFFIX,ketabbaz.net
   - DOMAIN-SUFFIX,ketabdaneh.com
   - DOMAIN-SUFFIX,ketabestan.net
-  - DOMAIN-SUFFIX,ketabkonkour.com
   - DOMAIN-SUFFIX,keyvanlab.com
   - DOMAIN-SUFFIX,khabarban.com
-  - DOMAIN-SUFFIX,khabarfarda.com
   - DOMAIN-SUFFIX,khabarfoori.com
-  - DOMAIN-SUFFIX,khabarjadid.com
   - DOMAIN-SUFFIX,khabarpu.com
   - DOMAIN-SUFFIX,khabarvarzeshi.com
   - DOMAIN-SUFFIX,khabinja.com
   - DOMAIN-SUFFIX,khafan.net
-  - DOMAIN-SUFFIX,khalafiyar.com
   - DOMAIN-SUFFIX,khalifechi.com
+  - DOMAIN-SUFFIX,khalijcosmetic.com
   - DOMAIN-SUFFIX,khalijfarsonline.net
+  - DOMAIN-SUFFIX,khandaloo.com
   - DOMAIN-SUFFIX,khaneehsan.com
-  - DOMAIN-SUFFIX,khanehshalvar.com
-  - DOMAIN-SUFFIX,khanesaat.com
+  - DOMAIN-SUFFIX,khanesarmaye.com
   - DOMAIN-SUFFIX,khanesony.co
   - DOMAIN-SUFFIX,khanoumi.com
   - DOMAIN-SUFFIX,kharazi-hs.com
+  - DOMAIN-SUFFIX,kharaziempratur.com
   - DOMAIN-SUFFIX,kharazijana.com
   - DOMAIN-SUFFIX,kharazimahi.com
   - DOMAIN-SUFFIX,khatamhospital.org
@@ -1499,76 +1530,83 @@ payload:
   - DOMAIN-SUFFIX,khodesadi.com
   - DOMAIN-SUFFIX,khodro45.com
   - DOMAIN-SUFFIX,khodrobank.com
-  - DOMAIN-SUFFIX,khodrox.com
-  - DOMAIN-SUFFIX,khosravani.com
+  - DOMAIN-SUFFIX,khodroid.com
+  - DOMAIN-SUFFIX,khodromedia.com
+  - DOMAIN-SUFFIX,khonyagar.com
+  - DOMAIN-SUFFIX,khoobplus.com
+  - DOMAIN-SUFFIX,khorasanbar.com
+  - DOMAIN-SUFFIX,khoshkbarstore.com
   - DOMAIN-SUFFIX,kia-vision.com
-  - DOMAIN-SUFFIX,kiaconsole.com
-  - DOMAIN-SUFFIX,kianacc.com
   - DOMAIN-SUFFIX,kiandigital.com
-  - DOMAIN-SUFFIX,kifabzar.com
+  - DOMAIN-SUFFIX,kifche.com
   - DOMAIN-SUFFIX,kifpool.me
-  - DOMAIN-SUFFIX,kimdishop.com
+  - DOMAIN-SUFFIX,kijolan.com
+  - DOMAIN-SUFFIX,kikocosmetics.com
   - DOMAIN-SUFFIX,kimiadevelop.com
   - DOMAIN-SUFFIX,kimialand.com
   - DOMAIN-SUFFIX,kindnessmelody.com
-  - DOMAIN-SUFFIX,kingcomix.com
-  - DOMAIN-SUFFIX,kipascommunity.com
+  - DOMAIN-SUFFIX,kingbokep.tv
   - DOMAIN-SUFFIX,kir2kos.net
+  - DOMAIN-SUFFIX,kissbeautie.com
   - DOMAIN-SUFFIX,kleinanzeigen.de
   - DOMAIN-SUFFIX,kmkala.com
   - DOMAIN-SUFFIX,knockporn.com
+  - DOMAIN-SUFFIX,kohbazar.com
   - DOMAIN-SUFFIX,kolahkasket.com
+  - DOMAIN-SUFFIX,komak.net
+  - DOMAIN-SUFFIX,komartex.com
   - DOMAIN-SUFFIX,komodaa.com
+  - DOMAIN-SUFFIX,kompoz2.com
   - DOMAIN-SUFFIX,konami.com
   - DOMAIN-SUFFIX,konami.net
   - DOMAIN-SUFFIX,konbaz.com
-  - DOMAIN-SUFFIX,konkorito.cyou
   - DOMAIN-SUFFIX,konkur.in
+  - DOMAIN-SUFFIX,koodaklearn.com
   - DOMAIN-SUFFIX,koodakmanoto.com
+  - DOMAIN-SUFFIX,koodakshow.com
   - DOMAIN-SUFFIX,koohbama.com
   - DOMAIN-SUFFIX,koohkade.com
-  - DOMAIN-SUFFIX,koohmarket.com
-  - DOMAIN-SUFFIX,koohshid.com
+  - DOMAIN-SUFFIX,koohmaan.com
   - DOMAIN-SUFFIX,kookbama.com
   - DOMAIN-SUFFIX,kookporn.com
   - DOMAIN-SUFFIX,koreanpornmovie.com
-  - DOMAIN-SUFFIX,kosarclinic.com
-  - DOMAIN-SUFFIX,kosargyi.com
+  - DOMAIN-SUFFIX,kosokun.com
   - DOMAIN-SUFFIX,kouroshpharmacy.com
+  - DOMAIN-SUFFIX,krea.ai
+  - DOMAIN-SUFFIX,krx18.com
   - DOMAIN-SUFFIX,kryptex.com
-  - DOMAIN-SUFFIX,ksport-shop.com
-  - DOMAIN-SUFFIX,kushub.com
-  - DOMAIN-SUFFIX,kwikylive.com
-  - DOMAIN-SUFFIX,kyawgyi.com
-  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,laboren.co
+  - DOMAIN-SUFFIX,lachini.com
   - DOMAIN-SUFFIX,ladanunderwear.com
   - DOMAIN-SUFFIX,lafarrerr.com
-  - DOMAIN-SUFFIX,lahzeakhar.com
-  - DOMAIN-SUFFIX,laicogroup.com
-  - DOMAIN-SUFFIX,lak-music.com
+  - DOMAIN-SUFFIX,laftika.com
+  - DOMAIN-SUFFIX,laklakoo.com
   - DOMAIN-SUFFIX,lalehrokhstore.com
   - DOMAIN-SUFFIX,laletka.com
+  - DOMAIN-SUFFIX,lameieonline.com
   - DOMAIN-SUFFIX,lamizcoffee.com
   - DOMAIN-SUFFIX,lamonge.com
   - DOMAIN-SUFFIX,landingpagenebulamaster.com
   - DOMAIN-SUFFIX,lanmis.com
+  - DOMAIN-SUFFIX,laowang.vip
   - DOMAIN-SUFFIX,lapbuy.com
   - DOMAIN-SUFFIX,laramob.com
-  - DOMAIN-SUFFIX,launchdigi-z387t73p-alt62.click
+  - DOMAIN-SUFFIX,last.fm
+  - DOMAIN-SUFFIX,launchdigi-z387t73p-alt66.click
+  - DOMAIN-SUFFIX,launchdigi-z387t73p-alt67.click
+  - DOMAIN-SUFFIX,launchdigi-z387t73p-alt68.click
   - DOMAIN-SUFFIX,lawin.co
-  - DOMAIN-SUFFIX,ldoceonline.com
-  - DOMAIN-SUFFIX,leak-sex-tape.com
+  - DOMAIN-SUFFIX,leabiclassic.com
+  - DOMAIN-SUFFIX,learningbeagle.com
   - DOMAIN-SUFFIX,lebasesabzz.com
-  - DOMAIN-SUFFIX,legrandcosmetics.com
+  - DOMAIN-SUFFIX,lebaset.com
+  - DOMAIN-SUFFIX,leemeenal.app
   - DOMAIN-SUFFIX,lenkrad.co
-  - DOMAIN-SUFFIX,lenporno.live
   - DOMAIN-SUFFIX,lenzolamp.com
   - DOMAIN-SUFFIX,leonardo.ai
   - DOMAIN-SUFFIX,lernito.com
   - DOMAIN-SUFFIX,lesbianpornvideos.com
-  - DOMAIN-SUFFIX,lesbify.com
   - DOMAIN-SUFFIX,lesbigo.com
-  - DOMAIN-SUFFIX,leslez.com
   - DOMAIN-SUFFIX,letsporn.com
   - DOMAIN-SUFFIX,letterrecoveryunplanted.com
   - DOMAIN-SUFFIX,lewdzone.com
@@ -1576,48 +1614,50 @@ payload:
   - DOMAIN-SUFFIX,libgen.li
   - DOMAIN-SUFFIX,lichess.org
   - DOMAIN-SUFFIX,lidakala.com
-  - DOMAIN-SUFFIX,lider.cl
   - DOMAIN-SUFFIX,lightningminer.com
   - DOMAIN-SUFFIX,ligogift.com
   - DOMAIN-SUFFIX,liliome.com
+  - DOMAIN-SUFFIX,limakshop.com
   - DOMAIN-SUFFIX,limavin.com
   - DOMAIN-SUFFIX,limbobet.com
   - DOMAIN-SUFFIX,limonware.com
-  - DOMAIN-SUFFIX,limoo.host
-  - DOMAIN-SUFFIX,limootop.com
+  - DOMAIN-SUFFIX,limoonad.com
   - DOMAIN-SUFFIX,link.me
   - DOMAIN-SUFFIX,linkedin.com
   - DOMAIN-SUFFIX,linktr.ee
-  - DOMAIN-SUFFIX,lipak.com
-  - DOMAIN-SUFFIX,list.am
+  - DOMAIN-SUFFIX,lioncomputer.com
+  - DOMAIN-SUFFIX,liquipedia.net
+  - DOMAIN-SUFFIX,litecoin-mining.cc
+  - DOMAIN-SUFFIX,litecoinclaim.online
+  - DOMAIN-SUFFIX,litefinance.org
   - DOMAIN-SUFFIX,litepick.io
-  - DOMAIN-SUFFIX,litnet.com
   - DOMAIN-SUFFIX,live.com
-  - DOMAIN-SUFFIX,livehdcams.com
   - DOMAIN-SUFFIX,livejasmin.com
   - DOMAIN-SUFFIX,livescore.cz
-  - DOMAIN-SUFFIX,lmcd-irn.com
-  - DOMAIN-SUFFIX,lmcd777.com
+  - DOMAIN-SUFFIX,lmcdapp.com
+  - DOMAIN-SUFFIX,lmcdchina.netlify.app
+  - DOMAIN-SUFFIX,lnode.io
   - DOMAIN-SUFFIX,logoutsystem.net
+  - DOMAIN-SUFFIX,loobli.co
   - DOMAIN-SUFFIX,lookmovie2.to
   - DOMAIN-SUFFIX,looti.net
   - DOMAIN-SUFFIX,looti.org
-  - DOMAIN-SUFFIX,loperope.com
-  - DOMAIN-SUFFIX,lovesradio.com
+  - DOMAIN-SUFFIX,lorchco.com
   - DOMAIN-SUFFIX,lozi.shop
   - DOMAIN-SUFFIX,lpsg.com
   - DOMAIN-SUFFIX,lrcgroup.style
-  - DOMAIN-SUFFIX,luckydropclub.com
-  - DOMAIN-SUFFIX,luluvido.com
+  - DOMAIN-SUFFIX,lusify.com
+  - DOMAIN-SUFFIX,lusttaboo.com
+  - DOMAIN-SUFFIX,lustwind.com
   - DOMAIN-SUFFIX,luticlip.com
   - DOMAIN-SUFFIX,luugy.com
+  - DOMAIN-SUFFIX,luxeplast.com
   - DOMAIN-SUFFIX,lylady.com
   - DOMAIN-SUFFIX,lyngsat.com
   - DOMAIN-SUFFIX,m21.top
+  - DOMAIN-SUFFIX,maahdima.com
   - DOMAIN-SUFFIX,maahsadesign.com
-  - DOMAIN-SUFFIX,maatris.net
   - DOMAIN-SUFFIX,machotube.tv
-  - DOMAIN-SUFFIX,madarsho.com
   - DOMAIN-SUFFIX,made-in-china.com
   - DOMAIN-SUFFIX,made.porn
   - DOMAIN-SUFFIX,madresane.com
@@ -1629,45 +1669,45 @@ payload:
   - DOMAIN-SUFFIX,magmanode.com
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,mah24.com
+  - DOMAIN-SUFFIX,mahabadkatoni.com
   - DOMAIN-SUFFIX,mahaksoft.com
   - DOMAIN-SUFFIX,mahalema.com
   - DOMAIN-SUFFIX,mahamax.com
   - DOMAIN-SUFFIX,mahanmusic.net
   - DOMAIN-SUFFIX,mahanshabake.com
-  - DOMAIN-SUFFIX,mahchin.net
+  - DOMAIN-SUFFIX,mahbantour.com
   - DOMAIN-SUFFIX,mahex.com
   - DOMAIN-SUFFIX,mahgoldgallery.com
   - DOMAIN-SUFFIX,mahipet.com
   - DOMAIN-SUFFIX,mahkamyar.com
   - DOMAIN-SUFFIX,mahmusic.net
+  - DOMAIN-SUFFIX,mahnazbakhshayeshi.com
   - DOMAIN-SUFFIX,mahnoorstyle.com
-  - DOMAIN-SUFFIX,mahoorstore.com
   - DOMAIN-SUFFIX,mahroch.com
   - DOMAIN-SUFFIX,mahroid.com
   - DOMAIN-SUFFIX,mahsamaleki.com
   - DOMAIN-SUFFIX,mahsaonlin.com
-  - DOMAIN-SUFFIX,mahsun.com
+  - DOMAIN-SUFFIX,mahwatchgallery.com
   - DOMAIN-SUFFIX,mail.ru
-  - DOMAIN-SUFFIX,majlesisho.com
+  - DOMAIN-SUFFIX,majara.io
+  - DOMAIN-SUFFIX,majhang.com
   - DOMAIN-SUFFIX,makerworld.com
   - DOMAIN-SUFFIX,makeup110.com
   - DOMAIN-SUFFIX,maktabevahy.org
   - DOMAIN-SUFFIX,maktabkhooneh.org
   - DOMAIN-SUFFIX,makyajgallery.com
   - DOMAIN-SUFFIX,malake-alangoo.com
-  - DOMAIN-SUFFIX,malavanfc.com
+  - DOMAIN-SUFFIX,malmostore.com
   - DOMAIN-SUFFIX,mamanavaliha.com
   - DOMAIN-SUFFIX,mamanino.com
-  - DOMAIN-SUFFIX,mammutkhodro.com
   - DOMAIN-SUFFIX,manamod.com
-  - DOMAIN-SUFFIX,manga18.club
   - DOMAIN-SUFFIX,manga18.me
+  - DOMAIN-SUFFIX,manga18fx.com
+  - DOMAIN-SUFFIX,mangabuff.ru
   - DOMAIN-SUFFIX,mangadistrict.com
   - DOMAIN-SUFFIX,mangago.me
-  - DOMAIN-SUFFIX,mangakakalot.gg
   - DOMAIN-SUFFIX,mangalik.net
   - DOMAIN-SUFFIX,mangaread.org
-  - DOMAIN-SUFFIX,manhuatop.org
   - DOMAIN-SUFFIX,manhwa18.cc
   - DOMAIN-SUFFIX,manhwabuddy.com
   - DOMAIN-SUFFIX,manhwaclub.net
@@ -1675,168 +1715,175 @@ payload:
   - DOMAIN-SUFFIX,manotobet.com
   - DOMAIN-SUFFIX,manouchehrinuts.com
   - DOMAIN-SUFFIX,mantobita.com
+  - DOMAIN-SUFFIX,mantokija.com
   - DOMAIN-SUFFIX,mantoland.com
   - DOMAIN-SUFFIX,manuals.plus
+  - DOMAIN-SUFFIX,manualslib.com
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscriptcentral.com
+  - DOMAIN-SUFFIX,mapgenie.io
+  - DOMAIN-SUFFIX,marcocial.com
+  - DOMAIN-SUFFIX,marinetraffic.com
   - DOMAIN-SUFFIX,mariyagallery.com
   - DOMAIN-SUFFIX,mariyamarket.com
-  - DOMAIN-SUFFIX,marjangoldshop.com
   - DOMAIN-SUFFIX,markaztamas.com
-  - DOMAIN-SUFFIX,market24hclock.com
   - DOMAIN-SUFFIX,marketing98.com
+  - DOMAIN-SUFFIX,marlishop.com
+  - DOMAIN-SUFFIX,maron-shop.com
+  - DOMAIN-SUFFIX,maryam-izadi.com
   - DOMAIN-SUFFIX,maryamsoft.com
   - DOMAIN-SUFFIX,marzkhodro.com
   - DOMAIN-SUFFIX,mashadleather.com
   - DOMAIN-SUFFIX,mashaghelefars.com
+  - DOMAIN-SUFFIX,mashahir.jewelry
   - DOMAIN-SUFFIX,mashhadpharma.com
-  - DOMAIN-SUFFIX,mashwerat.com
   - DOMAIN-SUFFIX,masokala.com
-  - DOMAIN-SUFFIX,mat6tube.com
+  - DOMAIN-SUFFIX,masterkala.com
+  - DOMAIN-SUFFIX,matchadiet.com
   - DOMAIN-SUFFIX,matchmasters.com
-  - DOMAIN-SUFFIX,matchwithneighbors.com
   - DOMAIN-SUFFIX,mature.nl
   - DOMAIN-SUFFIX,mavigoldgallery.com
-  - DOMAIN-SUFFIX,max.ru
-  - DOMAIN-SUFFIX,mazandnezam.org
+  - DOMAIN-SUFFIX,maxbeauti.com
+  - DOMAIN-SUFFIX,maxsms.co
   - DOMAIN-SUFFIX,mazanebama.com
   - DOMAIN-SUFFIX,mazanefx.com
-  - DOMAIN-SUFFIX,mazaneh.net
   - DOMAIN-SUFFIX,mazavasa.xyz
-  - DOMAIN-SUFFIX,mazinoor.com
   - DOMAIN-SUFFIX,mbbright.com
   - DOMAIN-SUFFIX,mbkchemical.com
-  - DOMAIN-SUFFIX,mcdarou.com
   - DOMAIN-SUFFIX,mcinext.org
-  - DOMAIN-SUFFIX,mcpedl.com
   - DOMAIN-SUFFIX,mcpelife.com
   - DOMAIN-SUFFIX,mdpi.com
   - DOMAIN-SUFFIX,measomarket.com
-  - DOMAIN-SUFFIX,medalsharj.com
-  - DOMAIN-SUFFIX,mediadecor.info
+  - DOMAIN-SUFFIX,medadesabz.com
   - DOMAIN-SUFFIX,mediagame.net
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,medpip.com
-  - DOMAIN-SUFFIX,megadarou.com
   - DOMAIN-SUFFIX,mehradprint.com
   - DOMAIN-SUFFIX,mehrban.gold
   - DOMAIN-SUFFIX,mehrdadgallery.com
-  - DOMAIN-SUFFIX,mehrkoosh.com
   - DOMAIN-SUFFIX,mehrnews.com
-  - DOMAIN-SUFFIX,mehrparvar.com
   - DOMAIN-SUFFIX,mehrsa.org
   - DOMAIN-SUFFIX,meidane.com
+  - DOMAIN-SUFFIX,meisamatr.com
   - DOMAIN-SUFFIX,melandmoj.com
   - DOMAIN-SUFFIX,melb.website
-  - DOMAIN-SUFFIX,melicharter.net
-  - DOMAIN-SUFFIX,meliroid.com
-  - DOMAIN-SUFFIX,mellatyadak.com
   - DOMAIN-SUFFIX,melligold.com
   - DOMAIN-SUFFIX,melodibox.app
   - DOMAIN-SUFFIX,melotik.com
   - DOMAIN-SUFFIX,melovid.com
-  - DOMAIN-SUFFIX,memeosupdates.com
   - DOMAIN-SUFFIX,mennetwork.com
+  - DOMAIN-SUFFIX,merinusshop.com
   - DOMAIN-SUFFIX,merriam-webster.com
   - DOMAIN-SUFFIX,mersitest.com
-  - DOMAIN-SUFFIX,mertastylee.com
-  - DOMAIN-SUFFIX,meta.com
-  - DOMAIN-SUFFIX,metacritic.com
+  - DOMAIN-SUFFIX,mesterfat.com
   - DOMAIN-SUFFIX,metaporn.com
   - DOMAIN-SUFFIX,metatrader5.com
   - DOMAIN-SUFFIX,meteologix.com
   - DOMAIN-SUFFIX,meteotrend.com
+  - DOMAIN-SUFFIX,mexc.com
   - DOMAIN-SUFFIX,mezon-melon.com
   - DOMAIN-SUFFIX,mezonamanda.com
-  - DOMAIN-SUFFIX,mezonroban.com
+  - DOMAIN-SUFFIX,mezonorooji.com
+  - DOMAIN-SUFFIX,mezonsadati.com
   - DOMAIN-SUFFIX,mezonyalda.com
-  - DOMAIN-SUFFIX,mi.com
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,midasbuy.com
-  - DOMAIN-SUFFIX,mihabam.fun
+  - DOMAIN-SUFFIX,mihan-food.com
   - DOMAIN-SUFFIX,mihanafzar.top
   - DOMAIN-SUFFIX,mihanghab.com
   - DOMAIN-SUFFIX,mihanmusics.com
+  - DOMAIN-SUFFIX,mihanporn.com
   - DOMAIN-SUFFIX,mihanstore.net
   - DOMAIN-SUFFIX,miimsport.com
-  - DOMAIN-SUFFIX,milfxxltub.com
-  - DOMAIN-SUFFIX,milli.gallery
+  - DOMAIN-SUFFIX,milad-tech.com
+  - DOMAIN-SUFFIX,milfnut.com
   - DOMAIN-SUFFIX,milli.gold
-  - DOMAIN-SUFFIX,minatomanhwa.com
-  - DOMAIN-SUFFIX,minecraft.net
+  - DOMAIN-SUFFIX,mimogalleryyy.com
+  - DOMAIN-SUFFIX,mindupmarket.com
   - DOMAIN-SUFFIX,minecraft.wiki
   - DOMAIN-SUFFIX,miniferez.com
+  - DOMAIN-SUFFIX,minipay.me
   - DOMAIN-SUFFIX,miniqame.com
   - DOMAIN-SUFFIX,mira-nouri.com
-  - DOMAIN-SUFFIX,mirasiranian.com
+  - DOMAIN-SUFFIX,misashopp.com
   - DOMAIN-SUFFIX,missav.ws
+  - DOMAIN-SUFFIX,mitwp.fun
   - DOMAIN-SUFFIX,miui.com
   - DOMAIN-SUFFIX,miuithemer.com
-  - DOMAIN-SUFFIX,miyukiland.com
+  - DOMAIN-SUFFIX,miwarefreshment.com
   - DOMAIN-SUFFIX,mizbanfa.net
-  - DOMAIN-SUFFIX,mks98.com
-  - DOMAIN-SUFFIX,mobaghest.com
+  - DOMAIN-SUFFIX,mmporns.com
+  - DOMAIN-SUFFIX,mmroid.com
   - DOMAIN-SUFFIX,mobile-tracker-free.com
-  - DOMAIN-SUFFIX,mobilexh.blog
+  - DOMAIN-SUFFIX,mobileosupdates.com
+  - DOMAIN-SUFFIX,mobinhost.com
   - DOMAIN-SUFFIX,mobkharid.com
   - DOMAIN-SUFFIX,mobliranasl.com
   - DOMAIN-SUFFIX,mobtakeran.com
   - DOMAIN-SUFFIX,modakala.com
   - DOMAIN-SUFFIX,moddb.com
   - DOMAIN-SUFFIX,modiran.click
-  - DOMAIN-SUFFIX,modiru.com
-  - DOMAIN-SUFFIX,modopod.net
+  - DOMAIN-SUFFIX,modiseh.com
   - DOMAIN-SUFFIX,modyolo.com
   - DOMAIN-SUFFIX,moeinsocks.com
   - DOMAIN-SUFFIX,moewalls.com
   - DOMAIN-SUFFIX,mofidonline.com
   - DOMAIN-SUFFIX,moghadasoptic.com
+  - DOMAIN-SUFFIX,mogib.com
+  - DOMAIN-SUFFIX,mohit.online
   - DOMAIN-SUFFIX,mohjat.net
   - DOMAIN-SUFFIX,mohmal.com
-  - DOMAIN-SUFFIX,mohsenibook.com
-  - DOMAIN-SUFFIX,mojtahedishop.com
+  - DOMAIN-SUFFIX,moistsex.com
+  - DOMAIN-SUFFIX,mojekooh.com
+  - DOMAIN-SUFFIX,mojogem.com
+  - DOMAIN-SUFFIX,mokaab.org
   - DOMAIN-SUFFIX,mokamelgstar.com
+  - DOMAIN-SUFFIX,mokamelshop.com
   - DOMAIN-SUFFIX,mokhtalefmusic.com
+  - DOMAIN-SUFFIX,momoshop.com.tw
+  - DOMAIN-SUFFIX,monalenz.com
   - DOMAIN-SUFFIX,monclerjakkejacket.com
   - DOMAIN-SUFFIX,mooshima.com
-  - DOMAIN-SUFFIX,morghabi.com
+  - DOMAIN-SUFFIX,mopoga.com
   - DOMAIN-SUFFIX,morvaridshab.com
   - DOMAIN-SUFFIX,mosavimode.com
+  - DOMAIN-SUFFIX,mosbatesabz.com
+  - DOMAIN-SUFFIX,moshaver.org
   - DOMAIN-SUFFIX,moshaveranebartar.com
   - DOMAIN-SUFFIX,moshaveranetahsili.com
   - DOMAIN-SUFFIX,moshaverino.net
   - DOMAIN-SUFFIX,moshavertel.com
   - DOMAIN-SUFFIX,moshirkhalvat.com
+  - DOMAIN-SUFFIX,moshkestan.com
+  - DOMAIN-SUFFIX,motaharihospital.com
+  - DOMAIN-SUFFIX,motionbgs.com
   - DOMAIN-SUFFIX,movarekhpod.com
   - DOMAIN-SUFFIX,moveyourhand.com
-  - DOMAIN-SUFFIX,moviesho.com
   - DOMAIN-SUFFIX,mozayedegar.com
   - DOMAIN-SUFFIX,mozayedemonaghese.com
   - DOMAIN-SUFFIX,mp3indirdur.com.tr
   - DOMAIN-SUFFIX,mp3semti.com
   - DOMAIN-SUFFIX,mpn101.com
-  - DOMAIN-SUFFIX,mrbatri.com
   - DOMAIN-SUFFIX,mrbilit.com
-  - DOMAIN-SUFFIX,mrds66.com
   - DOMAIN-SUFFIX,mrghasab.com
-  - DOMAIN-SUFFIX,mrhavale.com
+  - DOMAIN-SUFFIX,mrperfumestore.com
+  - DOMAIN-SUFFIX,mrttattoo.com
   - DOMAIN-SUFFIX,mryadaki.com
   - DOMAIN-SUFFIX,msanjesh.com
   - DOMAIN-SUFFIX,msbook.info
-  - DOMAIN-SUFFIX,msn.com
-  - DOMAIN-SUFFIX,mugdost.com
+  - DOMAIN-SUFFIX,msgkala.com
   - DOMAIN-SUFFIX,mugestan.com
-  - DOMAIN-SUFFIX,multigamezone.com
+  - DOMAIN-SUFFIX,multporn.com
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,musicestan.com
   - DOMAIN-SUFFIX,musicetu.com
+  - DOMAIN-SUFFIX,musickhone.com
   - DOMAIN-SUFFIX,musickordi.com
   - DOMAIN-SUFFIX,musics-fa.com
   - DOMAIN-SUFFIX,musics-mehr.com
   - DOMAIN-SUFFIX,musicshomal.com
-  - DOMAIN-SUFFIX,musictarin.com
-  - DOMAIN-SUFFIX,musighi.com
   - DOMAIN-SUFFIX,musilon.com
+  - DOMAIN-SUFFIX,musixmatch.com
   - DOMAIN-SUFFIX,muzem.net
   - DOMAIN-SUFFIX,mvm5052.com
   - DOMAIN-SUFFIX,mvmkaraj.com
@@ -1846,274 +1893,274 @@ payload:
   - DOMAIN-SUFFIX,my1tube.com
   - DOMAIN-SUFFIX,myavangmusic.com
   - DOMAIN-SUFFIX,mydarou.com
-  - DOMAIN-SUFFIX,mydesi2.net
-  - DOMAIN-SUFFIX,mydgn.com
   - DOMAIN-SUFFIX,mydigipay.com
-  - DOMAIN-SUFFIX,mydigiwise.com
-  - DOMAIN-SUFFIX,mydot.one
   - DOMAIN-SUFFIX,myf2mi.top
-  - DOMAIN-SUFFIX,myf2mx.top
-  - DOMAIN-SUFFIX,myfilm2media.top
   - DOMAIN-SUFFIX,myhentaigallery.com
-  - DOMAIN-SUFFIX,myinstants.com
-  - DOMAIN-SUFFIX,mykeshavarz.com
   - DOMAIN-SUFFIX,myladypads.com
-  - DOMAIN-SUFFIX,mylivewallpapers.com
-  - DOMAIN-SUFFIX,mymoviz3215.shop
-  - DOMAIN-SUFFIX,mypechpech.com
+  - DOMAIN-SUFFIX,myparseh.com
   - DOMAIN-SUFFIX,mypornotube.net
-  - DOMAIN-SUFFIX,mypornstarbook.net
   - DOMAIN-SUFFIX,myrasad.com
-  - DOMAIN-SUFFIX,myrond.com
   - DOMAIN-SUFFIX,myteh-song.biz
   - DOMAIN-SUFFIX,mytehranmusic.com
   - DOMAIN-SUFFIX,mywmportal.com
   - DOMAIN-SUFFIX,nab-music.com
   - DOMAIN-SUFFIX,nab-roman.com
-  - DOMAIN-SUFFIX,nabavishop.com
-  - DOMAIN-SUFFIX,nabzebourse.com
+  - DOMAIN-SUFFIX,nafasland.com
+  - DOMAIN-SUFFIX,nafisleatherco.net
   - DOMAIN-SUFFIX,nafislife.com
-  - DOMAIN-SUFFIX,nafthome.com
-  - DOMAIN-SUFFIX,nalinoco.com
+  - DOMAIN-SUFFIX,nairan.org
   - DOMAIN-SUFFIX,namasha.com
   - DOMAIN-SUFFIX,namatek.com
-  - DOMAIN-SUFFIX,namayandehyab.com
-  - DOMAIN-SUFFIX,namayesh.com
+  - DOMAIN-SUFFIX,namefarsi.com
   - DOMAIN-SUFFIX,nameniko.shop
   - DOMAIN-SUFFIX,namethatporn.com
   - DOMAIN-SUFFIX,namethatpornad.com
   - DOMAIN-SUFFIX,namnak.com
-  - DOMAIN-SUFFIX,nanomedicallab.com
+  - DOMAIN-SUFFIX,nanobanana.io
   - DOMAIN-SUFFIX,nanoreview.net
-  - DOMAIN-SUFFIX,narbit.exchange
-  - DOMAIN-SUFFIX,narianco.com
+  - DOMAIN-SUFFIX,nardboon.com
   - DOMAIN-SUFFIX,naroon.org
+  - DOMAIN-SUFFIX,nasa.gov
   - DOMAIN-SUFFIX,nasabetorg.com
   - DOMAIN-SUFFIX,nashrin.com
   - DOMAIN-SUFFIX,nasimeyas.com
   - DOMAIN-SUFFIX,nasimrezvan.com
+  - DOMAIN-SUFFIX,nasleahan.com
   - DOMAIN-SUFFIX,naslefarda-clinic.com
   - DOMAIN-SUFFIX,navabebrahimi.com
   - DOMAIN-SUFFIX,navasong.com
   - DOMAIN-SUFFIX,navidcamp.com
-  - DOMAIN-SUFFIX,navidpro.com
+  - DOMAIN-SUFFIX,nazdone.com
   - DOMAIN-SUFFIX,nazmavaranco.com
+  - DOMAIN-SUFFIX,neal.fun
   - DOMAIN-SUFFIX,nedabal.com
   - DOMAIN-SUFFIX,nedalangari.com
-  - DOMAIN-SUFFIX,neevstyle.com
   - DOMAIN-SUFFIX,negahhospital.com
+  - DOMAIN-SUFFIX,negar-gallery.com
+  - DOMAIN-SUFFIX,negareno.com
   - DOMAIN-SUFFIX,neginnuts.com
+  - DOMAIN-SUFFIX,neinava.com
+  - DOMAIN-SUFFIX,neoconnects.com
   - DOMAIN-SUFFIX,neporn.com
   - DOMAIN-SUFFIX,neraashop.com
   - DOMAIN-SUFFIX,nerdvpn.de
-  - DOMAIN-SUFFIX,nerkhnews.com
   - DOMAIN-SUFFIX,neshan.org
-  - DOMAIN-SUFFIX,neshatrokh.com
+  - DOMAIN-SUFFIX,netafraz.com
   - DOMAIN-SUFFIX,netbarg.com
   - DOMAIN-SUFFIX,netbox.info
   - DOMAIN-SUFFIX,netflix.com
+  - DOMAIN-SUFFIX,netlify.com
   - DOMAIN-SUFFIX,neveshtkala.com
-  - DOMAIN-SUFFIX,newonlineporn.com
   - DOMAIN-SUFFIX,nexfai.com
   - DOMAIN-SUFFIX,nextgammon.com
   - DOMAIN-SUFFIX,nexusmods.com
   - DOMAIN-SUFFIX,niazerooz.com
   - DOMAIN-SUFFIX,niazpardaz.com
+  - DOMAIN-SUFFIX,niccala.com
   - DOMAIN-SUFFIX,niceporn.tv
   - DOMAIN-SUFFIX,nicico.com
   - DOMAIN-SUFFIX,nicmusic.net
-  - DOMAIN-SUFFIX,niik-women.com
-  - DOMAIN-SUFFIX,nike.com
+  - DOMAIN-SUFFIX,nicolasleather.com
+  - DOMAIN-SUFFIX,nicomart3.com
   - DOMAIN-SUFFIX,nikiwork.com
+  - DOMAIN-SUFFIX,nikooland.com
   - DOMAIN-SUFFIX,nikoopharma.com
-  - DOMAIN-SUFFIX,nikootanpoosh.com
   - DOMAIN-SUFFIX,nikpardaz.top
   - DOMAIN-SUFFIX,nikushop.com
   - DOMAIN-SUFFIX,nilforoushzadeh.clinic
   - DOMAIN-SUFFIX,nili.shop
-  - DOMAIN-SUFFIX,nilinhat.com
   - DOMAIN-SUFFIX,nilooshop.com
-  - DOMAIN-SUFFIX,nini-moon.com
-  - DOMAIN-SUFFIX,nini-naz.com
+  - DOMAIN-SUFFIX,niloto.com
+  - DOMAIN-SUFFIX,niniban.com
   - DOMAIN-SUFFIX,ninidelbar.com
-  - DOMAIN-SUFFIX,ninidordaneh.com
   - DOMAIN-SUFFIX,ninigoli.com
   - DOMAIN-SUFFIX,niniharaji.com
+  - DOMAIN-SUFFIX,niniland.city
   - DOMAIN-SUFFIX,ninilandshop.com
-  - DOMAIN-SUFFIX,ninilos.com
+  - DOMAIN-SUFFIX,ninilist.com
   - DOMAIN-SUFFIX,ninimamaly.com
-  - DOMAIN-SUFFIX,niniplusshoes.com
+  - DOMAIN-SUFFIX,niniposhsismoni.com
   - DOMAIN-SUFFIX,ninipush.com
   - DOMAIN-SUFFIX,ninishopi.com
   - DOMAIN-SUFFIX,ninisite.com
-  - DOMAIN-SUFFIX,niniweblog.com
   - DOMAIN-SUFFIX,ninizay.com
   - DOMAIN-SUFFIX,nipoto.com
   - DOMAIN-SUFFIX,nitrugen.com
-  - DOMAIN-SUFFIX,nivanmod.com
   - DOMAIN-SUFFIX,nivateb.com
   - DOMAIN-SUFFIX,njavtv.com
   - DOMAIN-SUFFIX,nmamic.com
   - DOMAIN-SUFFIX,noandish.com
   - DOMAIN-SUFFIX,noandishaan.com
+  - DOMAIN-SUFFIX,noavarpub.com
   - DOMAIN-SUFFIX,nobaan.com
   - DOMAIN-SUFFIX,nobat.net
+  - DOMAIN-SUFFIX,nobatall.com
+  - DOMAIN-SUFFIX,nobatbama.com
+  - DOMAIN-SUFFIX,nocid.fun
   - DOMAIN-SUFFIX,noelgoldgallery.com
+  - DOMAIN-SUFFIX,nogginbank.com
+  - DOMAIN-SUFFIX,nogginvault.com
   - DOMAIN-SUFFIX,noghra.com
   - DOMAIN-SUFFIX,nogreh.com
+  - DOMAIN-SUFFIX,nojavanha.com
   - DOMAIN-SUFFIX,nokoprint.com
-  - DOMAIN-SUFFIX,noline.one
-  - DOMAIN-SUFFIX,nomrebartar.com
   - DOMAIN-SUFFIX,noodlemagazine.com
   - DOMAIN-SUFFIX,noorigold.app
+  - DOMAIN-SUFFIX,noorimotor.com
   - DOMAIN-SUFFIX,noorsoft.org
+  - DOMAIN-SUFFIX,noqrei.com
   - DOMAIN-SUFFIX,noqte.ai
   - DOMAIN-SUFFIX,notfans.com
+  - DOMAIN-SUFFIX,notrack.ai
+  - DOMAIN-SUFFIX,novaskin.me
   - DOMAIN-SUFFIX,novelcrow.com
   - DOMAIN-SUFFIX,novellashop.com
-  - DOMAIN-SUFFIX,novelupdates.com
-  - DOMAIN-SUFFIX,novin-estekhdam.com
-  - DOMAIN-SUFFIX,novin.com
+  - DOMAIN-SUFFIX,novelphoenix.com
   - DOMAIN-SUFFIX,novin.one
-  - DOMAIN-SUFFIX,novinbook.net
+  - DOMAIN-SUFFIX,novingam.com
   - DOMAIN-SUFFIX,novingozar.top
   - DOMAIN-SUFFIX,novinhome.com
-  - DOMAIN-SUFFIX,novinhub.com
   - DOMAIN-SUFFIX,novininsurance.com
+  - DOMAIN-SUFFIX,novinkonkor.com
+  - DOMAIN-SUFFIX,novinleather.com
+  - DOMAIN-SUFFIX,nowgoal.life
   - DOMAIN-SUFFIX,nowgoal828.com
-  - DOMAIN-SUFFIX,npemarket.com
   - DOMAIN-SUFFIX,nsfw247.to
   - DOMAIN-SUFFIX,ntkhf.com
+  - DOMAIN-SUFFIX,nudogram.com
   - DOMAIN-SUFFIX,nutaku.net
-  - DOMAIN-SUFFIX,nuvid.com
+  - DOMAIN-SUFFIX,nutgy.com
+  - DOMAIN-SUFFIX,nuvorel.top
   - DOMAIN-SUFFIX,nvidia.com
-  - DOMAIN-SUFFIX,nxmweb.com
   - DOMAIN-SUFFIX,nyazco.com
-  - DOMAIN-SUFFIX,obqj2.com
+  - DOMAIN-SUFFIX,offch.com
+  - DOMAIN-SUFFIX,oficialdroid.com.br
   - DOMAIN-SUFFIX,ofoghart.com
   - DOMAIN-SUFFIX,ogfap.com
   - DOMAIN-SUFFIX,ohsex.pro
   - DOMAIN-SUFFIX,oinaz.com
+  - DOMAIN-SUFFIX,ok.ru
   - DOMAIN-SUFFIX,ok.xxx
   - DOMAIN-SUFFIX,okala.com
-  - DOMAIN-SUFFIX,oketab.com
-  - DOMAIN-SUFFIX,okian.ai
-  - DOMAIN-SUFFIX,oldgame.online
-  - DOMAIN-SUFFIX,olimo2.com
+  - DOMAIN-SUFFIX,okcs.com
+  - DOMAIN-SUFFIX,olamaee.com
   - DOMAIN-SUFFIX,omdbox.com
   - DOMAIN-SUFFIX,omg10.com
-  - DOMAIN-SUFFIX,omid90.com
   - DOMAIN-SUFFIX,omidane.com
-  - DOMAIN-SUFFIX,omiddizaji.com
+  - DOMAIN-SUFFIX,onboardicafe.com
   - DOMAIN-SUFFIX,onikclub.com
   - DOMAIN-SUFFIX,onilin.com
   - DOMAIN-SUFFIX,online7sport.com
-  - DOMAIN-SUFFIX,onlineapar.com
   - DOMAIN-SUFFIX,onlinehawzah.com
   - DOMAIN-SUFFIX,onlinenegaresh.com
   - DOMAIN-SUFFIX,onlinetoys98.com
+  - DOMAIN-SUFFIX,onyxmarket.net
   - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openart.ai
-  - DOMAIN-SUFFIX,opencode.ai
-  - DOMAIN-SUFFIX,opensooq.com
+  - DOMAIN-SUFFIX,openstreetmap.org
   - DOMAIN-SUFFIX,opofinance.com
-  - DOMAIN-SUFFIX,optimisticattraction.org
   - DOMAIN-SUFFIX,orbexforex.com
-  - DOMAIN-SUFFIX,orchisasia.org
   - DOMAIN-SUFFIX,orcid.org
-  - DOMAIN-SUFFIX,ordme.com
+  - DOMAIN-SUFFIX,orelashine.com
+  - DOMAIN-SUFFIX,orez.co
   - DOMAIN-SUFFIX,orglandsportt.com
-  - DOMAIN-SUFFIX,orgpoosh.com
   - DOMAIN-SUFFIX,orshomi.com
+  - DOMAIN-SUFFIX,osifyai.com
+  - DOMAIN-SUFFIX,osirisai.live
   - DOMAIN-SUFFIX,ostad.work
   - DOMAIN-SUFFIX,ostadbank.com
+  - DOMAIN-SUFFIX,otetmarkets.com
+  - DOMAIN-SUFFIX,otieu.com
   - DOMAIN-SUFFIX,otobantruck.com
   - DOMAIN-SUFFIX,otp-ir.com
+  - DOMAIN-SUFFIX,ouo.io
   - DOMAIN-SUFFIX,ouo.press
-  - DOMAIN-SUFFIX,oup.com
   - DOMAIN-SUFFIX,oxax.tv
   - DOMAIN-SUFFIX,oxymovie294.fun
+  - DOMAIN-SUFFIX,p0ky833.com
   - DOMAIN-SUFFIX,p4455.com
   - DOMAIN-SUFFIX,paadars.com
   - DOMAIN-SUFFIX,pablobet.xyz
-  - DOMAIN-SUFFIX,padooco.com
   - DOMAIN-SUFFIX,paeezanstudio.com
+  - DOMAIN-SUFFIX,pagerrentablespotlight.com
   - DOMAIN-SUFFIX,paheal.net
+  - DOMAIN-SUFFIX,pakhsh-pourmohamadi.com
   - DOMAIN-SUFFIX,pakhshabdi.com
   - DOMAIN-SUFFIX,pakhshmart.com
-  - DOMAIN-SUFFIX,pakservice.org
-  - DOMAIN-SUFFIX,palizgallery.com
+  - DOMAIN-SUFFIX,palang600.com
+  - DOMAIN-SUFFIX,palaz.com
+  - DOMAIN-SUFFIX,pallame.com
+  - DOMAIN-SUFFIX,pamuh.com
   - DOMAIN-SUFFIX,panikad.com
   - DOMAIN-SUFFIX,pantscraper.com
   - DOMAIN-SUFFIX,papionlady.com
   - DOMAIN-SUFFIX,par30games.net
   - DOMAIN-SUFFIX,paradisehill.cc
   - DOMAIN-SUFFIX,parandtextile.com
-  - DOMAIN-SUFFIX,pardehedris.com
   - DOMAIN-SUFFIX,pardis-ketab.com
-  - DOMAIN-SUFFIX,pardis.city
-  - DOMAIN-SUFFIX,pardisan-edu.com
   - DOMAIN-SUFFIX,pardismusici.com
   - DOMAIN-SUFFIX,pardistown.com
-  - DOMAIN-SUFFIX,parhamarts.com
+  - DOMAIN-SUFFIX,parfumo.com
   - DOMAIN-SUFFIX,parhantech.com
-  - DOMAIN-SUFFIX,parkerlatifi.com
-  - DOMAIN-SUFFIX,parmisit.com
+  - DOMAIN-SUFFIX,parinsanat.com
+  - DOMAIN-SUFFIX,parisaparsi.com
   - DOMAIN-SUFFIX,pars.host
   - DOMAIN-SUFFIX,pars90.com
   - DOMAIN-SUFFIX,parsanoor.net
   - DOMAIN-SUFFIX,parsatv.com
-  - DOMAIN-SUFFIX,parsconsole.com
+  - DOMAIN-SUFFIX,parsaylawyers.com
+  - DOMAIN-SUFFIX,parscenter.com
+  - DOMAIN-SUFFIX,parse3.com
+  - DOMAIN-SUFFIX,parsfootball.com
+  - DOMAIN-SUFFIX,parsgrp.com
   - DOMAIN-SUFFIX,parsimods.com
-  - DOMAIN-SUFFIX,parsine.com
   - DOMAIN-SUFFIX,parsinshop.top
   - DOMAIN-SUFFIX,parsismode.com
-  - DOMAIN-SUFFIX,parspng.com
+  - DOMAIN-SUFFIX,parsonline.com
   - DOMAIN-SUFFIX,parsquran.com
+  - DOMAIN-SUFFIX,parsshoa.co
   - DOMAIN-SUFFIX,parstellshop.com
-  - DOMAIN-SUFFIX,parsvds.com
   - DOMAIN-SUFFIX,parswebserver.com
   - DOMAIN-SUFFIX,partakdental.com
   - DOMAIN-SUFFIX,partineh.com
   - DOMAIN-SUFFIX,partinex.com
-  - DOMAIN-SUFFIX,parttejaratco.com
-  - DOMAIN-SUFFIX,parvareshi.org
+  - DOMAIN-SUFFIX,partsouq.com
   - DOMAIN-SUFFIX,pasdaranbookcity.com
   - DOMAIN-SUFFIX,pateh.com
   - DOMAIN-SUFFIX,patreon.com
   - DOMAIN-SUFFIX,pawchive.pw
+  - DOMAIN-SUFFIX,pay4rial.net
   - DOMAIN-SUFFIX,payait.com
   - DOMAIN-SUFFIX,payam-resan.com
+  - DOMAIN-SUFFIX,payamedalat.com
   - DOMAIN-SUFFIX,payamgps.com
   - DOMAIN-SUFFIX,payaneha.com
   - DOMAIN-SUFFIX,paye1.com
   - DOMAIN-SUFFIX,payfa24.com
+  - DOMAIN-SUFFIX,payjib.com
   - DOMAIN-SUFFIX,paypal.com
-  - DOMAIN-SUFFIX,payping.net
   - DOMAIN-SUFFIX,paytakhteketab.com
   - DOMAIN-SUFFIX,paziresh24.com
-  - DOMAIN-SUFFIX,pcccenter.com
-  - DOMAIN-SUFFIX,pdfcoffee.com
   - DOMAIN-SUFFIX,pe-style.com
   - DOMAIN-SUFFIX,pecpool.cc
   - DOMAIN-SUFFIX,pecpool.com
-  - DOMAIN-SUFFIX,peekvids.com
   - DOMAIN-SUFFIX,pelan3.com
   - DOMAIN-SUFFIX,pelatoo.com
   - DOMAIN-SUFFIX,peleyad.com
+  - DOMAIN-SUFFIX,pendid.com
   - DOMAIN-SUFFIX,peporn.com
   - DOMAIN-SUFFIX,peptina.com
   - DOMAIN-SUFFIX,perchance.org
   - DOMAIN-SUFFIX,perefctgem.com
+  - DOMAIN-SUFFIX,perfarsi.top
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,persagg.com
   - DOMAIN-SUFFIX,persianbikalam.org
   - DOMAIN-SUFFIX,persianeyeclinic.com
-  - DOMAIN-SUFFIX,persimall.com
-  - DOMAIN-SUFFIX,perta.top
+  - DOMAIN-SUFFIX,persianhub1.com
+  - DOMAIN-SUFFIX,pesmaster.com
   - DOMAIN-SUFFIX,pesterafsanjan.com
   - DOMAIN-SUFFIX,petkharid.com
-  - DOMAIN-SUFFIX,petpars.com
+  - DOMAIN-SUFFIX,petpors.com
   - DOMAIN-SUFFIX,petrotexplus.com
   - DOMAIN-SUFFIX,pex-net.app
   - DOMAIN-SUFFIX,pexels.com
@@ -2122,7 +2169,6 @@ payload:
   - DOMAIN-SUFFIX,peykekhodro.com
   - DOMAIN-SUFFIX,peymanbaba.com
   - DOMAIN-SUFFIX,peyvandlab.me
-  - DOMAIN-SUFFIX,pezeshke-ortoped.com
   - DOMAIN-SUFFIX,pezeshkekhoob.com
   - DOMAIN-SUFFIX,pezeshki.marketing
   - DOMAIN-SUFFIX,pgemshop.com
@@ -2130,22 +2176,19 @@ payload:
   - DOMAIN-SUFFIX,pharma-day.com
   - DOMAIN-SUFFIX,philps-home.com
   - DOMAIN-SUFFIX,phoenix-gm.com
-  - DOMAIN-SUFFIX,photoai.it.com
   - DOMAIN-SUFFIX,photopea.com
   - DOMAIN-SUFFIX,picofile.com
   - DOMAIN-SUFFIX,picrew.me
-  - DOMAIN-SUFFIX,pictoa.com
   - DOMAIN-SUFFIX,pidogame.com
   - DOMAIN-SUFFIX,pikanopub.com
   - DOMAIN-SUFFIX,pikatak.com
-  - DOMAIN-SUFFIX,pilestylewear.com
   - DOMAIN-SUFFIX,pimpbunny.com
-  - DOMAIN-SUFFIX,pinket.com
+  - DOMAIN-SUFFIX,pinkclips.mobi
   - DOMAIN-SUFFIX,pinkmusics.com
   - DOMAIN-SUFFIX,pinkshop.shop
-  - DOMAIN-SUFFIX,pinorest.com
   - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,piramoo.com
+  - DOMAIN-SUFFIX,pirnhub.icu
   - DOMAIN-SUFFIX,pishbini1076.com
   - DOMAIN-SUFFIX,pishbini3890.com
   - DOMAIN-SUFFIX,pishbini4390.com
@@ -2153,43 +2196,48 @@ payload:
   - DOMAIN-SUFFIX,pishgaman.net
   - DOMAIN-SUFFIX,pishkhan24.com
   - DOMAIN-SUFFIX,pishkhanak.com
+  - DOMAIN-SUFFIX,pishroleather.com
+  - DOMAIN-SUFFIX,pishromobile.com
+  - DOMAIN-SUFFIX,pishtaznews.com
   - DOMAIN-SUFFIX,pivotalweather.com
   - DOMAIN-SUFFIX,pixeldrain.com
-  - DOMAIN-SUFFIX,pixlr.com
   - DOMAIN-SUFFIX,pixverse.ai
+  - DOMAIN-SUFFIX,pla3.com
   - DOMAIN-SUFFIX,planetminecraft.com
   - DOMAIN-SUFFIX,plati.market
   - DOMAIN-SUFFIX,platinmods.com
   - DOMAIN-SUFFIX,playmods.net
   - DOMAIN-SUFFIX,playmogo.com
   - DOMAIN-SUFFIX,playnxc.com
-  - DOMAIN-SUFFIX,playok.com
   - DOMAIN-SUFFIX,playstation.com
   - DOMAIN-SUFFIX,pmxchange.co
-  - DOMAIN-SUFFIX,pngtree.com
-  - DOMAIN-SUFFIX,pnrdn.me
   - DOMAIN-SUFFIX,pnueb.com
-  - DOMAIN-SUFFIX,poanoplus.com
+  - DOMAIN-SUFFIX,pnunews.com
+  - DOMAIN-SUFFIX,pokiigame.com
   - DOMAIN-SUFFIX,pokkshop.com
-  - DOMAIN-SUFFIX,poliwave.com
-  - DOMAIN-SUFFIX,polpick.io
   - DOMAIN-SUFFIX,polymarket.com
+  - DOMAIN-SUFFIX,pomcak.com
   - DOMAIN-SUFFIX,poolticket.org
+  - DOMAIN-SUFFIX,poopeegirls.com
   - DOMAIN-SUFFIX,poormaz.com
   - DOMAIN-SUFFIX,pooshax.com
-  - DOMAIN-SUFFIX,porn-video-hd.com
+  - DOMAIN-SUFFIX,pooyeshbook.com
+  - DOMAIN-SUFFIX,poringa.net
+  - DOMAIN-SUFFIX,porn-comic.com
+  - DOMAIN-SUFFIX,porn-loop.net
   - DOMAIN-SUFFIX,porn-xxxl.com
   - DOMAIN-SUFFIX,porn.biz
   - DOMAIN-SUFFIX,porn00.com
   - DOMAIN-SUFFIX,porn300.com
   - DOMAIN-SUFFIX,porn4fans.com
   - DOMAIN-SUFFIX,pornbaker.com
-  - DOMAIN-SUFFIX,porncomics.cloud
   - DOMAIN-SUFFIX,porncomics.pics
   - DOMAIN-SUFFIX,porndd.com
   - DOMAIN-SUFFIX,porndig.com
   - DOMAIN-SUFFIX,porndish.com
+  - DOMAIN-SUFFIX,porndoe.com
   - DOMAIN-SUFFIX,porndos.com
+  - DOMAIN-SUFFIX,pornez.cam
   - DOMAIN-SUFFIX,porngames.tv
   - DOMAIN-SUFFIX,porngem.com
   - DOMAIN-SUFFIX,pornhat.com
@@ -2202,183 +2250,187 @@ payload:
   - DOMAIN-SUFFIX,pornhub.org
   - DOMAIN-SUFFIX,pornhub.xxx
   - DOMAIN-SUFFIX,pornirani.com
+  - DOMAIN-SUFFIX,pornmate.com
   - DOMAIN-SUFFIX,pornmz.net
   - DOMAIN-SUFFIX,porno-apk.com
+  - DOMAIN-SUFFIX,porno-zona.com
   - DOMAIN-SUFFIX,porno2tube.com
   - DOMAIN-SUFFIX,porno365x.video
-  - DOMAIN-SUFFIX,pornoborshch.com
-  - DOMAIN-SUFFIX,pornofilme.best
+  - DOMAIN-SUFFIX,pornofilme.fun
   - DOMAIN-SUFFIX,pornone.com
-  - DOMAIN-SUFFIX,pornophotowomans.com
+  - DOMAIN-SUFFIX,pornovater.com
+  - DOMAIN-SUFFIX,pornovideo69.top
   - DOMAIN-SUFFIX,pornoxo.com
   - DOMAIN-SUFFIX,pornpics.com
   - DOMAIN-SUFFIX,pornplan.com
   - DOMAIN-SUFFIX,pornsos.com
-  - DOMAIN-SUFFIX,pornstar-scenes.com
   - DOMAIN-SUFFIX,porntn.com
   - DOMAIN-SUFFIX,porntv.com
-  - DOMAIN-SUFFIX,pornvidio.top
   - DOMAIN-SUFFIX,pornvov.net
   - DOMAIN-SUFFIX,pornwex.tv
-  - DOMAIN-SUFFIX,pornxp.pl
   - DOMAIN-SUFFIX,porsan.app
+  - DOMAIN-SUFFIX,porseman.com
   - DOMAIN-SUFFIX,portaltvto.com
+  - DOMAIN-SUFFIX,portfo.plus
+  - DOMAIN-SUFFIX,portwatch-vi.xyz
   - DOMAIN-SUFFIX,porzo.com
-  - DOMAIN-SUFFIX,poshakhaytan.com
-  - DOMAIN-SUFFIX,possssno.sbs
   - DOMAIN-SUFFIX,potansiel.com
   - DOMAIN-SUFFIX,poulgilan.com
   - DOMAIN-SUFFIX,poursamadi.com
-  - DOMAIN-SUFFIX,pouyaandish.com
-  - DOMAIN-SUFFIX,pouyanit.com
-  - DOMAIN-SUFFIX,premierleague.com
+  - DOMAIN-SUFFIX,pr.social
   - DOMAIN-SUFFIX,pressthis.link
-  - DOMAIN-SUFFIX,profitableratecpmnetwork.com
-  - DOMAIN-SUFFIX,promptbama.com
-  - DOMAIN-SUFFIX,proton.me
+  - DOMAIN-SUFFIX,princeno.com
+  - DOMAIN-SUFFIX,proop.co
+  - DOMAIN-SUFFIX,proopco.me
+  - DOMAIN-SUFFIX,propplus.org
   - DOMAIN-SUFFIX,protonvpn.com
+  - DOMAIN-SUFFIX,proxh.life
   - DOMAIN-SUFFIX,psiphon.news
   - DOMAIN-SUFFIX,punishworld.com
   - DOMAIN-SUFFIX,puonak.com
   - DOMAIN-SUFFIX,pussyboy.net
+  - DOMAIN-SUFFIX,pxp.jp.net
+  - DOMAIN-SUFFIX,pyppo.com
+  - DOMAIN-SUFFIX,python.org
   - DOMAIN-SUFFIX,qazieh.com
   - DOMAIN-SUFFIX,qazvinfood.com
   - DOMAIN-SUFFIX,qeshminora.com
-  - DOMAIN-SUFFIX,qfilm.tv
   - DOMAIN-SUFFIX,qmehr724.com
   - DOMAIN-SUFFIX,qombol.com
-  - DOMAIN-SUFFIX,qooetalaee.com
+  - DOMAIN-SUFFIX,qq.com
   - DOMAIN-SUFFIX,quizwinz.com
   - DOMAIN-SUFFIX,quotev.com
   - DOMAIN-SUFFIX,quran.com
   - DOMAIN-SUFFIX,qureka.com
   - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,raadinahealth.com
   - DOMAIN-SUFFIX,raahpay.com
   - DOMAIN-SUFFIX,raastin.com
+  - DOMAIN-SUFFIX,rabinedu.com
   - DOMAIN-SUFFIX,rabinseh.com
-  - DOMAIN-SUFFIX,radioahang.com
+  - DOMAIN-SUFFIX,radinjewelsgallery.com
   - DOMAIN-SUFFIX,radiofarda.com
-  - DOMAIN-SUFFIX,radiojavan.com
-  - DOMAIN-SUFFIX,radiokodak.com
-  - DOMAIN-SUFFIX,radiomusic.app
+  - DOMAIN-SUFFIX,radiojavan-iran.com
+  - DOMAIN-SUFFIX,radiojavanhd.com
+  - DOMAIN-SUFFIX,radiokurdmusic.org
+  - DOMAIN-SUFFIX,radiopaedia.org
   - DOMAIN-SUFFIX,rahapharm.com
   - DOMAIN-SUFFIX,rahava.net
   - DOMAIN-SUFFIX,rahavard365.com
   - DOMAIN-SUFFIX,rahbal.com
   - DOMAIN-SUFFIX,raheeno.com
   - DOMAIN-SUFFIX,rahnamapress.com
-  - DOMAIN-SUFFIX,railway.com
+  - DOMAIN-SUFFIX,rajanews.com
   - DOMAIN-SUFFIX,rajwap.biz
+  - DOMAIN-SUFFIX,rampagemoviz.com
   - DOMAIN-SUFFIX,ramzarz.news
   - DOMAIN-SUFFIX,ramzinex.com
-  - DOMAIN-SUFFIX,randoteam.com
+  - DOMAIN-SUFFIX,randeno.com
+  - DOMAIN-SUFFIX,rangdaneshop.com
   - DOMAIN-SUFFIX,rangoabzar.com
-  - DOMAIN-SUFFIX,ranirco.com
   - DOMAIN-SUFFIX,rapelust.com
-  - DOMAIN-SUFFIX,rasadeghtesadi.com
   - DOMAIN-SUFFIX,rasamotor.co
-  - DOMAIN-SUFFIX,rasazaban.com
   - DOMAIN-SUFFIX,rasekhoon.net
   - DOMAIN-SUFFIX,raseshrehab.com
   - DOMAIN-SUFFIX,rasmio.com
   - DOMAIN-SUFFIX,rastegarsanat.com
-  - DOMAIN-SUFFIX,rateyourmusic.com
-  - DOMAIN-SUFFIX,ravandarman.com
+  - DOMAIN-SUFFIX,rasulkhayat.com
+  - DOMAIN-SUFFIX,ravaan.co
+  - DOMAIN-SUFFIX,ravanaramclinic.com
   - DOMAIN-SUFFIX,ravanroshd.com
   - DOMAIN-SUFFIX,ravazadeh.com
   - DOMAIN-SUFFIX,raveshop.org
+  - DOMAIN-SUFFIX,ravoapp.site
+  - DOMAIN-SUFFIX,rayamakeup.co
   - DOMAIN-SUFFIX,rayamarketing.com
   - DOMAIN-SUFFIX,rayanvand.top
-  - DOMAIN-SUFFIX,raycamovie.com
+  - DOMAIN-SUFFIX,rayehegostar.com
   - DOMAIN-SUFFIX,razgosha.com
-  - DOMAIN-SUFFIX,realtimedentist.com
-  - DOMAIN-SUFFIX,recu.me
+  - DOMAIN-SUFFIX,reachporn.com
   - DOMAIN-SUFFIX,red90.xyz
   - DOMAIN-SUFFIX,reddit.com
+  - DOMAIN-SUFFIX,redduck.cc
   - DOMAIN-SUFFIX,redgifs.com
-  - DOMAIN-SUFFIX,redgolden.net
+  - DOMAIN-SUFFIX,redporn.porn
   - DOMAIN-SUFFIX,redtube.com
-  - DOMAIN-SUFFIX,redtube.net
-  - DOMAIN-SUFFIX,reelz.social
+  - DOMAIN-SUFFIX,redwap.sex
   - DOMAIN-SUFFIX,refahgostar.com
   - DOMAIN-SUFFIX,reishop.co
   - DOMAIN-SUFFIX,remiixbaz.com
-  - DOMAIN-SUFFIX,remixjavan.com
   - DOMAIN-SUFFIX,remove.bg
-  - DOMAIN-SUFFIX,renamereptiliantrance.com
+  - DOMAIN-SUFFIX,renault-iran.com
   - DOMAIN-SUFFIX,renderz.app
   - DOMAIN-SUFFIX,resanejavan.net
   - DOMAIN-SUFFIX,reuters.com
   - DOMAIN-SUFFIX,rewardjoy.com
   - DOMAIN-SUFFIX,rexmoviz.site
+  - DOMAIN-SUFFIX,rexporn.io
   - DOMAIN-SUFFIX,reygiri.com
   - DOMAIN-SUFFIX,reyhankala.com
-  - DOMAIN-SUFFIX,rezanaseri.com
   - DOMAIN-SUFFIX,rezvanpakhsh.com
-  - DOMAIN-SUFFIX,rfa.org
   - DOMAIN-SUFFIX,rhinomenu.com
   - DOMAIN-SUFFIX,ri3.gallery
   - DOMAIN-SUFFIX,richgemshop.com
   - DOMAIN-SUFFIX,riimella.com
+  - DOMAIN-SUFFIX,rio.coffee
+  - DOMAIN-SUFFIX,risman.app
   - DOMAIN-SUFFIX,riverpoker.com
   - DOMAIN-SUFFIX,rkisho.com
-  - DOMAIN-SUFFIX,rm358.com
   - DOMAIN-SUFFIX,roblox.com
-  - DOMAIN-SUFFIX,rockstargames.com
+  - DOMAIN-SUFFIX,rogga.store
+  - DOMAIN-SUFFIX,rojagoldgallery.com
   - DOMAIN-SUFFIX,rojashop.com
-  - DOMAIN-SUFFIX,rokna.net
+  - DOMAIN-SUFFIX,rojavshop.com
   - DOMAIN-SUFFIX,roliascan.com
   - DOMAIN-SUFFIX,roman-one1.com
   - DOMAIN-SUFFIX,romanino.site
-  - DOMAIN-SUFFIX,romspure.cc
+  - DOMAIN-SUFFIX,romsgames.net
+  - DOMAIN-SUFFIX,roomod.com
   - DOMAIN-SUFFIX,rooyandarou.com
   - DOMAIN-SUFFIX,roozaneh.net
-  - DOMAIN-SUFFIX,rooziato.com
   - DOMAIN-SUFFIX,rosa-boutique.com
   - DOMAIN-SUFFIX,roseoj.com
+  - DOMAIN-SUFFIX,roshanaie.com
   - DOMAIN-SUFFIX,roshdafza.top
-  - DOMAIN-SUFFIX,roshy.tv
   - DOMAIN-SUFFIX,rotakhtiworld.com
+  - DOMAIN-SUFFIX,rotbesazechatredanesh.com
   - DOMAIN-SUFFIX,rottentomatoes.com
+  - DOMAIN-SUFFIX,rou.video
   - DOMAIN-SUFFIX,router-network.com
   - DOMAIN-SUFFIX,royalclubb.com
   - DOMAIN-SUFFIX,royalhyper.com
   - DOMAIN-SUFFIX,royalnahal.com
   - DOMAIN-SUFFIX,royamattress.com
-  - DOMAIN-SUFFIX,royaortopedy.com
-  - DOMAIN-SUFFIX,rozbano.com
   - DOMAIN-SUFFIX,rozhia.com
   - DOMAIN-SUFFIX,rozholit.com
   - DOMAIN-SUFFIX,rozmusic.com
-  - DOMAIN-SUFFIX,rpbeat.com
   - DOMAIN-SUFFIX,rtonlinestore.com
   - DOMAIN-SUFFIX,rubixfa.hair
   - DOMAIN-SUFFIX,rueino.com
-  - DOMAIN-SUFFIX,rule34.gg
   - DOMAIN-SUFFIX,rule34.us
   - DOMAIN-SUFFIX,rule34.world
   - DOMAIN-SUFFIX,rule34.xxx
   - DOMAIN-SUFFIX,rule34.xyz
+  - DOMAIN-SUFFIX,rule34gen.com
   - DOMAIN-SUFFIX,rule34video.com
   - DOMAIN-SUFFIX,runruneando.com
   - DOMAIN-SUFFIX,runway.com
-  - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,rusoska.com
-  - DOMAIN-SUFFIX,ruspornxxx.top
-  - DOMAIN-SUFFIX,rustore.ru
   - DOMAIN-SUFFIX,rutracker.org
   - DOMAIN-SUFFIX,rutube.ru
+  - DOMAIN-SUFFIX,ryve.app
   - DOMAIN-SUFFIX,s313tc.com
-  - DOMAIN-SUFFIX,saat24.news
+  - DOMAIN-SUFFIX,saatalef.com
   - DOMAIN-SUFFIX,saatchico.com
+  - DOMAIN-SUFFIX,saateemami.com
+  - DOMAIN-SUFFIX,saatvanak.com
   - DOMAIN-SUFFIX,sabacyclet.com
-  - DOMAIN-SUFFIX,sabaprofile.com
   - DOMAIN-SUFFIX,sabinarya.com
   - DOMAIN-SUFFIX,saboori189.com
-  - DOMAIN-SUFFIX,sabtefarda.org
+  - DOMAIN-SUFFIX,saburiplus.com
+  - DOMAIN-SUFFIX,sabzdentalclinic.com
   - DOMAIN-SUFFIX,sabzmedia.com
   - DOMAIN-SUFFIX,sabznama.top
+  - DOMAIN-SUFFIX,sabzset.com
   - DOMAIN-SUFFIX,sadidhub.com
   - DOMAIN-SUFFIX,saeidhamidzade.com
   - DOMAIN-SUFFIX,safabet.com
@@ -2388,10 +2440,9 @@ payload:
   - DOMAIN-SUFFIX,safelinka.com
   - DOMAIN-SUFFIX,safety.google
   - DOMAIN-SUFFIX,saffat.net
-  - DOMAIN-SUFFIX,sagepub.com
+  - DOMAIN-SUFFIX,saffronaghele.com
+  - DOMAIN-SUFFIX,safirfardis.com
   - DOMAIN-SUFFIX,sahamyab.com
-  - DOMAIN-SUFFIX,sahardadardress.com
-  - DOMAIN-SUFFIX,sahelbaratii.com
   - DOMAIN-SUFFIX,sahibinden.com
   - DOMAIN-SUFFIX,sainacharm.com
   - DOMAIN-SUFFIX,saipacorp.com
@@ -2400,20 +2451,21 @@ payload:
   - DOMAIN-SUFFIX,salamatnews.com
   - DOMAIN-SUFFIX,salamdonya.com
   - DOMAIN-SUFFIX,salamnini.com
+  - DOMAIN-SUFFIX,salamsakhteman.com
   - DOMAIN-SUFFIX,salehabad.org
   - DOMAIN-SUFFIX,salimclinic24.com
   - DOMAIN-SUFFIX,salimiorg.com
   - DOMAIN-SUFFIX,salmator.com
   - DOMAIN-SUFFIX,salonniaz.com
-  - DOMAIN-SUFFIX,samaaryanic.com
   - DOMAIN-SUFFIX,samad.app
   - DOMAIN-SUFFIX,samanehha.com
-  - DOMAIN-SUFFIX,samfw.com
-  - DOMAIN-SUFFIX,sampadline.site
   - DOMAIN-SUFFIX,samservice.net
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,sanaap.co
   - DOMAIN-SUFFIX,sanabook.com
+  - DOMAIN-SUFFIX,sanapezeshki.com
+  - DOMAIN-SUFFIX,sandafashionshop.com
+  - DOMAIN-SUFFIX,sandalheydari.com
   - DOMAIN-SUFFIX,sangarzadeh.com
   - DOMAIN-SUFFIX,sangevazin.com
   - DOMAIN-SUFFIX,sangshenas.com
@@ -2421,166 +2473,139 @@ payload:
   - DOMAIN-SUFFIX,sanjesh.org
   - DOMAIN-SUFFIX,sarabara.com
   - DOMAIN-SUFFIX,saradahentai.com
-  - DOMAIN-SUFFIX,saraficrypto.com
+  - DOMAIN-SUFFIX,saraf.app
   - DOMAIN-SUFFIX,sarafijafari.com
-  - DOMAIN-SUFFIX,sarak-co.com
-  - DOMAIN-SUFFIX,sarayeabzar.co
+  - DOMAIN-SUFFIX,sarafiplus.com
   - DOMAIN-SUFFIX,sarayedanesh.com
-  - DOMAIN-SUFFIX,sarayonline.com
-  - DOMAIN-SUFFIX,sarebankala.com
+  - DOMAIN-SUFFIX,sarbazmoshaver.com
   - DOMAIN-SUFFIX,sariasan.com
   - DOMAIN-SUFFIX,sarimusic.in
-  - DOMAIN-SUFFIX,saringold.com
-  - DOMAIN-SUFFIX,sarirdigital.com
-  - DOMAIN-SUFFIX,sarmayegozarebartar.com
-  - DOMAIN-SUFFIX,sarmayex.com
   - DOMAIN-SUFFIX,sarpoosh.com
   - DOMAIN-SUFFIX,sarrast.com
   - DOMAIN-SUFFIX,sarvban.com
   - DOMAIN-SUFFIX,satisho.com
-  - DOMAIN-SUFFIX,satraa.com
+  - DOMAIN-SUFFIX,save-from-insta.com
   - DOMAIN-SUFFIX,saveporn.net
   - DOMAIN-SUFFIX,savetik.co
   - DOMAIN-SUFFIX,saynascarf.com
   - DOMAIN-SUFFIX,sazehgostar.com
-  - DOMAIN-SUFFIX,sazeplus.com
-  - DOMAIN-SUFFIX,sazforoosh.com
   - DOMAIN-SUFFIX,sazgar.com
-  - DOMAIN-SUFFIX,sberkassa.site
+  - DOMAIN-SUFFIX,sb24.com
   - DOMAIN-SUFFIX,sbobet.com
-  - DOMAIN-SUFFIX,scanteb.com
   - DOMAIN-SUFFIX,scarf-set.com
   - DOMAIN-SUFFIX,sci-hub.ru
   - DOMAIN-SUFFIX,sci-hub.su
   - DOMAIN-SUFFIX,scmico.com
-  - DOMAIN-SUFFIX,scopus.com
   - DOMAIN-SUFFIX,sdult.com
-  - DOMAIN-SUFFIX,sdwpo.fun
-  - DOMAIN-SUFFIX,se-video.com
   - DOMAIN-SUFFIX,se7en.photo
-  - DOMAIN-SUFFIX,secrets.ai
   - DOMAIN-SUFFIX,sedatoseda.com
   - DOMAIN-SUFFIX,see5.net
-  - DOMAIN-SUFFIX,seemorgh.com
-  - DOMAIN-SUFFIX,sekeha.com
-  - DOMAIN-SUFFIX,seksavid.com
-  - DOMAIN-SUFFIX,seksibiepha.com
-  - DOMAIN-SUFFIX,semanwear.com
+  - DOMAIN-SUFFIX,seetshop.com
+  - DOMAIN-SUFFIX,seksohub.com
+  - DOMAIN-SUFFIX,senpai-shop.com
   - DOMAIN-SUFFIX,sensishopping.com
-  - DOMAIN-SUFFIX,seojetting.com
   - DOMAIN-SUFFIX,sepahanbattery.com
-  - DOMAIN-SUFFIX,sepehrino.com
-  - DOMAIN-SUFFIX,sepidmusic.com
+  - DOMAIN-SUFFIX,sepahansc.com
   - DOMAIN-SUFFIX,sepidz.com
   - DOMAIN-SUFFIX,sepordeh.com
   - DOMAIN-SUFFIX,serajbookshop.com
-  - DOMAIN-SUFFIX,seratnews.com
   - DOMAIN-SUFFIX,sergestyle.com
-  - DOMAIN-SUFFIX,serieomran.com
-  - DOMAIN-SUFFIX,serpapi.com
   - DOMAIN-SUFFIX,servatmandi.com
   - DOMAIN-SUFFIX,setare.com
   - DOMAIN-SUFFIX,setaresim.com
-  - DOMAIN-SUFFIX,setmen.com
   - DOMAIN-SUFFIX,sevilmusics.com
   - DOMAIN-SUFFIX,sex-irani.com
-  - DOMAIN-SUFFIX,sex6x.com
-  - DOMAIN-SUFFIX,sexable.tv
-  - DOMAIN-SUFFIX,sexalarab.net
+  - DOMAIN-SUFFIX,sex.com
+  - DOMAIN-SUFFIX,sex0098.com
+  - DOMAIN-SUFFIX,sex021.com
+  - DOMAIN-SUFFIX,sex1x.to
   - DOMAIN-SUFFIX,sexbebin.com
-  - DOMAIN-SUFFIX,sexerbi.com
   - DOMAIN-SUFFIX,sexfilme.work
   - DOMAIN-SUFFIX,sexfilmy.monster
   - DOMAIN-SUFFIX,sexient.com
   - DOMAIN-SUFFIX,sexiha.cam
-  - DOMAIN-SUFFIX,sexkomix22.com
+  - DOMAIN-SUFFIX,sexiha.com
   - DOMAIN-SUFFIX,sexmoi.cyou
   - DOMAIN-SUFFIX,sexodama.com
+  - DOMAIN-SUFFIX,sexpester.com
   - DOMAIN-SUFFIX,sextb.net
   - DOMAIN-SUFFIX,sexvid.pro
   - DOMAIN-SUFFIX,sexvid.xxx
+  - DOMAIN-SUFFIX,sexwabs.com
+  - DOMAIN-SUFFIX,sexytamilvideos.com
   - DOMAIN-SUFFIX,sfiord.com
   - DOMAIN-SUFFIX,sgp.family
   - DOMAIN-SUFFIX,sgpco.com
-  - DOMAIN-SUFFIX,shabakehchi.com
-  - DOMAIN-SUFFIX,shabkadeh.com
   - DOMAIN-SUFFIX,shaboneh.com
-  - DOMAIN-SUFFIX,shabtravel.com
+  - DOMAIN-SUFFIX,shadboom.com
   - DOMAIN-SUFFIX,shadima.com
   - DOMAIN-SUFFIX,shafaghmode.com
   - DOMAIN-SUFFIX,shafaghnews.com
+  - DOMAIN-SUFFIX,shafaqna.com
   - DOMAIN-SUFFIX,shah.bet
-  - DOMAIN-SUFFIX,shahinmotor.com
+  - DOMAIN-SUFFIX,shahistore.com
   - DOMAIN-SUFFIX,shahkids.com
   - DOMAIN-SUFFIX,shahr-iphone.com
   - DOMAIN-SUFFIX,shahr24.com
   - DOMAIN-SUFFIX,shahrahan.com
   - DOMAIN-SUFFIX,shahrcomputer.com
   - DOMAIN-SUFFIX,shahrekhabar.com
-  - DOMAIN-SUFFIX,shahresandal.com
-  - DOMAIN-SUFFIX,shahreyaragh.com
-  - DOMAIN-SUFFIX,shahrezaban.com
+  - DOMAIN-SUFFIX,shahreroghan.com
   - DOMAIN-SUFFIX,shahrinja.com
   - DOMAIN-SUFFIX,shahrpet.com
   - DOMAIN-SUFFIX,shahrsport.com
+  - DOMAIN-SUFFIX,shahrwax.com
   - DOMAIN-SUFFIX,shahvani.com
   - DOMAIN-SUFFIX,shahvani.me
   - DOMAIN-SUFFIX,shahvatnak.com
   - DOMAIN-SUFFIX,shailyy.com
-  - DOMAIN-SUFFIX,shamana.food
   - DOMAIN-SUFFIX,shamim313.com
+  - DOMAIN-SUFFIX,shamsshoes.com
   - DOMAIN-SUFFIX,shareanynudes.com
-  - DOMAIN-SUFFIX,sharemods.com
+  - DOMAIN-SUFFIX,shareitlite.com
   - DOMAIN-SUFFIX,sharif.edu
-  - DOMAIN-SUFFIX,sharrgh.com
-  - DOMAIN-SUFFIX,shatranj.me
   - DOMAIN-SUFFIX,shayanews.com
   - DOMAIN-SUFFIX,sheeshfans.com
-  - DOMAIN-SUFFIX,shein.com
-  - DOMAIN-SUFFIX,sheitoni.com
+  - DOMAIN-SUFFIX,shekarishoop.com
   - DOMAIN-SUFFIX,sheltertm.com
-  - DOMAIN-SUFFIX,shemaletubevideos.com
   - DOMAIN-SUFFIX,shematic.co
-  - DOMAIN-SUFFIX,shemshetala.com
   - DOMAIN-SUFFIX,sherafit.com
   - DOMAIN-SUFFIX,sherenab.com
-  - DOMAIN-SUFFIX,sherepaak.com
   - DOMAIN-SUFFIX,shermila.net
-  - DOMAIN-SUFFIX,sheyda.com
   - DOMAIN-SUFFIX,sheypoor.com
-  - DOMAIN-SUFFIX,shifershoes.com
   - DOMAIN-SUFFIX,shik-music.com
+  - DOMAIN-SUFFIX,shikkhooneh.com
+  - DOMAIN-SUFFIX,shikshim.com
+  - DOMAIN-SUFFIX,shimashoes.com
   - DOMAIN-SUFFIX,shimenshop.com
-  - DOMAIN-SUFFIX,shiningawards.com
+  - DOMAIN-SUFFIX,shinerozh.com
   - DOMAIN-SUFFIX,shirazbeauty.com
   - DOMAIN-SUFFIX,shirazsocial.com
   - DOMAIN-SUFFIX,shiraztakhfif.com
-  - DOMAIN-SUFFIX,shirazuschool.com
   - DOMAIN-SUFFIX,shirbet.com
   - DOMAIN-SUFFIX,shirinak182.com
   - DOMAIN-SUFFIX,shirinasalm.com
   - DOMAIN-SUFFIX,shirinihajkhalifeh.com
-  - DOMAIN-SUFFIX,shivaamvaj.com
+  - DOMAIN-SUFFIX,shishdong.com
   - DOMAIN-SUFFIX,shokouhedanesh.com
   - DOMAIN-SUFFIX,shoniz.com
-  - DOMAIN-SUFFIX,shop-happyland.com
-  - DOMAIN-SUFFIX,shopbani.com
   - DOMAIN-SUFFIX,shopino.app
   - DOMAIN-SUFFIX,shopshekar.com
   - DOMAIN-SUFFIX,shouder.com
   - DOMAIN-SUFFIX,showcamrips.com
-  - DOMAIN-SUFFIX,showtv.com.tr
-  - DOMAIN-SUFFIX,sib360.com
+  - DOMAIN-SUFFIX,shrmha.com
+  - DOMAIN-SUFFIX,shyfap.net
+  - DOMAIN-SUFFIX,si24.app
   - DOMAIN-SUFFIX,sibapp.com
   - DOMAIN-SUFFIX,sibbet.co
   - DOMAIN-SUFFIX,sider.ai
   - DOMAIN-SUFFIX,sidoneh.com
   - DOMAIN-SUFFIX,sidrachain.com
-  - DOMAIN-SUFFIX,sigarcenter.com
   - DOMAIN-SUFFIX,sikaap.com
+  - DOMAIN-SUFFIX,silvanstore.com
   - DOMAIN-SUFFIX,simindad.top
   - DOMAIN-SUFFIX,simkart.center
-  - DOMAIN-SUFFIX,simyaab.com
+  - DOMAIN-SUFFIX,simplayhub.online
   - DOMAIN-SUFFIX,sinainsurance.com
   - DOMAIN-SUFFIX,sinsamed.com
   - DOMAIN-SUFFIX,sinuheuniform.com
@@ -2588,221 +2613,206 @@ payload:
   - DOMAIN-SUFFIX,siska.tv
   - DOMAIN-SUFFIX,sismonibambi.com
   - DOMAIN-SUFFIX,sismoonimaryam.com
-  - DOMAIN-SUFFIX,sisoog.com
-  - DOMAIN-SUFFIX,skyqeshm.com
   - DOMAIN-SUFFIX,skyroom.online
   - DOMAIN-SUFFIX,slutr.com
   - DOMAIN-SUFFIX,smallpdf.com
   - DOMAIN-SUFFIX,snapp-box.com
-  - DOMAIN-SUFFIX,snapp.doctor
   - DOMAIN-SUFFIX,snapp.express
   - DOMAIN-SUFFIX,snapp.market
   - DOMAIN-SUFFIX,snapp.taxi
-  - DOMAIN-SUFFIX,snappcarfix.com
   - DOMAIN-SUFFIX,snapptrip.com
   - DOMAIN-SUFFIX,snaptik.app
-  - DOMAIN-SUFFIX,snpp.link
   - DOMAIN-SUFFIX,soccer365.ru
+  - DOMAIN-SUFFIX,socialmediagirls.com
   - DOMAIN-SUFFIX,socpublic.com
   - DOMAIN-SUFFIX,softgozar.com
   - DOMAIN-SUFFIX,sohashopp.com
-  - DOMAIN-SUFFIX,solbacandy.com
-  - DOMAIN-SUFFIX,solfarmer.io
+  - DOMAIN-SUFFIX,sohvapestore.com
   - DOMAIN-SUFFIX,solpick.io
-  - DOMAIN-SUFFIX,solscan.io
   - DOMAIN-SUFFIX,some.porn
-  - DOMAIN-SUFFIX,someina.com
   - DOMAIN-SUFFIX,sonatiha.com
   - DOMAIN-SUFFIX,songsara.net
   - DOMAIN-SUFFIX,soodeh.org
   - DOMAIN-SUFFIX,soolakhi.com
-  - DOMAIN-SUFFIX,soorban.com
+  - DOMAIN-SUFFIX,soorsatan.org
   - DOMAIN-SUFFIX,sopornvideos.com
+  - DOMAIN-SUFFIX,sorinsport.com
   - DOMAIN-SUFFIX,sorkhcloud.top
   - DOMAIN-SUFFIX,sorkhgol.top
-  - DOMAIN-SUFFIX,soroushdigital.com
-  - DOMAIN-SUFFIX,soulboxe.com
+  - DOMAIN-SUFFIX,soroushplus.com
   - DOMAIN-SUFFIX,soundcloud.com
-  - DOMAIN-SUFFIX,sourceforge.net
-  - DOMAIN-SUFFIX,sowve.com
   - DOMAIN-SUFFIX,spankbang.party
-  - DOMAIN-SUFFIX,spankingtube.com
+  - DOMAIN-SUFFIX,speedtest.net
   - DOMAIN-SUFFIX,speedur.org
-  - DOMAIN-SUFFIX,spinforluck.blog
   - DOMAIN-SUFFIX,spkupacademy.com
   - DOMAIN-SUFFIX,sportnavad.com
   - DOMAIN-SUFFIX,sportplus.tv
-  - DOMAIN-SUFFIX,sportybet.com
   - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,spring69maxim.online
   - DOMAIN-SUFFIX,springernature.com
-  - DOMAIN-SUFFIX,sssgram.com
+  - DOMAIN-SUFFIX,starlink.com
   - DOMAIN-SUFFIX,starsoocoffee.com
   - DOMAIN-SUFFIX,startv.com.tr
-  - DOMAIN-SUFFIX,starzmanga.com
   - DOMAIN-SUFFIX,statsinfo.co
+  - DOMAIN-SUFFIX,steamdb.info
   - DOMAIN-SUFFIX,steampowered.com
+  - DOMAIN-SUFFIX,steamunlocked.org
   - DOMAIN-SUFFIX,steelalborz.com
   - DOMAIN-SUFFIX,sticker18.com
-  - DOMAIN-SUFFIX,stockcake.com
-  - DOMAIN-SUFFIX,stocking-tease.com
   - DOMAIN-SUFFIX,stokala.com
   - DOMAIN-SUFFIX,ston.fi
   - DOMAIN-SUFFIX,stopqeshm.co
+  - DOMAIN-SUFFIX,storage.money
   - DOMAIN-SUFFIX,storiesig.info
-  - DOMAIN-SUFFIX,strava.com
   - DOMAIN-SUFFIX,streamruby.com
   - DOMAIN-SUFFIX,streetartutopia.com
   - DOMAIN-SUFFIX,strikeout.im
+  - DOMAIN-SUFFIX,strip2.co
   - DOMAIN-SUFFIX,stripchat.com
-  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripchat.porn
   - DOMAIN-SUFFIX,subdl.com
   - DOMAIN-SUFFIX,subf2m.co
   - DOMAIN-SUFFIX,subgram.org
-  - DOMAIN-SUFFIX,subtitlecat.com
+  - DOMAIN-SUFFIX,subinja.com
   - DOMAIN-SUFFIX,sudoku.com
   - DOMAIN-SUFFIX,suj.mobi
   - DOMAIN-SUFFIX,summertimesaga.com
   - DOMAIN-SUFFIX,sunflower-land.com
   - DOMAIN-SUFFIX,sunich.org
   - DOMAIN-SUFFIX,sunista.info
-  - DOMAIN-SUFFIX,supercell.com
+  - DOMAIN-SUFFIX,sunmiveh.com
+  - DOMAIN-SUFFIX,supabase.com
   - DOMAIN-SUFFIX,superpsx.com
   - DOMAIN-SUFFIX,surawshop.com
-  - DOMAIN-SUFFIX,surenamarkets.com
-  - DOMAIN-SUFFIX,surfaceiran.com
-  - DOMAIN-SUFFIX,sweetscent.store
   - DOMAIN-SUFFIX,sxyprn.com
   - DOMAIN-SUFFIX,sxyprn.net
   - DOMAIN-SUFFIX,syma-iran.com
-  - DOMAIN-SUFFIX,systemgroup.net
   - DOMAIN-SUFFIX,szex.monster
-  - DOMAIN-SUFFIX,szex.xyz
   - DOMAIN-SUFFIX,t.me
-  - DOMAIN-SUFFIX,t1movie.com
   - DOMAIN-SUFFIX,t2pooshak1.com
+  - DOMAIN-SUFFIX,t66y.com
   - DOMAIN-SUFFIX,taaghche.com
-  - DOMAIN-SUFFIX,taajkala.com
   - DOMAIN-SUFFIX,taavhealth.com
   - DOMAIN-SUFFIX,tabamic.com
   - DOMAIN-SUFFIX,tabamusic.com
   - DOMAIN-SUFFIX,tabangohar.com
   - DOMAIN-SUFFIX,tabarsi-uast.com
   - DOMAIN-SUFFIX,tabdeal.org
-  - DOMAIN-SUFFIX,tabdil24.net
+  - DOMAIN-SUFFIX,tabdil.app
   - DOMAIN-SUFFIX,tabiat-erp.com
   - DOMAIN-SUFFIX,tabibino.com
+  - DOMAIN-SUFFIX,tablotala.app
   - DOMAIN-SUFFIX,taboo-game.com
+  - DOMAIN-SUFFIX,taboodude.com
+  - DOMAIN-SUFFIX,tabor.ru
   - DOMAIN-SUFFIX,tabrizshik.com
   - DOMAIN-SUFFIX,tafrihan.com
   - DOMAIN-SUFFIX,taftehtex.com
   - DOMAIN-SUFFIX,taghvim.com
+  - DOMAIN-SUFFIX,tagmond.com
   - DOMAIN-SUFFIX,tahagasht.com
   - DOMAIN-SUFFIX,tahlilbazaar.com
   - DOMAIN-SUFFIX,tahlilgaran.org
   - DOMAIN-SUFFIX,tahrir20.com
   - DOMAIN-SUFFIX,tahsilatetakmili.com
+  - DOMAIN-SUFFIX,tahsilico.com
   - DOMAIN-SUFFIX,tajhizyaragh.com
   - DOMAIN-SUFFIX,tajmusics.com
   - DOMAIN-SUFFIX,tajnoghreh.com
   - DOMAIN-SUFFIX,tak2irx2bet.xyz
   - DOMAIN-SUFFIX,takbet.com
+  - DOMAIN-SUFFIX,takhfifaneh.com
   - DOMAIN-SUFFIX,takhtegachi.com
-  - DOMAIN-SUFFIX,takintaj.com
   - DOMAIN-SUFFIX,takkalaban.com
   - DOMAIN-SUFFIX,takl.ink
+  - DOMAIN-SUFFIX,takmili.com
   - DOMAIN-SUFFIX,takrazm.com
-  - DOMAIN-SUFFIX,taksanieh.com
   - DOMAIN-SUFFIX,taktaraneh.com
   - DOMAIN-SUFFIX,taktemp.com
   - DOMAIN-SUFFIX,taktube.net
-  - DOMAIN-SUFFIX,talab.org
-  - DOMAIN-SUFFIX,talaboard.com
+  - DOMAIN-SUFFIX,talabash.com
   - DOMAIN-SUFFIX,talaghesti.com
   - DOMAIN-SUFFIX,talagram.org
-  - DOMAIN-SUFFIX,talaland.net
   - DOMAIN-SUFFIX,talamin.com
-  - DOMAIN-SUFFIX,talamode.com
-  - DOMAIN-SUFFIX,talanew.sbs
   - DOMAIN-SUFFIX,talfiqehonar.com
   - DOMAIN-SUFFIX,tamadkala.com
+  - DOMAIN-SUFFIX,tamasha.com
   - DOMAIN-SUFFIX,tamilamezon.com
   - DOMAIN-SUFFIX,tamineto.com
-  - DOMAIN-SUFFIX,tanasob-online.com
   - DOMAIN-SUFFIX,tandisceramic.com
   - DOMAIN-SUFFIX,tandisjewelry.com
   - DOMAIN-SUFFIX,tanedorost.com
+  - DOMAIN-SUFFIX,taniino.com
   - DOMAIN-SUFFIX,tanzib.com
   - DOMAIN-SUFFIX,tap-coin.de
   - DOMAIN-SUFFIX,tapeshmusic.com
   - DOMAIN-SUFFIX,tapsi.food
   - DOMAIN-SUFFIX,tapsi.shop
   - DOMAIN-SUFFIX,taraabar.net
-  - DOMAIN-SUFFIX,tarafdari.com
-  - DOMAIN-SUFFIX,tarasahami.com
   - DOMAIN-SUFFIX,taraz.org
   - DOMAIN-SUFFIX,target.com
+  - DOMAIN-SUFFIX,tarh-tojihi.com
+  - DOMAIN-SUFFIX,tarh2tarh.com
   - DOMAIN-SUFFIX,tarhpik.com
   - DOMAIN-SUFFIX,tarikhema.org
-  - DOMAIN-SUFFIX,tarjomic.com
   - DOMAIN-SUFFIX,tashrifatshamsvip.com
   - DOMAIN-SUFFIX,tasvirezendegi.com
-  - DOMAIN-SUFFIX,tavakolisaffron.com
-  - DOMAIN-SUFFIX,tavakoliwatchgroup.com
-  - DOMAIN-SUFFIX,tavirok.online
+  - DOMAIN-SUFFIX,taxi69.com
+  - DOMAIN-SUFFIX,tbshikrasht.com
   - DOMAIN-SUFFIX,teamskeet.com
   - DOMAIN-SUFFIX,tebeeslamimarkazi.com
   - DOMAIN-SUFFIX,tebinja.com
+  - DOMAIN-SUFFIX,teccaf.com
   - DOMAIN-SUFFIX,technoav.com
   - DOMAIN-SUFFIX,technolife.com
-  - DOMAIN-SUFFIX,techplaygames.com
+  - DOMAIN-SUFFIX,techondicas.com
   - DOMAIN-SUFFIX,techpowerup.com
-  - DOMAIN-SUFFIX,techsiro.com
+  - DOMAIN-SUFFIX,teenager365.to
   - DOMAIN-SUFFIX,teh-music.com
   - DOMAIN-SUFFIX,tehlux.com
   - DOMAIN-SUFFIX,tehranbotick.com
   - DOMAIN-SUFFIX,tehranearclinic.com
   - DOMAIN-SUFFIX,tehrangaming.com
+  - DOMAIN-SUFFIX,tehranghest.com
+  - DOMAIN-SUFFIX,tehranlight.com
   - DOMAIN-SUFFIX,tehranmelody.com
   - DOMAIN-SUFFIX,tehranortopedy.com
   - DOMAIN-SUFFIX,tehranps.com
-  - DOMAIN-SUFFIX,tehranserver.net
-  - DOMAIN-SUFFIX,tehranspeaker.com
+  - DOMAIN-SUFFIX,tehransazan.com
   - DOMAIN-SUFFIX,tehrantaekwondo.com
   - DOMAIN-SUFFIX,tehrantooti.com
   - DOMAIN-SUFFIX,tejaratban.top
-  - DOMAIN-SUFFIX,tejaratnews.com
+  - DOMAIN-SUFFIX,tejaratkhane.net
+  - DOMAIN-SUFFIX,telavang.com
+  - DOMAIN-SUFFIX,telebotcreator.com
   - DOMAIN-SUFFIX,telegra.ph
   - DOMAIN-SUFFIX,telegram.org
   - DOMAIN-SUFFIX,telegramvpn.org
+  - DOMAIN-SUFFIX,telemetr.io
   - DOMAIN-SUFFIX,telephonekhooneh.com
-  - DOMAIN-SUFFIX,telewebion.net
-  - DOMAIN-SUFFIX,temp-number.com
+  - DOMAIN-SUFFIX,televika.com
   - DOMAIN-SUFFIX,templetoons.com
-  - DOMAIN-SUFFIX,tena.cl
   - DOMAIN-SUFFIX,tepka.top
   - DOMAIN-SUFFIX,terabox.app
-  - DOMAIN-SUFFIX,terdopans.xyz
   - DOMAIN-SUFFIX,teslakala.com
   - DOMAIN-SUFFIX,test-english.com
-  - DOMAIN-SUFFIX,test-uz.ru
   - DOMAIN-SUFFIX,test787.com
   - DOMAIN-SUFFIX,tetalla.bond
   - DOMAIN-SUFFIX,tetalla.com
-  - DOMAIN-SUFFIX,tethera.io
+  - DOMAIN-SUFFIX,tetalla.org
   - DOMAIN-SUFFIX,tetherhome.org
+  - DOMAIN-SUFFIX,tetherland.com
   - DOMAIN-SUFFIX,tethernovin.com
-  - DOMAIN-SUFFIX,tgbourse.com
+  - DOMAIN-SUFFIX,tetrapay.online
+  - DOMAIN-SUFFIX,textfa.net
   - DOMAIN-SUFFIX,tgju.org
-  - DOMAIN-SUFFIX,tgramsearch.com
-  - DOMAIN-SUFFIX,tgstat.com
   - DOMAIN-SUFFIX,tgtsporn.com
   - DOMAIN-SUFFIX,thatpervert.com
+  - DOMAIN-SUFFIX,thdorsan.com
+  - DOMAIN-SUFFIX,the-ffiri.com
   - DOMAIN-SUFFIX,thedramagallery.com
   - DOMAIN-SUFFIX,thefreechart.com
   - DOMAIN-SUFFIX,thegay.com
-  - DOMAIN-SUFFIX,thehentai.net
-  - DOMAIN-SUFFIX,thenarma.com
   - DOMAIN-SUFFIX,thepornbang.com
   - DOMAIN-SUFFIX,thepornjoy.org
   - DOMAIN-SUFFIX,thepornlinks.com
@@ -2811,42 +2821,44 @@ payload:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threedify.org
   - DOMAIN-SUFFIX,tiamkids.com
+  - DOMAIN-SUFFIX,ticktackgallery.com
+  - DOMAIN-SUFFIX,tidevpn.io
   - DOMAIN-SUFFIX,tigardmotor.com
-  - DOMAIN-SUFFIX,tikkhan.com
-  - DOMAIN-SUFFIX,tiktarh.com
+  - DOMAIN-SUFFIX,tiipnoo.com
+  - DOMAIN-SUFFIX,tikban.com
+  - DOMAIN-SUFFIX,tikdars.com
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tileiran.co
-  - DOMAIN-SUFFIX,timchegold.com
   - DOMAIN-SUFFIX,timeanddate.com
   - DOMAIN-SUFFIX,timefriend.net
+  - DOMAIN-SUFFIX,timetrade.live
   - DOMAIN-SUFFIX,tinextco.com
   - DOMAIN-SUFFIX,tinpooshak.com
   - DOMAIN-SUFFIX,tipaxco.com
-  - DOMAIN-SUFFIX,tisacase.com
-  - DOMAIN-SUFFIX,titrebartar.com
+  - DOMAIN-SUFFIX,tipnety.com
+  - DOMAIN-SUFFIX,titigoll.com
   - DOMAIN-SUFFIX,tivargold.com
   - DOMAIN-SUFFIX,tiwall.com
   - DOMAIN-SUFFIX,tizline.tv
   - DOMAIN-SUFFIX,tjk.org
   - DOMAIN-SUFFIX,tlauncher.org
-  - DOMAIN-SUFFIX,tlscontact.com
   - DOMAIN-SUFFIX,tnaflix.com
-  - DOMAIN-SUFFIX,tnovin.com
   - DOMAIN-SUFFIX,to-get-laid.com
-  - DOMAIN-SUFFIX,tobaccoiran.co
-  - DOMAIN-SUFFIX,tochal.gold
+  - DOMAIN-SUFFIX,tochal.org
+  - DOMAIN-SUFFIX,tofangchi93.com
   - DOMAIN-SUFFIX,tokeniko.com
-  - DOMAIN-SUFFIX,tolideirani.com
   - DOMAIN-SUFFIX,tomanpay.co
   - DOMAIN-SUFFIX,tombolaplus.com
-  - DOMAIN-SUFFIX,toorangco.com
+  - DOMAIN-SUFFIX,tonpick.game
+  - DOMAIN-SUFFIX,toolschi.com
   - DOMAIN-SUFFIX,toosarax.com
   - DOMAIN-SUFFIX,tooti.to
   - DOMAIN-SUFFIX,top-mods.com
+  - DOMAIN-SUFFIX,top-toones.com
   - DOMAIN-SUFFIX,topgem.shop
   - DOMAIN-SUFFIX,tophd.xxx
   - DOMAIN-SUFFIX,topickshop.com
-  - DOMAIN-SUFFIX,topporno.net
+  - DOMAIN-SUFFIX,toplearn.com
   - DOMAIN-SUFFIX,toppornsites.com
   - DOMAIN-SUFFIX,topvid.tv
   - DOMAIN-SUFFIX,toran81c.com
@@ -2855,196 +2867,202 @@ payload:
   - DOMAIN-SUFFIX,torobpay.com
   - DOMAIN-SUFFIX,tosinso.com
   - DOMAIN-SUFFIX,tp-link.com
-  - DOMAIN-SUFFIX,tractor-club.com
-  - DOMAIN-SUFFIX,trade.study
+  - DOMAIN-SUFFIX,tporn.xxx
   - DOMAIN-SUFFIX,tradingview.com
+  - DOMAIN-SUFFIX,trahkino.wiki
   - DOMAIN-SUFFIX,tranny.one
   - DOMAIN-SUFFIX,trannygem.com
   - DOMAIN-SUFFIX,transfermarkt.com
-  - DOMAIN-SUFFIX,transtxxx.com
+  - DOMAIN-SUFFIX,transflix.net
+  - DOMAIN-SUFFIX,trapay.net
   - DOMAIN-SUFFIX,trash.porn
   - DOMAIN-SUFFIX,traveltowngame.com
+  - DOMAIN-SUFFIX,trendyol-milla.com
   - DOMAIN-SUFFIX,trendyporn.com
   - DOMAIN-SUFFIX,triboon.net
+  - DOMAIN-SUFFIX,tronpick.io
   - DOMAIN-SUFFIX,truyen-hentai.com
   - DOMAIN-SUFFIX,tsetmc.com
   - DOMAIN-SUFFIX,ttttt345oo.com
   - DOMAIN-SUFFIX,tube8.fr
-  - DOMAIN-SUFFIX,tubebdsm.com
   - DOMAIN-SUFFIX,tubepornclassic.com
-  - DOMAIN-SUFFIX,tubezaur.com
+  - DOMAIN-SUFFIX,tukanim.com
   - DOMAIN-SUFFIX,tukif.porn
-  - DOMAIN-SUFFIX,tukrd.com
-  - DOMAIN-SUFFIX,tulikamode.com
   - DOMAIN-SUFFIX,tumblr.com
-  - DOMAIN-SUFFIX,turbo.az
+  - DOMAIN-SUFFIX,tuning-monster.com
   - DOMAIN-SUFFIX,turboscribe.ai
+  - DOMAIN-SUFFIX,turk-dl.org
   - DOMAIN-SUFFIX,turkeymetalshop.com
   - DOMAIN-SUFFIX,tvoe-porno.click
+  - DOMAIN-SUFFIX,twinkaboo.com
   - DOMAIN-SUFFIX,twister.porn
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,twittervideodownloader.com
+  - DOMAIN-SUFFIX,twkan.com
+  - DOMAIN-SUFFIX,twomanga.top
   - DOMAIN-SUFFIX,twpornstars.com
-  - DOMAIN-SUFFIX,txnhh.com
-  - DOMAIN-SUFFIX,typeiran.com
+  - DOMAIN-SUFFIX,txxx.com
+  - DOMAIN-SUFFIX,tylivershop.com
+  - DOMAIN-SUFFIX,typeform.com
   - DOMAIN-SUFFIX,u-id.net
-  - DOMAIN-SUFFIX,ubelit.com
-  - DOMAIN-SUFFIX,uchi.ru
+  - DOMAIN-SUFFIX,u5s5.com
   - DOMAIN-SUFFIX,udvl.com
-  - DOMAIN-SUFFIX,uefa.com
-  - DOMAIN-SUFFIX,uhxxtube.com
+  - DOMAIN-SUFFIX,uiporn.com
   - DOMAIN-SUFFIX,ulgamda.com.tm
-  - DOMAIN-SUFFIX,umxtube.com
+  - DOMAIN-SUFFIX,ultrathots.com
   - DOMAIN-SUFFIX,unhcr.org
   - DOMAIN-SUFFIX,unibet.com.au
   - DOMAIN-SUFFIX,uniquediamondshop.com
-  - DOMAIN-SUFFIX,unlockffbeta.com
+  - DOMAIN-SUFFIX,unu.im
   - DOMAIN-SUFFIX,upera.tv
+  - DOMAIN-SUFFIX,upges.com
+  - DOMAIN-SUFFIX,uplcm.com
   - DOMAIN-SUFFIX,upmusics.com
   - DOMAIN-SUFFIX,uptvs.com
   - DOMAIN-SUFFIX,upxfile.com
   - DOMAIN-SUFFIX,uquiz.com
-  - DOMAIN-SUFFIX,usabi.li
+  - DOMAIN-SUFFIX,uraman.shop
+  - DOMAIN-SUFFIX,urduchudai.com
+  - DOMAIN-SUFFIX,uspoloassn.com
   - DOMAIN-SUFFIX,uwallet.biz
-  - DOMAIN-SUFFIX,v2rayng.org
-  - DOMAIN-SUFFIX,va-ne-lia.com
   - DOMAIN-SUFFIX,vaghteghabli.com
-  - DOMAIN-SUFFIX,vahidleather.com
+  - DOMAIN-SUFFIX,vahidcosmetics.com
   - DOMAIN-SUFFIX,vahidmajidi.com
-  - DOMAIN-SUFFIX,vakilai.com
-  - DOMAIN-SUFFIX,vakilkadeh.com
+  - DOMAIN-SUFFIX,vakacoffee.com
+  - DOMAIN-SUFFIX,vakiltel.org
   - DOMAIN-SUFFIX,vakilvakil.com
+  - DOMAIN-SUFFIX,valao.shop
+  - DOMAIN-SUFFIX,valazip.top
   - DOMAIN-SUFFIX,valazon.top
-  - DOMAIN-SUFFIX,vamgard.org
+  - DOMAIN-SUFFIX,vam30.com
   - DOMAIN-SUFFIX,vamipay.com
-  - DOMAIN-SUFFIX,vananews.com
   - DOMAIN-SUFFIX,vandar.io
-  - DOMAIN-SUFFIX,vapoursdaily14.com
+  - DOMAIN-SUFFIX,vapex24.com
+  - DOMAIN-SUFFIX,vapoursdaily15.com
   - DOMAIN-SUFFIX,varzesh3.com
   - DOMAIN-SUFFIX,varzeshha3-uploader.top
-  - DOMAIN-SUFFIX,vasl.social
+  - DOMAIN-SUFFIX,varzeshland.com
+  - DOMAIN-SUFFIX,vaslpro.com
   - DOMAIN-SUFFIX,vcvenglish.com
   - DOMAIN-SUFFIX,vebclinic.com
-  - DOMAIN-SUFFIX,vecteezy.com
   - DOMAIN-SUFFIX,vejin.net
   - DOMAIN-SUFFIX,venizli.com
   - DOMAIN-SUFFIX,verifymy.io
-  - DOMAIN-SUFFIX,versalikoshop.com
+  - DOMAIN-SUFFIX,versland.io
   - DOMAIN-SUFFIX,veryfreeporn.com
-  - DOMAIN-SUFFIX,vialotadom.com
-  - DOMAIN-SUFFIX,vidaneh.com
+  - DOMAIN-SUFFIX,videodropper.app
   - DOMAIN-SUFFIX,videosection.com
   - DOMAIN-SUFFIX,videosexindo.icu
-  - DOMAIN-SUFFIX,videospornogratuites.com
   - DOMAIN-SUFFIX,videosxgays.com
   - DOMAIN-SUFFIX,videoxx.com
   - DOMAIN-SUFFIX,vidful.ai
-  - DOMAIN-SUFFIX,vidzx.org
+  - DOMAIN-SUFFIX,vidogrid.ai
   - DOMAIN-SUFFIX,viggle.ai
   - DOMAIN-SUFFIX,vijgir.gold
-  - DOMAIN-SUFFIX,vimana-clothing.com
   - DOMAIN-SUFFIX,vindad.com
+  - DOMAIN-SUFFIX,vingo.camp
+  - DOMAIN-SUFFIX,violaset.com
   - DOMAIN-SUFFIX,violetmovies.com
-  - DOMAIN-SUFFIX,viphost.cloud
   - DOMAIN-SUFFIX,viptube.com
   - DOMAIN-SUFFIX,virastar.net
   - DOMAIN-SUFFIX,virasty.com
-  - DOMAIN-SUFFIX,virgool.io
+  - DOMAIN-SUFFIX,virtualvacation.us
+  - DOMAIN-SUFFIX,visaland.org
   - DOMAIN-SUFFIX,visionstory.ai
   - DOMAIN-SUFFIX,visitcenter.net
-  - DOMAIN-SUFFIX,visualcapitalist.com
-  - DOMAIN-SUFFIX,vividvisual.net
+  - DOMAIN-SUFFIX,vivishopm.com
   - DOMAIN-SUFFIX,vjav.tube
   - DOMAIN-SUFFIX,vk.ru
   - DOMAIN-SUFFIX,voanews.com
   - DOMAIN-SUFFIX,vocalremover.org
   - DOMAIN-SUFFIX,volleybox.net
-  - DOMAIN-SUFFIX,volombede.com
-  - DOMAIN-SUFFIX,volumeshaderbm.com
-  - DOMAIN-SUFFIX,vooten.com
-  - DOMAIN-SUFFIX,vpnapptoggle.com
-  - DOMAIN-SUFFIX,vpngate.net
-  - DOMAIN-SUFFIX,vpnifyapp.com
+  - DOMAIN-SUFFIX,voolak.com
+  - DOMAIN-SUFFIX,vpnhood.com
   - DOMAIN-SUFFIX,vrkala.com
+  - DOMAIN-SUFFIX,w1mp.com
   - DOMAIN-SUFFIX,w4nkr.com
+  - DOMAIN-SUFFIX,w559008qq.com
   - DOMAIN-SUFFIX,wa-nezam.org
+  - DOMAIN-SUFFIX,wallpapercave.com
   - DOMAIN-SUFFIX,wallsflow.com
   - DOMAIN-SUFFIX,walmart.com
   - DOMAIN-SUFFIX,wantino.com
-  - DOMAIN-SUFFIX,wardrone-hub.com
   - DOMAIN-SUFFIX,warmane.com
   - DOMAIN-SUFFIX,warmastergame.com
   - DOMAIN-SUFFIX,warthunder.com
   - DOMAIN-SUFFIX,waryashop.org
+  - DOMAIN-SUFFIX,watchmahani.com
   - DOMAIN-SUFFIX,wattpad.com
   - DOMAIN-SUFFIX,weather-forecast.com
   - DOMAIN-SUFFIX,weather.com
   - DOMAIN-SUFFIX,weather.us
+  - DOMAIN-SUFFIX,weathercn.com
   - DOMAIN-SUFFIX,webchin.top
   - DOMAIN-SUFFIX,webdade.com
-  - DOMAIN-SUFFIX,webinarplus.online
   - DOMAIN-SUFFIX,webnovel.com
-  - DOMAIN-SUFFIX,webogram.org
-  - DOMAIN-SUFFIX,webone-sms.com
   - DOMAIN-SUFFIX,webpoosh.com
-  - DOMAIN-SUFFIX,webtoonscan.com
   - DOMAIN-SUFFIX,weebcentral.com
   - DOMAIN-SUFFIX,weex.com
-  - DOMAIN-SUFFIX,weshoops.com
   - DOMAIN-SUFFIX,whatismyip.com
-  - DOMAIN-SUFFIX,whoscored.com
+  - DOMAIN-SUFFIX,whos.tv
   - DOMAIN-SUFFIX,widget-club.com
   - DOMAIN-SUFFIX,wigomod.com
-  - DOMAIN-SUFFIX,wiki.gg
   - DOMAIN-SUFFIX,wikidata.org
   - DOMAIN-SUFFIX,wikifeet.com
+  - DOMAIN-SUFFIX,wikihoghoogh.net
   - DOMAIN-SUFFIX,wikiloc.com
   - DOMAIN-SUFFIX,wikimedia.org
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,wikishia.net
   - DOMAIN-SUFFIX,wikisource.org
   - DOMAIN-SUFFIX,wiktionary.org
-  - DOMAIN-SUFFIX,wildberries.ru
   - DOMAIN-SUFFIX,wiley.com
   - DOMAIN-SUFFIX,win90.win
+  - DOMAIN-SUFFIX,wincobet.com
+  - DOMAIN-SUFFIX,winpars.com
+  - DOMAIN-SUFFIX,winro.io
   - DOMAIN-SUFFIX,winsport365.com
   - DOMAIN-SUFFIX,wisgoon.com
   - DOMAIN-SUFFIX,wizerco.com
-  - DOMAIN-SUFFIX,wolf900.com
+  - DOMAIN-SUFFIX,wm-promo.com
+  - DOMAIN-SUFFIX,wnnn9ooo.com
+  - DOMAIN-SUFFIX,woowooland.co
   - DOMAIN-SUFFIX,wordpress.org
   - DOMAIN-SUFFIX,workupload.com
+  - DOMAIN-SUFFIX,wowhead.com
   - DOMAIN-SUFFIX,wuyto.com
-  - DOMAIN-SUFFIX,www.pythonanywhere.com
-  - DOMAIN-SUFFIX,x-alarab.com
-  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,wy903.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,x3arabi.com
   - DOMAIN-SUFFIX,xanimu.com
   - DOMAIN-SUFFIX,xasiat.com
-  - DOMAIN-SUFFIX,xbanxia.cc
-  - DOMAIN-SUFFIX,xbox.com
+  - DOMAIN-SUFFIX,xbabe.com
   - DOMAIN-SUFFIX,xchief.com
+  - DOMAIN-SUFFIX,xchina.co
   - DOMAIN-SUFFIX,xdaforums.com
   - DOMAIN-SUFFIX,xerotica.com
+  - DOMAIN-SUFFIX,xfapsters.com
   - DOMAIN-SUFFIX,xfreehd.com
   - DOMAIN-SUFFIX,xhaccess.com
   - DOMAIN-SUFFIX,xhamster.com
   - DOMAIN-SUFFIX,xhamster.desi
-  - DOMAIN-SUFFIX,xhamster1.desi
   - DOMAIN-SUFFIX,xhamster19.com
   - DOMAIN-SUFFIX,xhamster2.com
   - DOMAIN-SUFFIX,xhamster46.desi
   - DOMAIN-SUFFIX,xhand.com
-  - DOMAIN-SUFFIX,xhco.live
   - DOMAIN-SUFFIX,xhdporno.name
   - DOMAIN-SUFFIX,xhfuck.com
-  - DOMAIN-SUFFIX,xhlink.blog
+  - DOMAIN-SUFFIX,xhlife.today
   - DOMAIN-SUFFIX,xhlive.org
-  - DOMAIN-SUFFIX,xhorno.com
+  - DOMAIN-SUFFIX,xhopen.com
   - DOMAIN-SUFFIX,xhreal5.com
-  - DOMAIN-SUFFIX,xhzone.live
-  - DOMAIN-SUFFIX,xiaohei.com
+  - DOMAIN-SUFFIX,xhsocial.com
+  - DOMAIN-SUFFIX,xhtotal.com
+  - DOMAIN-SUFFIX,xhworks.live
+  - DOMAIN-SUFFIX,xhzone.life
+  - DOMAIN-SUFFIX,xiaomi.com
   - DOMAIN-SUFFIX,xiaomibazar.com
+  - DOMAIN-SUFFIX,xlecx.one
   - DOMAIN-SUFFIX,xlxx.com
   - DOMAIN-SUFFIX,xlxx.mobi
   - DOMAIN-SUFFIX,xmovix.net
@@ -3053,128 +3071,124 @@ payload:
   - DOMAIN-SUFFIX,xnxx-aflam.com
   - DOMAIN-SUFFIX,xnxx-arabic.com
   - DOMAIN-SUFFIX,xnxx-livecams.com
+  - DOMAIN-SUFFIX,xnxx.club
   - DOMAIN-SUFFIX,xnxx.com
-  - DOMAIN-SUFFIX,xnxx.cool
-  - DOMAIN-SUFFIX,xnxx.es
   - DOMAIN-SUFFIX,xnxx.health
-  - DOMAIN-SUFFIX,xnxx.land
   - DOMAIN-SUFFIX,xnxx.tv
   - DOMAIN-SUFFIX,xnxx2.com
-  - DOMAIN-SUFFIX,xnxxmovs.com
+  - DOMAIN-SUFFIX,xnxxsex.club
   - DOMAIN-SUFFIX,xnxxvideos.me
   - DOMAIN-SUFFIX,xozilla.xxx
   - DOMAIN-SUFFIX,xpee.com
-  - DOMAIN-SUFFIX,xporn.tv
-  - DOMAIN-SUFFIX,xsuboo.com
+  - DOMAIN-SUFFIX,xsijishe.com
+  - DOMAIN-SUFFIX,xsijishe.net
   - DOMAIN-SUFFIX,xtapes.la
   - DOMAIN-SUFFIX,xtapes.tw
   - DOMAIN-SUFFIX,xupingir.com
   - DOMAIN-SUFFIX,xvideos-ar.com
   - DOMAIN-SUFFIX,xvideos.com
+  - DOMAIN-SUFFIX,xvideos2.com
   - DOMAIN-SUFFIX,xvideos3.com
-  - DOMAIN-SUFFIX,xvideosbr.blog
   - DOMAIN-SUFFIX,xvlivecams.com
-  - DOMAIN-SUFFIX,xxx-sex-hub.pro
   - DOMAIN-SUFFIX,xxx2019.pro
-  - DOMAIN-SUFFIX,xxxbokepjepang.icu
   - DOMAIN-SUFFIX,xxxbule.com
+  - DOMAIN-SUFFIX,xxxbunker.com
   - DOMAIN-SUFFIX,xxxclub.to
   - DOMAIN-SUFFIX,xxxdbx.com
+  - DOMAIN-SUFFIX,xxxfiles.com
   - DOMAIN-SUFFIX,xxxhdhindi.com
   - DOMAIN-SUFFIX,xxxhindi.to
   - DOMAIN-SUFFIX,xxxi.porn
-  - DOMAIN-SUFFIX,xxxmovies.life
   - DOMAIN-SUFFIX,xxxpersian.com
+  - DOMAIN-SUFFIX,xxxsex.site
+  - DOMAIN-SUFFIX,xxxsex69.top
   - DOMAIN-SUFFIX,xxxtophd.com
-  - DOMAIN-SUFFIX,xxxvideo.sex
+  - DOMAIN-SUFFIX,xxxvideo.link
   - DOMAIN-SUFFIX,yadacar.com
   - DOMAIN-SUFFIX,yadakpars.com
   - DOMAIN-SUFFIX,yadakpart.com
+  - DOMAIN-SUFFIX,yadakyar.com
   - DOMAIN-SUFFIX,yadmanteb.com
+  - DOMAIN-SUFFIX,yadovin.com
+  - DOMAIN-SUFFIX,yaeby.dad
+  - DOMAIN-SUFFIX,yaeby.space
+  - DOMAIN-SUFFIX,yaghobilawyer.com
   - DOMAIN-SUFFIX,yaghootshop.com
   - DOMAIN-SUFFIX,yahoo.com
-  - DOMAIN-SUFFIX,yakamuuz.com
+  - DOMAIN-SUFFIX,yalsan.com
   - DOMAIN-SUFFIX,yandex.com.tr
   - DOMAIN-SUFFIX,yaragh.com
   - DOMAIN-SUFFIX,yasdl.com
+  - DOMAIN-SUFFIX,yaser-kala.com
   - DOMAIN-SUFFIX,yasibeautyshop.com
-  - DOMAIN-SUFFIX,yasnachap.com
+  - DOMAIN-SUFFIX,yasnashoes.com
   - DOMAIN-SUFFIX,yassavoli.com
-  - DOMAIN-SUFFIX,yazd-music.com
   - DOMAIN-SUFFIX,yejayekhoob.com
-  - DOMAIN-SUFFIX,yekbet.com
   - DOMAIN-SUFFIX,yekmod.com
   - DOMAIN-SUFFIX,yektanet.com
+  - DOMAIN-SUFFIX,yektatajhiz.com
   - DOMAIN-SUFFIX,yespornpics.com
   - DOMAIN-SUFFIX,yespornpleasexxx.com
   - DOMAIN-SUFFIX,ymoviz.com
   - DOMAIN-SUFFIX,yogayar.com
+  - DOMAIN-SUFFIX,yoti.com
   - DOMAIN-SUFFIX,yottasrc.com
-  - DOMAIN-SUFFIX,you-porn.com
   - DOMAIN-SUFFIX,youjizz.com
+  - DOMAIN-SUFFIX,younesgold.com
   - DOMAIN-SUFFIX,youperv.com
   - DOMAIN-SUFFIX,youporn.com
-  - DOMAIN-SUFFIX,yousefjameh.com
-  - DOMAIN-SUFFIX,youtest.me
   - DOMAIN-SUFFIX,youtube.com
-  - DOMAIN-SUFFIX,yr.no
+  - DOMAIN-SUFFIX,youx.xxx
   - DOMAIN-SUFFIX,yrp24.com
-  - DOMAIN-SUFFIX,ytdown.to
-  - DOMAIN-SUFFIX,yts.gg
-  - DOMAIN-SUFFIX,yuoper.space
+  - DOMAIN-SUFFIX,yungcenter.com
   - DOMAIN-SUFFIX,yzwtz.com
-  - DOMAIN-SUFFIX,z-library.im
-  - DOMAIN-SUFFIX,zaadrooz.com
-  - DOMAIN-SUFFIX,zabanext.com
+  - DOMAIN-SUFFIX,zaban.shop
   - DOMAIN-SUFFIX,zabangostar.com
-  - DOMAIN-SUFFIX,zabanmaster.com
-  - DOMAIN-SUFFIX,zabanshenas.com
-  - DOMAIN-SUFFIX,zagrosdarou.com
-  - DOMAIN-SUFFIX,zagrospoosh.com
-  - DOMAIN-SUFFIX,zamanigallery.com
+  - DOMAIN-SUFFIX,zabannavid.com
+  - DOMAIN-SUFFIX,zabantak.com
+  - DOMAIN-SUFFIX,zalando.de
   - DOMAIN-SUFFIX,zamaniran.com
+  - DOMAIN-SUFFIX,zanir.shop
   - DOMAIN-SUFFIX,zapexpress.com
+  - DOMAIN-SUFFIX,zara.com
   - DOMAIN-SUFFIX,zardaroo.com
   - DOMAIN-SUFFIX,zardfilm.in
+  - DOMAIN-SUFFIX,zardis.net
   - DOMAIN-SUFFIX,zargaran.com
   - DOMAIN-SUFFIX,zarinacc.com
   - DOMAIN-SUFFIX,zarinbano.com
   - DOMAIN-SUFFIX,zarinhome.com
+  - DOMAIN-SUFFIX,zarinpal.com
   - DOMAIN-SUFFIX,zarinplus.com
   - DOMAIN-SUFFIX,zarintar.top
-  - DOMAIN-SUFFIX,zarmember.net
+  - DOMAIN-SUFFIX,zarkado.com
   - DOMAIN-SUFFIX,zarpin.com
-  - DOMAIN-SUFFIX,zarsam.com
-  - DOMAIN-SUFFIX,zartoshtpharmacy.com
   - DOMAIN-SUFFIX,zaya.io
   - DOMAIN-SUFFIX,zbl.io
-  - DOMAIN-SUFFIX,zeevash.com
+  - DOMAIN-SUFFIX,zebawy.com
+  - DOMAIN-SUFFIX,zebzob.net
+  - DOMAIN-SUFFIX,zeema.fund
   - DOMAIN-SUFFIX,zehnemovafagh.com
   - DOMAIN-SUFFIX,zendegiebartar.com
   - DOMAIN-SUFFIX,zendegiesalem.com
+  - DOMAIN-SUFFIX,zeoxmovie.com
   - DOMAIN-SUFFIX,zerads.com
   - DOMAIN-SUFFIX,zerang.app
-  - DOMAIN-SUFFIX,zhasman.com
+  - DOMAIN-SUFFIX,zexvid.com
   - DOMAIN-SUFFIX,zhenic.com
   - DOMAIN-SUFFIX,zhikpoosh.com
-  - DOMAIN-SUFFIX,zhinus.shop
+  - DOMAIN-SUFFIX,zhivano.com
   - DOMAIN-SUFFIX,zhomis.info
   - DOMAIN-SUFFIX,zi-tel.com
-  - DOMAIN-SUFFIX,zibasazan.co
-  - DOMAIN-SUFFIX,zibashoooshop.com
-  - DOMAIN-SUFFIX,zire20.com
+  - DOMAIN-SUFFIX,zirbana.com
   - DOMAIN-SUFFIX,zishop.app
-  - DOMAIN-SUFFIX,zitazi.com
   - DOMAIN-SUFFIX,zivarnet.top
-  - DOMAIN-SUFFIX,zomabet.com
+  - DOMAIN-SUFFIX,ziyafat.academy
+  - DOMAIN-SUFFIX,zoo-xnxx.com
   - DOMAIN-SUFFIX,zoodbezood.com
-  - DOMAIN-SUFFIX,zoodkomak.com
   - DOMAIN-SUFFIX,zoodpack.com
-  - DOMAIN-SUFFIX,zoomaoutlet.com
   - DOMAIN-SUFFIX,zoombazar.com
-  - DOMAIN-SUFFIX,zoomtech.org
   - DOMAIN-SUFFIX,zorafx.com
-  - DOMAIN-SUFFIX,zorafx.io
   - DOMAIN-SUFFIX,zpooyan.com
-  - DOMAIN-SUFFIX,zudlux.com
-  - DOMAIN-SUFFIX,zzztube.com
+  - DOMAIN-SUFFIX,zuimeitianqi.com
+  - DOMAIN-SUFFIX,zzzagros.com

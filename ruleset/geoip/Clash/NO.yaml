@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: NO
 # 挪威（Norway）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: APNIC + IPtoASN
-# 规则统计: 共 1952 条（IPv4: 1456 / IPv6: 496）
+# 规则统计: 共 1958 条（IPv4: 1461 / IPv6: 497）
 # ============================================================
 payload:
   - IP-CIDR,103.193.208.0/22,no-resolve
@@ -558,7 +558,6 @@ payload:
   - IP-CIDR,192.155.4.0/23,no-resolve
   - IP-CIDR,192.155.6.0/24,no-resolve
   - IP-CIDR,192.157.1.0/24,no-resolve
-  - IP-CIDR,192.157.129.0/24,no-resolve
   - IP-CIDR,192.157.2.0/23,no-resolve
   - IP-CIDR,192.159.108.0/24,no-resolve
   - IP-CIDR,192.160.126.0/24,no-resolve
@@ -1261,7 +1260,12 @@ payload:
   - IP-CIDR,84.205.32.0/19,no-resolve
   - IP-CIDR,84.208.0.0/13,no-resolve
   - IP-CIDR,84.234.128.0/17,no-resolve
-  - IP-CIDR,84.243.128.0/18,no-resolve
+  - IP-CIDR,84.243.128.0/19,no-resolve
+  - IP-CIDR,84.243.160.0/20,no-resolve
+  - IP-CIDR,84.243.176.0/22,no-resolve
+  - IP-CIDR,84.243.184.0/24,no-resolve
+  - IP-CIDR,84.243.187.0/24,no-resolve
+  - IP-CIDR,84.243.188.0/23,no-resolve
   - IP-CIDR,84.247.63.0/24,no-resolve
   - IP-CIDR,84.38.144.0/20,no-resolve
   - IP-CIDR,84.38.8.0/21,no-resolve
@@ -1459,6 +1463,7 @@ payload:
   - IP-CIDR,95.111.160.0/19,no-resolve
   - IP-CIDR,95.128.104.0/21,no-resolve
   - IP-CIDR,95.130.216.0/21,no-resolve
+  - IP-CIDR,95.133.156.0/22,no-resolve
   - IP-CIDR,95.141.64.0/19,no-resolve
   - IP-CIDR,95.169.32.0/19,no-resolve
   - IP-CIDR,95.34.0.0/16,no-resolve
@@ -1950,6 +1955,7 @@ payload:
   - IP-CIDR6,2a14:4140::/29,no-resolve
   - IP-CIDR6,2a14:4540::/32,no-resolve
   - IP-CIDR6,2a14:500::/29,no-resolve
+  - IP-CIDR6,2a14:51c0::/29,no-resolve
   - IP-CIDR6,2a14:6840::/29,no-resolve
   - IP-CIDR6,2a14:7840::/29,no-resolve
   - IP-CIDR6,2a14:880::/29,no-resolve

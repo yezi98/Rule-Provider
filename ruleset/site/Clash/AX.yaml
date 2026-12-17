@@ -1,9 +1,9 @@
 # ============================================================
 # Rule-Provider: AX
 # 奥兰群岛（Åland Islands）
-# 数据日期: 2026-11-26
+# 数据日期: 2026-12-17
 # 数据来源: v2fly domain-list-community + CrUX top sites
-# 规则统计: 共 393 条（域名: 393）
+# 规则统计: 共 380 条（域名: 380）
 # ============================================================
 payload:
   - DOMAIN-SUFFIX,1177.se
@@ -11,13 +11,11 @@ payload:
   - DOMAIN-SUFFIX,56kilo.se
   - DOMAIN-SUFFIX,aamulehti.fi
   - DOMAIN-SUFFIX,abounderrattelser.fi
-  - DOMAIN-SUFFIX,accuweather.com
   - DOMAIN-SUFFIX,adlibris.com
   - DOMAIN-SUFFIX,adyen.com
   - DOMAIN-SUFFIX,affarsvarlden.se
   - DOMAIN-SUFFIX,aftonbladet.se
   - DOMAIN-SUFFIX,ahlsell.se
-  - DOMAIN-SUFFIX,ahtp.fi
   - DOMAIN-SUFFIX,airbnb.se
   - DOMAIN-SUFFIX,aktialkv.fi
   - DOMAIN-SUFFIX,aland.com
@@ -28,28 +26,28 @@ payload:
   - DOMAIN-SUFFIX,alko.fi
   - DOMAIN-SUFFIX,allabolag.se
   - DOMAIN-SUFFIX,allas.se
-  - DOMAIN-SUFFIX,alltomelbil.se
   - DOMAIN-SUFFIX,amazon.co.uk
   - DOMAIN-SUFFIX,amazon.com
   - DOMAIN-SUFFIX,amazon.de
   - DOMAIN-SUFFIX,amazon.se
-  - DOMAIN-SUFFIX,anna.fi
-  - DOMAIN-SUFFIX,apollo.se
   - DOMAIN-SUFFIX,apotea.se
   - DOMAIN-SUFFIX,apoteket.se
+  - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,arbetet.se
+  - DOMAIN-SUFFIX,arbetsformedlingen.se
   - DOMAIN-SUFFIX,arla.se
   - DOMAIN-SUFFIX,asiakastieto.fi
   - DOMAIN-SUFFIX,atg.se
-  - DOMAIN-SUFFIX,atl.nu
   - DOMAIN-SUFFIX,autodoc.fi
   - DOMAIN-SUFFIX,avanza.se
   - DOMAIN-SUFFIX,ax
   - DOMAIN-SUFFIX,ay267.com
   - DOMAIN-SUFFIX,barometern.se
+  - DOMAIN-SUFFIX,bauhaus.fi
   - DOMAIN-SUFFIX,bauhaus.se
   - DOMAIN-SUFFIX,bbc.co.uk
   - DOMAIN-SUFFIX,bbc.com
+  - DOMAIN-SUFFIX,billetto.fi
   - DOMAIN-SUFFIX,biltema.fi
   - DOMAIN-SUFFIX,biltema.se
   - DOMAIN-SUFFIX,bilweb.se
@@ -57,20 +55,19 @@ payload:
   - DOMAIN-SUFFIX,birkagotland.se
   - DOMAIN-SUFFIX,blocket.se
   - DOMAIN-SUFFIX,bokadirekt.se
-  - DOMAIN-SUFFIX,bokus.com
+  - DOMAIN-SUFFIX,bonniernews.se
   - DOMAIN-SUFFIX,booking.com
-  - DOMAIN-SUFFIX,booli.se
   - DOMAIN-SUFFIX,boozt.com
   - DOMAIN-SUFFIX,booztlet.com
   - DOMAIN-SUFFIX,branschaktuellt.se
   - DOMAIN-SUFFIX,bulletin.nu
   - DOMAIN-SUFFIX,byggahus.se
   - DOMAIN-SUFFIX,bygghemma.se
-  - DOMAIN-SUFFIX,byggnadsarbetaren.se
-  - DOMAIN-SUFFIX,canva.com
   - DOMAIN-SUFFIX,carup.se
   - DOMAIN-SUFFIX,cdon.fi
+  - DOMAIN-SUFFIX,cdon.se
   - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chess.com
   - DOMAIN-SUFFIX,clasohlson.com
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,cloud.microsoft
@@ -78,8 +75,10 @@ payload:
   - DOMAIN-SUFFIX,computersweden.se
   - DOMAIN-SUFFIX,coop.se
   - DOMAIN-SUFFIX,corren.se
+  - DOMAIN-SUFFIX,curseforge.com
   - DOMAIN-SUFFIX,dagens.se
   - DOMAIN-SUFFIX,dagensps.se
+  - DOMAIN-SUFFIX,danielsos.com
   - DOMAIN-SUFFIX,delfi.ee
   - DOMAIN-SUFFIX,di.se
   - DOMAIN-SUFFIX,discord.com
@@ -90,8 +89,8 @@ payload:
   - DOMAIN-SUFFIX,ebay.co.uk
   - DOMAIN-SUFFIX,ebay.com
   - DOMAIN-SUFFIX,eckerolinjen.se
-  - DOMAIN-SUFFIX,edgecx.net
   - DOMAIN-SUFFIX,efn.se
+  - DOMAIN-SUFFIX,ehandel.se
   - DOMAIN-SUFFIX,elgiganten.se
   - DOMAIN-SUFFIX,elinjen.se
   - DOMAIN-SUFFIX,elinstallatoren.se
@@ -99,41 +98,35 @@ payload:
   - DOMAIN-SUFFIX,eliteprospects.com
   - DOMAIN-SUFFIX,elle.se
   - DOMAIN-SUFFIX,ellos.fi
-  - DOMAIN-SUFFIX,ellos.se
-  - DOMAIN-SUFFIX,eniro.se
-  - DOMAIN-SUFFIX,episodi.fi
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,err.ee
   - DOMAIN-SUFFIX,esky.se
   - DOMAIN-SUFFIX,etc.se
   - DOMAIN-SUFFIX,etsy.com
   - DOMAIN-SUFFIX,etuovi.com
+  - DOMAIN-SUFFIX,etusuora.com
   - DOMAIN-SUFFIX,expressen.se
   - DOMAIN-SUFFIX,facebook.com
-  - DOMAIN-SUFFIX,familjeliv.se
+  - DOMAIN-SUFFIX,faphouse.com
   - DOMAIN-SUFFIX,fass.se
   - DOMAIN-SUFFIX,feber.se
   - DOMAIN-SUFFIX,femina.se
   - DOMAIN-SUFFIX,fhvfd.com
   - DOMAIN-SUFFIX,filmtopp.se
-  - DOMAIN-SUFFIX,finavia.fi
   - DOMAIN-SUFFIX,finder.fi
   - DOMAIN-SUFFIX,finlex.fi
   - DOMAIN-SUFFIX,finnair.com
   - DOMAIN-SUFFIX,finnlines.com
-  - DOMAIN-SUFFIX,fiskejournalen.se
   - DOMAIN-SUFFIX,flashback.org
   - DOMAIN-SUFFIX,flightradar24.com
   - DOMAIN-SUFFIX,folkhalsan.fi
   - DOMAIN-SUFFIX,fonecta.fi
   - DOMAIN-SUFFIX,foreca.fi
-  - DOMAIN-SUFFIX,foreca.se
-  - DOMAIN-SUFFIX,forskning.se
   - DOMAIN-SUFFIX,fotbollskanalen.se
-  - DOMAIN-SUFFIX,fotbolltransfers.com
   - DOMAIN-SUFFIX,fruugo.fi
   - DOMAIN-SUFFIX,fyndiq.fi
   - DOMAIN-SUFFIX,garnstudio.com
+  - DOMAIN-SUFFIX,gd.se
   - DOMAIN-SUFFIX,genius.com
   - DOMAIN-SUFFIX,getyourguide.com
   - DOMAIN-SUFFIX,gigantti.fi
@@ -154,8 +147,9 @@ payload:
   - DOMAIN-SUFFIX,hintaopas.fi
   - DOMAIN-SUFFIX,hitta.se
   - DOMAIN-SUFFIX,hm.com
+  - DOMAIN-SUFFIX,hobbyhall.fi
   - DOMAIN-SUFFIX,hockeysverige.se
-  - DOMAIN-SUFFIX,hotels.com
+  - DOMAIN-SUFFIX,hotellhavsbaden.se
   - DOMAIN-SUFFIX,hs.fi
   - DOMAIN-SUFFIX,huutokaupat.com
   - DOMAIN-SUFFIX,ica.se
@@ -168,10 +162,11 @@ payload:
   - DOMAIN-SUFFIX,imdb.com
   - DOMAIN-SUFFIX,inschool.fi
   - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,intersport.fi
   - DOMAIN-SUFFIX,is.fi
-  - DOMAIN-SUFFIX,issuu.com
   - DOMAIN-SUFFIX,itslearning.com
   - DOMAIN-SUFFIX,joom.com
+  - DOMAIN-SUFFIX,jula.fi
   - DOMAIN-SUFFIX,jula.se
   - DOMAIN-SUFFIX,jysk.fi
   - DOMAIN-SUFFIX,jysk.se
@@ -182,20 +177,20 @@ payload:
   - DOMAIN-SUFFIX,karkkainen.com
   - DOMAIN-SUFFIX,kauppalehti.fi
   - DOMAIN-SUFFIX,kela.fi
-  - DOMAIN-SUFFIX,keva.fi
+  - DOMAIN-SUFFIX,kjell.com
   - DOMAIN-SUFFIX,klaravik.se
   - DOMAIN-SUFFIX,klarna.com
   - DOMAIN-SUFFIX,klart.se
   - DOMAIN-SUFFIX,koket.se
   - DOMAIN-SUFFIX,korsordsvar.com
   - DOMAIN-SUFFIX,kotiliesi.fi
-  - DOMAIN-SUFFIX,kukasoitti.fi
+  - DOMAIN-SUFFIX,krillion.io
   - DOMAIN-SUFFIX,kuntarekry.fi
   - DOMAIN-SUFFIX,lahitapiola.fi
   - DOMAIN-SUFFIX,lakartidningen.se
   - DOMAIN-SUFFIX,land.se
   - DOMAIN-SUFFIX,landleyskok.se
-  - DOMAIN-SUFFIX,liiga.fi
+  - DOMAIN-SUFFIX,lego.com
   - DOMAIN-SUFFIX,lindasbakskola.se
   - DOMAIN-SUFFIX,linkedin.com
   - DOMAIN-SUFFIX,live.com
@@ -207,40 +202,42 @@ payload:
   - DOMAIN-SUFFIX,marcusoscarsson.se
   - DOMAIN-SUFFIX,marinetraffic.com
   - DOMAIN-SUFFIX,matkahuolto.fi
+  - DOMAIN-SUFFIX,matklubben.se
   - DOMAIN-SUFFIX,maventa.fi
+  - DOMAIN-SUFFIX,mekonomen.se
   - DOMAIN-SUFFIX,messenger.com
   - DOMAIN-SUFFIX,metromode.se
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,minel.app
   - DOMAIN-SUFFIX,mio.se
   - DOMAIN-SUFFIX,mitti.se
-  - DOMAIN-SUFFIX,mobil.se
   - DOMAIN-SUFFIX,modette.se
-  - DOMAIN-SUFFIX,momondo.se
-  - DOMAIN-SUFFIX,moottori.fi
   - DOMAIN-SUFFIX,motonet.fi
   - DOMAIN-SUFFIX,moviezine.se
   - DOMAIN-SUFFIX,msn.com
   - DOMAIN-SUFFIX,mtvuutiset.fi
   - DOMAIN-SUFFIX,multitronic.fi
   - DOMAIN-SUFFIX,muropaketti.com
+  - DOMAIN-SUFFIX,mustijamirri.fi
+  - DOMAIN-SUFFIX,mykitchenstories.se
+  - DOMAIN-SUFFIX,nelly.com
   - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,netrauta.fi
   - DOMAIN-SUFFIX,nets.eu
   - DOMAIN-SUFFIX,nettiauto.com
   - DOMAIN-SUFFIX,nettimoto.com
-  - DOMAIN-SUFFIX,nettivene.com
-  - DOMAIN-SUFFIX,news55.se
   - DOMAIN-SUFFIX,nhl.com
+  - DOMAIN-SUFFIX,ninjacasino.com
   - DOMAIN-SUFFIX,nordea.com
   - DOMAIN-SUFFIX,nordea.fi
+  - DOMAIN-SUFFIX,nordea.se
   - DOMAIN-SUFFIX,nordicapigateway.com
   - DOMAIN-SUFFIX,nordnet.fi
+  - DOMAIN-SUFFIX,norran.se
   - DOMAIN-SUFFIX,norrteljetidning.se
   - DOMAIN-SUFFIX,norwegian.com
   - DOMAIN-SUFFIX,nsd.se
   - DOMAIN-SUFFIX,nt.se
-  - DOMAIN-SUFFIX,nu.se
   - DOMAIN-SUFFIX,nyheter24.se
   - DOMAIN-SUFFIX,nyteknik.se
   - DOMAIN-SUFFIX,nytimes.com
@@ -252,12 +249,10 @@ payload:
   - DOMAIN-SUFFIX,onlyfans.com
   - DOMAIN-SUFFIX,onninen.fi
   - DOMAIN-SUFFIX,op.fi
-  - DOMAIN-SUFFIX,oskarshamns-nytt.se
   - DOMAIN-SUFFIX,osterbottenstidning.fi
+  - DOMAIN-SUFFIX,outnorth.com
   - DOMAIN-SUFFIX,paf.fi
-  - DOMAIN-SUFFIX,palloliitto.fi
   - DOMAIN-SUFFIX,parkalandia.com
-  - DOMAIN-SUFFIX,patreon.com
   - DOMAIN-SUFFIX,payex.com
   - DOMAIN-SUFFIX,paymenthighway.io
   - DOMAIN-SUFFIX,paypal.com
@@ -265,64 +260,59 @@ payload:
   - DOMAIN-SUFFIX,pcforalla.se
   - DOMAIN-SUFFIX,pinterest.com
   - DOMAIN-SUFFIX,placera.se
-  - DOMAIN-SUFFIX,plussa.fi
   - DOMAIN-SUFFIX,poddtoppen.se
   - DOMAIN-SUFFIX,populair.com
   - DOMAIN-SUFFIX,pornhub.com
   - DOMAIN-SUFFIX,posti.fi
+  - DOMAIN-SUFFIX,postimees.ee
   - DOMAIN-SUFFIX,power.fi
+  - DOMAIN-SUFFIX,power.se
   - DOMAIN-SUFFIX,pricerunner.se
   - DOMAIN-SUFFIX,primevideo.com
   - DOMAIN-SUFFIX,prisjakt.nu
   - DOMAIN-SUFFIX,prisma.fi
   - DOMAIN-SUFFIX,proshop.fi
   - DOMAIN-SUFFIX,puuilo.fi
-  - DOMAIN-SUFFIX,raceid.com
-  - DOMAIN-SUFFIX,racetimer.se
-  - DOMAIN-SUFFIX,ratsit.se
   - DOMAIN-SUFFIX,recept.se
   - DOMAIN-SUFFIX,recepten.se
   - DOMAIN-SUFFIX,receptfavoriter.se
   - DOMAIN-SUFFIX,reddit.com
-  - DOMAIN-SUFFIX,regnradar.se
+  - DOMAIN-SUFFIX,revolutionrace.fi
   - DOMAIN-SUFFIX,roblox.com
   - DOMAIN-SUFFIX,rorbolaget.fi
   - DOMAIN-SUFFIX,rusta.com
   - DOMAIN-SUFFIX,ruutu.fi
-  - DOMAIN-SUFFIX,ryanair.com
   - DOMAIN-SUFFIX,s-kaupat.fi
   - DOMAIN-SUFFIX,s-pankki.fi
   - DOMAIN-SUFFIX,samsung.com
-  - DOMAIN-SUFFIX,sas.se
   - DOMAIN-SUFFIX,satakunnankansa.fi
   - DOMAIN-SUFFIX,scandichotels.com
   - DOMAIN-SUFFIX,seiska.fi
   - DOMAIN-SUFFIX,sharepoint.com
   - DOMAIN-SUFFIX,shop.app
+  - DOMAIN-SUFFIX,shopify.com
+  - DOMAIN-SUFFIX,singa.com
   - DOMAIN-SUFFIX,sjofartstidningen.se
-  - DOMAIN-SUFFIX,skyscanner.fi
   - DOMAIN-SUFFIX,smhi.se
-  - DOMAIN-SUFFIX,smp.se
   - DOMAIN-SUFFIX,snapchat.com
   - DOMAIN-SUFFIX,snellman.fi
-  - DOMAIN-SUFFIX,sokos.fi
   - DOMAIN-SUFFIX,speedtest.net
   - DOMAIN-SUFFIX,spotify.com
-  - DOMAIN-SUFFIX,stake.com
+  - DOMAIN-SUFFIX,stadiumoutlet.fi
+  - DOMAIN-SUFFIX,stadiumoutlet.se
   - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-SUFFIX,steampowered.com
   - DOMAIN-SUFFIX,stockmann.com
   - DOMAIN-SUFFIX,stripe.com
   - DOMAIN-SUFFIX,studeo.fi
   - DOMAIN-SUFFIX,suomi.fi
-  - DOMAIN-SUFFIX,suomisport.fi
   - DOMAIN-SUFFIX,svd.se
   - DOMAIN-SUFFIX,svenskaspel.se
   - DOMAIN-SUFFIX,svenskdam.se
-  - DOMAIN-SUFFIX,svenskjakt.se
   - DOMAIN-SUFFIX,sverigesradio.se
   - DOMAIN-SUFFIX,svt.se
   - DOMAIN-SUFFIX,svtplay.se
+  - DOMAIN-SUFFIX,sweclockers.com
   - DOMAIN-SUFFIX,swehockey.se
   - DOMAIN-SUFFIX,sydsvenskan.se
   - DOMAIN-SUFFIX,synonymer.se
@@ -334,7 +324,6 @@ payload:
   - DOMAIN-SUFFIX,tekniikanmaailma.fi
   - DOMAIN-SUFFIX,tekniikkatalous.fi
   - DOMAIN-SUFFIX,telia.fi
-  - DOMAIN-SUFFIX,telia.se
   - DOMAIN-SUFFIX,telsu.fi
   - DOMAIN-SUFFIX,temu.com
   - DOMAIN-SUFFIX,theguardian.com
@@ -349,29 +338,26 @@ payload:
   - DOMAIN-SUFFIX,tori.fi
   - DOMAIN-SUFFIX,tradera.com
   - DOMAIN-SUFFIX,traficom.fi
-  - DOMAIN-SUFFIX,tripadvisor.com
   - DOMAIN-SUFFIX,tripadvisor.se
   - DOMAIN-SUFFIX,trustly.com
   - DOMAIN-SUFFIX,ts.fi
-  - DOMAIN-SUFFIX,tui.fi
   - DOMAIN-SUFFIX,tui.se
   - DOMAIN-SUFFIX,tulli.fi
-  - DOMAIN-SUFFIX,tv-tabla.se
   - DOMAIN-SUFFIX,tv.nu
   - DOMAIN-SUFFIX,tv4.se
   - DOMAIN-SUFFIX,tv4play.se
   - DOMAIN-SUFFIX,twitch.tv
   - DOMAIN-SUFFIX,tyomarkkinatori.fi
   - DOMAIN-SUFFIX,unt.se
-  - DOMAIN-SUFFIX,valei.com
+  - DOMAIN-SUFFIX,valostore.fi
   - DOMAIN-SUFFIX,varldenshistoria.se
   - DOMAIN-SUFFIX,vasabladet.fi
   - DOMAIN-SUFFIX,veikkaus.fi
   - DOMAIN-SUFFIX,verkkokauppa.com
   - DOMAIN-SUFFIX,verkkouutiset.fi
   - DOMAIN-SUFFIX,vero.fi
-  - DOMAIN-SUFFIX,vesselfinder.com
   - DOMAIN-SUFFIX,vevor.com
+  - DOMAIN-SUFFIX,vf.se
   - DOMAIN-SUFFIX,vibilagare.se
   - DOMAIN-SUFFIX,vikingline.com
   - DOMAIN-SUFFIX,vikingline.fi
@@ -384,15 +370,16 @@ payload:
   - DOMAIN-SUFFIX,webropolsurveys.com
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,wikipedia.org
-  - DOMAIN-SUFFIX,windy.com
   - DOMAIN-SUFFIX,worldoftulo.com
+  - DOMAIN-SUFFIX,wowhead.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,xhamster.com
   - DOMAIN-SUFFIX,xnxx.com
   - DOMAIN-SUFFIX,xvideos.com
+  - DOMAIN-SUFFIX,xxl.fi
   - DOMAIN-SUFFIX,yahoo.com
+  - DOMAIN-SUFFIX,yhteishyva.fi
   - DOMAIN-SUFFIX,yle.fi
-  - DOMAIN-SUFFIX,yliopistonapteekki.fi
   - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,yr.no
   - DOMAIN-SUFFIX,ystadsallehanda.se
